@@ -1,0 +1,6 @@
+no companion: chi2 60.0 for 59 transits, 5 parameters
+A best orbit, e<=0.2                           n=2000 | >25: 96.45%  >100 (errors doubled): 84.80% | min -13, 1st pct -1, median 235 | 2-3 au mode only: 95.64% / 83.28% | worst at a=1.14 m=36.0  [141 s]
+B best orbit, e<=0.6                           n=1000 | >25: 94.00%  >100 (errors doubled): 63.20% | min -7, 1st pct -5, median 119 | 2-3 au mode only: 93.06% / 62.04% | worst at a=4.81 m=10.9  [227 s]
+C best orbit, e<=0.6                           n=1000 | >25: 71.70%  >100 (errors doubled): 41.20% | min -15, 1st pct -8, median 69 | 2-3 au mode only: 61.10% / 35.28% | worst at a=1.15 m=32.3  [320 s]
+D best orbit, e<=0.6                           n=1000 | >25: 72.20%  >100 (errors doubled): 53.50% | min -14, 1st pct -8, median 119 | 2-3 au mode only: 60.40% / 44.10% | worst at a=1.17 m=44.8  [410 s]
+exit 0

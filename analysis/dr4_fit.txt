@@ -1,0 +1,45 @@
+== convention check: bcde predicted at 2023.589 vs WITP positions in Nguyen+2026 Table 2 (mas E,N)
+   b model (1627, 541) observed (1635.41, 532.42)
+   c model (-298, 904) observed (-288.59, 909.7)
+   d model (-596, -349) observed (-606.14, -345.32)
+   e model (-238, 315) observed (-231.65, 325.88)
+== epochs: 59 transits, 2014.847 to 2020.041; median transit error 0.054 mas
+== 5-par fit, no planets: jitter 0.064, rms 0.089 mas; par [-4.900000e-03 -3.100000e-03  1.082427e+02 -4.996600e+01  2.444650e+01]
+   (position offsets near 0 confirm the time zero-point; DR4 published pm 108.244,-49.970 plx 24.454)
+== bcde removed, 5 par: jitter 0.066, rms 0.092 mas
+   + free acceleration: (0.0236+-0.0163, -0.0253+-0.0172) mas/yr2, jitter 0.062, d(-2lnL)=5.3 for 2 par
+   DR3 time window only (28 transits), 5 par: rms 0.090 mas
+== f1: coplanar circular companion; mass in MJup; with and without free acceleration
+   a(au)  P(yr) | best m +- 1sig  m(3sig upper) d(-2lnL)| with acceleration: best m  m(3sig upper) d(-2lnL)
+    0.80   0.59 |   2.77 +-  1.41     7.6     3.7 |   2.10     7.0     2.1
+    1.00   0.82 |   2.08 +-  1.20     6.2     2.9 |   1.69     5.7     2.0
+    1.20   1.08 |   0.93 +-  1.45     5.9     0.4 |   0.63     5.4     0.2
+    1.35   1.29 |   4.81 +-  0.52     6.5    49.7 |   4.66     6.4    48.8
+    1.50   1.52 |   2.47 +-  0.67     4.7    11.9 |   2.52     4.8    12.4
+    1.75   1.91 |   1.22 +-  0.61     3.3     3.9 |   1.00     3.1     2.6
+    2.00   2.33 |   1.13 +-  0.52     2.9     4.5 |   1.17     3.2     3.7
+    2.28   2.84 |   0.55 +-  0.54     2.3     1.0 |   0.54     2.3     1.1
+    2.50   3.26 |   0.39 +-  0.47     2.0     0.7 |   0.34     1.8     0.6
+    2.72   3.70 |   0.61 +-  0.44     2.1     1.9 |   0.34     1.9     0.6
+    3.09   4.48 |   0.85 +-  0.43     2.3     3.9 |   0.43     2.1     0.7
+    3.33   5.01 |   0.94 +-  0.42     2.3     4.8 |   0.50     2.4     0.8
+    3.60   5.63 |   1.02 +-  0.43     2.5     5.4 |   0.61     2.9     0.8
+    4.00   6.60 |   1.14 +-  0.46     2.7     5.9 |   0.80     3.7     0.9
+    4.50   7.87 |   1.29 +-  0.52     3.0     6.1 |   1.14     5.3     0.9
+    5.00   9.22 |   1.47 +-  0.58     3.4     6.2 |   1.58     7.3     0.9
+    5.50  10.64 |   1.68 +-  0.66     3.9     6.1 |   2.16    10.0     0.9
+    6.00  12.12 |   1.91 +-  0.76     4.5     6.1 |   2.90    13.3     1.0
+    6.76  14.50 |   2.31 +-  0.92     5.5     6.0 |   4.35    19.9     1.0
+    7.50  16.94 |   2.74 +-  1.11     6.5     5.9 |   6.23    28.5     1.0
+== f1 eccentric: best achievable misfit of Lagrange+2026 masses, coplanar, e 0-0.4, any periastron/phase, jitter fixed at 5-par value, free acceleration allowed
+   chi2 without f1 55.0 (dof 52)
+   m=10.00, a 2.0-3.3: best chi2 180.4, excess over no-f1 = +125.4  at (a,e,w,M)=(np.float64(2.0), 0.4, np.int64(280), np.int64(105))
+   m=11.46, a 2.0-3.3: best chi2 229.4, excess over no-f1 = +174.4  at (a,e,w,M)=(np.float64(2.0), 0.4, np.int64(280), np.int64(105))
+   m=14.00, a 2.0-3.4: best chi2 279.4, excess over no-f1 = +224.4  at (a,e,w,M)=(np.float64(3.4), 0.4, np.int64(220), np.int64(195))
+   m=5.00, a 2.0-3.3: best chi2 70.5, excess over no-f1 = +15.5  at (a,e,w,M)=(np.float64(2.0), 0.4, np.int64(240), np.int64(135))
+   m=7.00, a 3.3-5.0: best chi2 54.0, excess over no-f1 = -1.0  at (a,e,w,M)=(np.float64(5.0), 0.4, np.int64(260), np.int64(180))
+   m=10.00, a 3.3-5.0: best chi2 54.6, excess over no-f1 = -0.4  at (a,e,w,M)=(np.float64(5.0), 0.4, np.int64(260), np.int64(180))
+   m=10.00, a 5.0-6.0: best chi2 53.9, excess over no-f1 = -1.1  at (a,e,w,M)=(np.float64(6.0), 0.4, np.int64(260), np.int64(150))
+== f2: JWST candidate on a coplanar circular orbit through its measured position (E,N)=(-15.0+-19.3, 149.0+-22.8) mas on 2023-08-03
+   nominal: deprojected a=6.77 au, P=14.5 yr: m=1.12+-1.00 MJup (no inner companion); 0.78+-0.63 with the DR4 1.35-au companion
+   over the position error (399 draws): a 16-50-84% = [5.89 6.81 7.86] au; m = [-0.38  0.96  1.7 ]; m+2sig 50/84/97.5% = [2.99 3.43 3.66]; with inner companion m = [0.41 0.91 1.13], m+2sig = [2.96 3.2  3.38]

@@ -1,0 +1,9 @@
+coplanar m=5.00: best anywhere -32.5 at a=1.37 e=0.36 | within 2.0-3.3 au: -3.0 at a=2.03 e=0.90 | NOT excluded (penalty<25) a: 0.30-11.76 (648 pts) | (<100): 0.30-11.76 (648 pts) [40 s]
+coplanar m=10.00: best anywhere -31.7 at a=1.36 e=0.89 | within 2.0-3.3 au: 39.8 at a=2.03 e=0.90 | NOT excluded (penalty<25) a: 0.30-11.77 (601 pts) | (<100): 0.30-11.77 (643 pts) [82 s]
+coplanar m=11.46: best anywhere -30.3 at a=1.36 e=0.90 | within 2.0-3.3 au: 58.3 at a=2.03 e=0.90 | NOT excluded (penalty<25) a: 0.30-11.78 (598 pts) | (<100): 0.30-11.78 (636 pts) [124 s]
+coplanar m=14.00: best anywhere -24.4 at a=1.36 e=0.90 | within 2.0-3.3 au: 98.0 at a=2.03 e=0.90 | NOT excluded (penalty<25) a: 0.30-11.78 (594 pts) | (<100): 0.30-11.78 (618 pts) [164 s]
+any tilt m=5.00: best anywhere -32.9 at a=1.37 e=0.26 | within 2.0-3.3 au: -10.9 at a=2.11 e=0.90 | NOT excluded (penalty<25) a: 0.30-11.76 (648 pts) | (<100): 0.30-11.76 (648 pts) [214 s]
+any tilt m=10.00: best anywhere -33.1 at a=1.36 e=0.85 | within 2.0-3.3 au: -3.5 at a=2.07 e=0.90 | NOT excluded (penalty<25) a: 0.30-11.77 (649 pts) | (<100): 0.30-11.77 (649 pts) [265 s]
+any tilt m=11.46: best anywhere -33.1 at a=1.36 e=0.89 | within 2.0-3.3 au: 0.5 at a=2.07 e=0.90 | NOT excluded (penalty<25) a: 0.30-11.78 (649 pts) | (<100): 0.30-11.78 (650 pts) [313 s]
+any tilt m=14.00: best anywhere -32.7 at a=1.36 e=0.90 | within 2.0-3.3 au: 9.7 at a=2.07 e=0.90 | NOT excluded (penalty<25) a: 0.30-11.78 (639 pts) | (<100): 0.30-11.78 (650 pts) [366 s]
+exit 0

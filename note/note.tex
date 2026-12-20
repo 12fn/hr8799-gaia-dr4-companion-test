@@ -1,0 +1,115 @@
+\documentclass[RNAAS]{aastex701}
+% DRAFT, not submitted, not peer reviewed.
+\begin{document}
+\title{Gaia DR4 Limits on a Coplanar, Low-eccentricity Companion at 2--3 au in HR 8799}
+\author{Finnegan Norris}
+\affiliation{Independent researcher}
+
+\begin{abstract}
+Lagrange et al.\ (2026) showed that the Gaia DR3 astrometry of HR 8799 was noisier than expected, and that a fifth companion, with the highest posterior
+density near 10--15 $M_{\rm Jup}$ and 2--3 au, would explain it. Gaia DR4 now provides the individual measurements. I test that region for a dark companion, coplanar with planets
+b--e, with $e\leq0.2$. For a 1.47 $M_\odot$ star, adding it raises the best $\chi^2$ by at least 223 in my search, or 98 when a free acceleration and a Keplerian signal near the 471-day
+period in the DR4 catalog are fitted as well. The largest mass found with $\Delta\chi^2\leq25$ in that fullest model is 5.2 $M_{\rm Jup}$, and 8.2 $M_{\rm Jup}$ if the saturated CCD measurements are
+also dropped, by the flag rule of Gaia's original orbit processing. DR4 therefore disfavors this region under these assumptions. The result is conditional: doubled errors reduce the penalty of 98 to 24.5. Orbits tilted to the known planets are disfavored only if they are
+nearly circular, the remaining drift has been constant since Hipparcos, and the flagged measurements are used.
+\end{abstract}
+
+\section{Background}
+From DR3, \citet{Lagrange2026} used the goodness of fit (RUWE $=1.47$) and the Hipparcos--Gaia proper-motion anomaly
+\citep{Kervella2022}. They noted that planets b--e account for most of the anomaly, so the evidence for a fifth companion rested mainly on the
+RUWE. Their analysis used what was public at the time. DR4 \citep{Hernandez2026} adds about 2.6 years of data and the epoch measurements. Its
+single-star solution for HR 8799 has RUWE $=1.09$.
+
+\citet{Sozzetti2026} have already analyzed the DR4 epochs of this star. They report a candidate with a period of $471\pm12$ days, about 1.3 au from the star, with a mass near
+5 $M_{\rm Jup}$, and compare it with the contours of \citet{Lagrange2026}. They also find a drift that could be due to a companion farther out, between 1.3 au and planet e. That range
+includes 2--3 au. \citet{Ormel2026} suggested a fit including the DR4 epochs. I ask a narrower question: can the companion proposed from DR3 fit the DR4 epochs? I do not assess
+whether the 471-day candidate is real.
+
+\section{Method}
+I averaged the CCD measurements used in the DR4 single-star solution into 59 transits (2014.85--2020.04) and subtracted the motion caused by planets
+b--e, with masses from \citet{Zurlo2022}. I then fitted position, proper motion and parallax, with 0.066 mas of added noise
+($\chi^2=60.0$). For a companion of given mass and distance, the penalty $\Delta\chi^2$ is the best $\chi^2$ with it minus the best without it, over all
+phases and periastron directions and $e\leq0.2$, in the plane of the known planets. The five parameters are refitted each time. I repeated the
+test with two further components in both fits: a free acceleration, and a circular orbit of free size and orientation with a period of 435--507 days (about Gaia's value $\pm3\sigma$). The size, orientation and period of that orbit are free in both fits.
+
+The thresholds were $\Delta\chi^2>25$ for at least 99\% of companions drawn from the DR3 posterior, and for at least 95\% with errors doubled. \textbf{They were
+fixed after exploratory fits to the same data}, and the restriction to coplanar orbits with $e\leq0.2$ was chosen \textbf{after the results were known}, because these are the assumptions under which
+the companion was proposed. The original plan allowed any orientation and $e\leq0.6$, and did not say whether the orbit should be refitted for each draw. If it is, that
+broader test \textbf{fails}: 88\% and 57\% of 2000 draws pass. This analysis is therefore not blind. The posterior was available to me only as figures, so the
+draws come from an approximate reconstruction of its mass--distance contours.
+
+\section{Results}
+\textit{The proposed region.} For 10--15 $M_{\rm Jup}$ at 2--3 au, the smallest penalty found is 223 (56 with errors doubled). With the acceleration it is 148 (37), and with both the
+acceleration and the inner orbit it is 111 (28). These values use a stellar mass of 1.47 $M_\odot$. For 1.71 $M_\odot$ the last one falls to 69 (17).
+Of the 2000 draws, 453 lie in this region. With stellar and planet masses also varied, all 453 exceed 25 with doubled errors in all three versions of the test.
+
+\textit{Mass limits.} At 2--3 au the largest mass found with $\Delta\chi^2\leq25$ is 4.4 $M_{\rm Jup}$, 5.1 with the acceleration, and 4.7 with both extra
+components (9.5 with errors doubled as well; Figure~\ref{fig}). These are not confidence limits. A lighter companion there is possible.
+
+\textit{The rest of the posterior.} Without the extra components, 1999 of the 2000 draws exceed 25 and 1969 do with errors doubled. With both components 1910 and 1767 do, which no longer meets the
+thresholds. Of the 90 survivors, 62 lie beyond 3.3 au, where a slow orbit looks like a drift, and 28 near 1.3--1.5 au, where the inner orbit may absorb them.
+
+\textit{Proper motion.} The anomaly in DR4 is $(-0.265\pm0.024, -0.288\pm0.018)$ mas yr$^{-1}$ (formal errors). In my model planets b--e give
+$(-0.245\pm0.031, -0.283\pm0.035)$, so no significant anomaly is left over in this comparison.
+
+\section{How robust is the limit?}
+All numbers here are for the model with both extra components, where the limit is weakest.
+
+\textit{One transit and saturation.} Leaving out the transit at 2016.964 lowers the penalty from 111 to 57 and raises the mass limit from 4.7 to 7.1 $M_{\rm Jup}$. With a 1.71 $M_\odot$ star as well, the
+penalty is 24, below 25 even without doubled errors. Six of the nine CCD measurements in that transit are flagged for saturated samples. Such flags fall mostly in Gaia's following field of view, which gives two nearly
+separate data sets: the preceding field alone (28 transits) gives 43 (7.7 $M_{\rm Jup}$) and the following field alone (31 transits) gives 31 (9.2 $M_{\rm Jup}$). Accepting only the CCD flags allowed in Gaia's original orbit
+processing, which removes the saturated measurements and this transit, leaves 34 transits and gives 51 (7.1 $M_{\rm Jup}$).
+
+\textit{Inner signal.} The values above assume a circular 435--507 day orbit. If it may have an eccentricity up to 0.95, the penalty is 98 (5.2 $M_{\rm Jup}$) with all data and 39 (8.2 $M_{\rm Jup}$) with the original flags.
+
+\textit{Time span.} The first and second halves of the data give no exclusion on their own. Every second transit, which keeps the full time span, gives 35 and 37.
+
+\textit{Tilt.} If any orientation is allowed, the smallest penalty for 10 $M_{\rm Jup}$ is 13, and the limit rises to 12.6 $M_{\rm Jup}$. The surviving fits need a large acceleration. If that acceleration has been constant since
+Hipparcos \citep{vanLeeuwen2007}, the long-baseline proper motion limits it to $0\pm0.003$ mas yr$^{-2}$ per axis after planets b--e are removed. Including this in the fit raises the penalty to 63 (6.6 $M_{\rm Jup}$), or 39 (8.3 $M_{\rm Jup}$) with an
+eccentric inner signal. \textbf{This does not hold in general}: for companion eccentricities up to 0.6 as well the penalty is 20, with the original CCD flags it is 5, and a body between 1.3 au and planet e could cause a drift that is not constant.
+
+\textit{Noise and drift.} Raising the added noise from 0.066 to 0.100 mas lowers the penalty to 62, and to 59 if 0.066 mas of extra noise is correlated over one day. If the drift may also change with
+time (two cubic terms), it is 24, although the data do not require such terms.
+
+\section{Could the calibration hide a real signal?}
+I applied the same reduction to 16 companions known from radial velocities around bright stars, at their published periods. Of these, 11 passed my rule on both significance and size, and 14 improved $\chi^2$ by more than 25.
+Twenty stars of nearly the same brightness, with no known companion, gave no signal passing the same rule at periods of 2.3--5 years. This limits the false-signal rate only to below about 14\% (one-sided 95\%). Two of them had DR3 RUWE
+near 1.4 and are quiet in DR4, so a DR3 excess can disappear. I do not know what caused it in HR 8799.
+
+I also injected 1000 companions with random orientations into the real residuals. The fitted size was within $2\sigma$ of the truth for 892, \textbf{below my target of 950}, so the formal errors on sizes fitted in this way are
+too small. Such tests cannot reveal a signal lost earlier in Gaia's processing.
+
+\section{Second analyses}
+A different AI model (GPT-6.3 Astra, OpenAI) worked on these data three times, with its own code each time. First it repeated the basic test from the DR4 file and the published numbers. It was instructed not to read the analysis above, and reports that it did not. The smallest
+penalties it found in the same region are 199, and 131 with a free acceleration (50 and 33 with errors doubled). Later it was given a draft of this note and asked to break the result. It reproduced the penalties and mass limits above, and
+found the dependence on one transit, the surviving tilted orbits, and the effects of correlated noise and cubic drift. I repeated these with my own code, using a simpler form of correlated noise. A third analysis by the same model, from a description of the method and
+without access to my code, repeated the tilted fit with the long baseline. It found 64 where I find 63, a numerical lower bound of 51 for a circular inner signal, and the effect of an eccentric one. It also corrected the epoch I had used for the baseline. All of this uses the same
+Gaia measurements, so it checks the method and not the data.
+
+\section{Conclusion}
+The DR4 epochs disfavor a dark, coplanar companion of 10--15 $M_{\rm Jup}$ at 2--3 au with $e\leq0.2$, the region preferred from DR3. With nominal errors and a 1.47 $M_\odot$ star the limit there is about
+5 $M_{\rm Jup}$. It depends on the noise model, the stellar mass and one transit, but for a 1.47 $M_\odot$ star and nominal errors the region stays disfavored without that transit or the saturated measurements. For tilted orbits the conclusion needs further assumptions and fails for some eccentric ones. This does not show that HR 8799 has no inner companion, and it does not test Gaia's
+candidate at 1.3 au.
+
+\begin{figure}
+\plotone{figure1.pdf}
+\caption{(a) Reconstructed DR3 posterior (gray), the region tested (box), and the largest mass for which an orbit with $\Delta\chi^2\leq25$ was found, for dark coplanar companions with
+$e\leq0.2$ and a stellar mass of 1.47 $M_\odot$. The limits come from a numerical search. (b) DR4 residuals of HR 8799, with the signal of an 11.5 $M_{\rm Jup}$
+companion at 2.28 au on the lowest-penalty orbit found.\label{fig}}
+\end{figure}
+
+\begin{acknowledgments}
+This work uses data from the ESA mission Gaia, processed by the Gaia DPAC, and the NASA Exoplanet Archive and VizieR. The analysis code and
+the draft text were produced with AI systems (Claude, Anthropic; GPT-6.3 Astra, OpenAI, for the second analyses and an internal review). Code and data are at https://github.com/12fn/hr8799-gaia-dr4-companion-test.
+\end{acknowledgments}
+
+\begin{thebibliography}{}
+\bibitem[Gaia Collaboration, Sozzetti et al.(2026)]{Sozzetti2026} Gaia Collaboration, Sozzetti, A., Pinamonti, M., et al. 2026, arXiv:2612.15775
+\bibitem[Hern\'andez et al.(2026)]{Hernandez2026} Hern\'andez, J., Lindegren, L., Klioner, S., et al. 2026, arXiv:2612.03167
+\bibitem[Kervella et al.(2022)]{Kervella2022} Kervella, P., Arenou, F., \& Th\'evenin, F. 2022, A\&A, 657, A7
+\bibitem[Lagrange et al.(2026)]{Lagrange2026} Lagrange, A.-M., Go\'zdziewski, K., Kiefer, F., et al. 2026, arXiv:2609.20996
+\bibitem[Ormel et al.(2026)]{Ormel2026} Ormel, C.~W., Yi, T., \& Huang, S. 2026, arXiv:2611.04332
+\bibitem[van Leeuwen(2007)]{vanLeeuwen2007} van Leeuwen, F. 2007, A\&A, 474, 653
+\bibitem[Zurlo et al.(2022)]{Zurlo2022} Zurlo, A., Go\'zdziewski, K., Lazzoni, C., et al. 2022, A\&A, 666, A133
+\end{thebibliography}
+\end{document}

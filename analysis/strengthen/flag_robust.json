@@ -1,0 +1,185 @@
+{
+ "A": {
+  "transits": 59,
+  "heavily_flagged": 30,
+  "jitter": 0.066,
+  "span": [
+   2014.847,
+   2020.041
+  ],
+  "five": {
+   "chi2": 60.0,
+   "penalty": 222.8,
+   "mass_limit": 4.4
+  },
+  "drift": {
+   "chi2": 55.0,
+   "penalty": 148.2,
+   "mass_limit": 5.1
+  },
+  "both": {
+   "chi2": 25.7,
+   "penalty": 110.9,
+   "mass_limit": 4.7,
+   "any_tilt": {
+    "8": 6.2,
+    "10": 13.3,
+    "12.5": 24.5,
+    "15": 38.4
+   }
+  }
+ },
+ "B": {
+  "transits": 36,
+  "heavily_flagged": 7,
+  "jitter": 0.066,
+  "span": [
+   2014.847,
+   2020.041
+  ],
+  "five": {
+   "chi2": 34.9,
+   "penalty": 154.1,
+   "mass_limit": 4.6
+  },
+  "drift": {
+   "chi2": 34.2,
+   "penalty": 80.6,
+   "mass_limit": 6.5
+  },
+  "both": {
+   "chi2": 9.3,
+   "penalty": 48.7,
+   "mass_limit": 7.4,
+   "any_tilt": {
+    "8": -3.0,
+    "10": -2.2,
+    "12.5": -0.6,
+    "15": 1.5
+   }
+  }
+ },
+ "C": {
+  "transits": 44,
+  "heavily_flagged": 15,
+  "jitter": 0.066,
+  "span": [
+   2014.847,
+   2020.041
+  ],
+  "five": {
+   "chi2": 42.4,
+   "penalty": 172.7,
+   "mass_limit": 4.6
+  },
+  "drift": {
+   "chi2": 40.7,
+   "penalty": 103.7,
+   "mass_limit": 5.8
+  },
+  "both": {
+   "chi2": 13.7,
+   "penalty": 81.6,
+   "mass_limit": 5.7,
+   "any_tilt": {
+    "8": 5.3,
+    "10": 10.8,
+    "12.5": 20.2,
+    "15": 32.7
+   }
+  }
+ },
+ "E": {
+  "transits": 30,
+  "heavily_flagged": 30,
+  "jitter": 0.066,
+  "span": [
+   2014.847,
+   2019.596
+  ],
+  "five": {
+   "chi2": 31.5,
+   "penalty": 60.3,
+   "mass_limit": 7.2
+  },
+  "drift": {
+   "chi2": 27.8,
+   "penalty": 51.0,
+   "mass_limit": 7.8
+  },
+  "both": {
+   "chi2": 13.5,
+   "penalty": 30.0,
+   "mass_limit": 9.2,
+   "any_tilt": {
+    "8": -5.5,
+    "10": -5.6,
+    "12.5": -5.4,
+    "15": -4.8
+   }
+  }
+ },
+ "F": {
+  "transits": 59,
+  "heavily_flagged": 30,
+  "jitter": [
+   0.065,
+   0.065
+  ],
+  "span": [
+   2014.847,
+   2020.041
+  ],
+  "five": {
+   "chi2": 61.1,
+   "penalty": 227.3,
+   "mass_limit": 4.4
+  },
+  "drift": {
+   "chi2": 55.9,
+   "penalty": 151.2,
+   "mass_limit": 5.1
+  },
+  "both": {
+   "chi2": 26.2,
+   "penalty": 112.9,
+   "mass_limit": 4.6,
+   "any_tilt": {
+    "8": 6.4,
+    "10": 13.6,
+    "12.5": 25.0,
+    "15": 39.2
+   }
+  }
+ },
+ "G": {
+  "transits": 59,
+  "heavily_flagged": 30,
+  "jitter": 0.064,
+  "span": [
+   2014.847,
+   2020.041
+  ],
+  "five": {
+   "chi2": 59.9,
+   "penalty": 218.2,
+   "mass_limit": 4.5
+  },
+  "drift": {
+   "chi2": 55.1,
+   "penalty": 143.0,
+   "mass_limit": 5.3
+  },
+  "both": {
+   "chi2": 22.2,
+   "penalty": 110.1,
+   "mass_limit": 4.8,
+   "any_tilt": {
+    "8": 10.6,
+    "10": 18.3,
+    "12.5": 29.8,
+    "15": 43.6
+   }
+  }
+ }
+}

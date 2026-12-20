@@ -1,0 +1,10 @@
+DR3 window: 28 transits 2014.85-2017.38; residual rms 0.091 mas (dof-corrected 0.107); chi2 with 0.066 jitter 26.9 for 23 dof
+   if an extra 0.150 mas (rms, random) were present: expected rms 0.177, 1st percentile 0.113; P(rms <= observed) = 0.0050
+   if an extra 0.200 mas (rms, random) were present: expected rms 0.221, 1st percentile 0.153; P(rms <= observed) = 0.0000
+   if an extra 0.250 mas (rms, random) were present: expected rms 0.267, 1st percentile 0.180; P(rms <= observed) = 0.0000
+   if an extra 0.307 mas (rms, random) were present: expected rms 0.322, 1st percentile 0.221; P(rms <= observed) = 0.0000
+coplanar e<=0.2: all draws >25 100.00%, >100 99.89% | draws that reproduce the DR3 excess (75%): >25 100.000%, >100 100.00%, lowest penalty 57.9 | mean likelihood ratio companion/none: all 4.6e-13, DR3-consistent 8.9e-19
+coplanar e<=0.6: all draws >25 99.99%, >100 99.68% | draws that reproduce the DR3 excess (75%): >25 100.000%, >100 100.00%, lowest penalty 70.7 | mean likelihood ratio companion/none: all 8.1e-08, DR3-consistent 1.5e-21
+any tilt e<=0.2: all draws >25 99.97%, >100 99.07% | draws that reproduce the DR3 excess (69%): >25 100.000%, >100 100.00%, lowest penalty 81.8 | mean likelihood ratio companion/none: all 2.7e-05, DR3-consistent 1.3e-23
+any tilt e<=0.6: all draws >25 99.91%, >100 98.55% | draws that reproduce the DR3 excess (69%): >25 100.000%, >100 99.99%, lowest penalty 52.9 | mean likelihood ratio companion/none: all 0.00012, DR3-consistent 1.9e-17
+exit 0

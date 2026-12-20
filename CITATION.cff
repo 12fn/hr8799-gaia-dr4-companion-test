@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Draft, not peer reviewed. If you use this work, please cite it as below, and cite Lagrange et al. (2026) and Gaia Collaboration, Sozzetti et al. (2026)."
+title: "Gaia DR4 Limits on a Coplanar, Low-eccentricity Companion at 2-3 au in HR 8799"
+type: software
+authors:
+  - family-names: Norris
+    given-names: Finnegan
+    affiliation: Independent researcher
+date-released: 2026-12-20
+url: "https://github.com/12fn/hr8799-gaia-dr4-companion-test"
+repository-code: "https://github.com/12fn/hr8799-gaia-dr4-companion-test"
+license: Apache-2.0
+keywords: [HR 8799, Gaia DR4, astrometry, exoplanets]

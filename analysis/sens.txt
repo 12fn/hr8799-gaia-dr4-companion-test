@@ -1,0 +1,15 @@
+A coplanar e<=0.2: >25 100.00%, >100 99.90% | with DR3 excess: >25 100.000%, >100 100.00%, lowest 107 | a>3.3 au part (13% of weight): >25 100.00%, >100 99.56%
+A any tilt e<=0.6: >25 99.91%, >100 98.60% | with DR3 excess: >25 100.000%, >100 99.99%, lowest 98 | a>3.3 au part (13% of weight): >25 99.34%, >100 94.52%
+B coplanar e<=0.2: >25 100.00%, >100 99.98% | with DR3 excess: >25 100.000%, >100 100.00%, lowest 128 | a>3.3 au part (7% of weight): >25 100.00%, >100 99.86%
+B any tilt e<=0.6: >25 99.97%, >100 99.48% | with DR3 excess: >25 100.000%, >100 100.00%, lowest 86 | a>3.3 au part (7% of weight): >25 99.54%, >100 95.99%
+C coplanar e<=0.2: >25 100.00%, >100 99.08% | with DR3 excess: >25 100.000%, >100 100.00%, lowest 78 | a>3.3 au part (21% of weight): >25 100.00%, >100 97.34%
+C any tilt e<=0.6: >25 99.56%, >100 94.03% | with DR3 excess: >25 100.000%, >100 99.94%, lowest 62 | a>3.3 au part (21% of weight): >25 97.96%, >100 85.73%
+D coplanar e<=0.2: >25 100.00%, >100 99.41% | with DR3 excess: >25 100.000%, >100 99.99%, lowest 85 | a>3.3 au part (26% of weight): >25 100.00%, >100 98.19%
+D any tilt e<=0.6: >25 99.49%, >100 95.69% | with DR3 excess: >25 100.000%, >100 99.97%, lowest 61 | a>3.3 au part (26% of weight): >25 98.10%, >100 87.96%
+A random orbit, e<=0.6 | 0.1x0.1 dex cells with >=1% weight: 28; cells fully above 25: 28; weakest cell 100.0% at a~0.45 m~70
+A random-coplanar orbit, e<=0.6 | 0.1x0.1 dex cells with >=1% weight: 27; cells fully above 25: 27; weakest cell 100.0% at a~0.45 m~72
+A best-coplanar orbit, e<=0.2 | 0.1x0.1 dex cells with >=1% weight: 29; cells fully above 25: 29; weakest cell 100.0% at a~0.45 m~59
+A best-coplanar orbit, e<=0.6 | 0.1x0.1 dex cells with >=1% weight: 30; cells fully above 25: 29; weakest cell 95.0% at a~4.47 m~9
+A best orbit, e<=0.6 | 0.1x0.1 dex cells with >=1% weight: 29; cells fully above 25: 20; weakest cell 0.0% at a~4.47 m~11
+A best orbit, e<=0.2 | 0.1x0.1 dex cells with >=1% weight: 28; cells fully above 25: 25; weakest cell 26.5% at a~4.47 m~11
+exit 0

@@ -1,0 +1,19 @@
+any tilt five smallest penalty and its a, by mass: {10: [70.04, 2.0], 10.5: [78.96, 2.0], 11.5: [98.17, 2.0], 12.5: [119.19, 2.0], 13.5: [142.07, 2.0], 15: [179.95, 2.0]}
+coplanar five star 1.47 all transits penalty 222.76 errors doubled 55.69
+coplanar five star 1.71 all transits penalty 170.83 errors doubled 42.71
+coplanar five star 1.47 without 2016.964 penalty 202.21 errors doubled 50.55
+coplanar five star 1.71 without 2016.964 penalty 159.5 errors doubled 39.88
+any tilt drift smallest penalty and its a, by mass: {10: [33.81, 2.0], 10.5: [39.8, 2.0], 11.5: [52.98, 2.0], 12.5: [67.74, 2.0], 13.5: [84.06, 2.0], 15: [108.44, 3.0]}
+coplanar drift star 1.47 all transits penalty 148.2 errors doubled 37.05
+coplanar drift star 1.71 all transits penalty 115.94 errors doubled 28.99
+coplanar drift star 1.47 without 2016.964 penalty 100.45 errors doubled 25.11
+coplanar drift star 1.71 without 2016.964 penalty 76.5 errors doubled 19.12
+any tilt both smallest penalty and its a, by mass: {10: [13.3, 2.0], 10.5: [15.37, 2.0], 11.5: [19.68, 2.0], 12.5: [24.46, 2.0], 13.5: [29.72, 2.0], 15: [38.43, 2.0]}
+coplanar both star 1.47 all transits penalty 110.94 errors doubled 27.74
+coplanar both star 1.71 all transits penalty 68.65 errors doubled 17.16
+coplanar both star 1.47 without 2016.964 penalty 56.71 errors doubled 14.18
+coplanar both star 1.71 without 2016.964 penalty 24.13 errors doubled 6.03
+
+real	0m15.111s
+user	2m50.400s
+sys	0m3.462s

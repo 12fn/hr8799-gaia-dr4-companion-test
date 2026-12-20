@@ -1,0 +1,20 @@
+star | G | transits | RV minimum size, mas | rms 5-par -> with orbit (published P, e, Tp) | chi2 gain at 5-par jitter (criterion >25) ; gain in -2lnL | fitted size | w astrometry vs RV (mod 180) | inclination | verdict
+HD 216437 b | 5.89 | 87 | 0.316 | 0.126 -> 0.054 | 75 ; 159 | 0.209+-0.011 | 55 vs 65 | 126 | no
+HD 111998 b | 6.00 | 52 | 0.187 | 0.102 -> 0.036 | 46 ; 112 | 0.235+-0.017 | 177 vs 10 | 97 | SURVIVES
+HD 169830 c | 5.78 | 47 | 0.511 | 0.397 -> 0.092 | 44 ; 158 | 0.753+-0.031 | 144 vs 133 | 164 | SURVIVES
+HD 10697 b | 6.10 | 50 | 0.342 | 0.164 -> 0.053 | 44 ; 137 | 0.385+-0.015 | 112 vs 113 | 113 | SURVIVES
+HD 8673 b | 6.22 | 64 | 0.772 | 0.240 -> 0.080 | 57 ; 143 | 0.664+-0.033 | 2 vs 143 | 92 | no
+HD 139357 b | 5.63 | 69 | 0.185 | 0.101 -> 0.065 | 39 ; 57 | 0.163+-0.020 | 86 vs 56 | 107 | SURVIVES
+HD 156846 b | no published periastron time in the default set: cannot be tested by the fixed rule
+HD 213240 b | no published periastron time in the default set: cannot be tested by the fixed rule
+HD 50554 b | 6.70 | 48 | 0.333 | 0.121 -> 0.050 | 39 ; 83 | 0.267+-0.019 | 27 vs 4 | 87 | no
+HD 136118 b | 6.80 | 65 | 0.477 | 0.237 -> 0.051 | 61 ; 208 | 0.515+-0.019 | 140 vs 133 | 132 | SURVIVES
+HD 33564 b | 4.97 | 94 | 0.372 | 0.228 -> 0.157 | 56 ; 87 | 0.441+-0.042 | 75 vs 25 | 115 | SURVIVES
+HD 160691 e | 4.95 | 57 | 0.352 | 0.164 -> 0.159 | 4 ; 4 | 0.081+-0.053 | 37 vs 13 | 57 | no
+HD 160691 b | 4.95 | 57 | 0.354 | 0.164 -> 0.150 | 8 ; 8 | 0.104+-0.042 | 14 vs 39 | 72 | no
+47 UMa b | 4.88 | 72 | 0.346 | 0.210 -> 0.150 | 33 ; 49 | 0.327+-0.043 | 159 vs 154 | 60 | SURVIVES
+HIP 97233 b | 7.07 | 64 | 0.245 | 0.204 -> 0.053 | 61 ; 183 | 0.498+-0.022 | 55 vs 69 | 42 | SURVIVES
+HD 141937 b | 7.09 | 70 | 0.454 | 0.881 -> 0.065 | 72 ; 394 | 1.729+-0.021 | 4 vs 13 | 19 | SURVIVES
+HD 23596 b | 7.10 | 62 | 0.534 | 0.261 -> 0.042 | 60 ; 227 | 0.533+-0.015 | 91 vs 85 | 36 | SURVIVES
+HD 128311 c | 7.17 | 52 | 0.384 | 0.195 -> 0.070 | 45 ; 103 | 0.405+-0.026 | 30 vs 15 | 78 | SURVIVES
+survive by the fixed rule: 11 of 16 testable

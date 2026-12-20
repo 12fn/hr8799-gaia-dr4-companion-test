@@ -1,0 +1,17 @@
+preceding field only (almost no saturation) 28 transits, noise 0.066
+    five chi2 27.8 penalty 127.1 (errors doubled 31.8) mass limit 5.1
+    drift chi2 25.8 penalty 80.1 (errors doubled 20.0) mass limit 6.3
+    inner chi2 5.0 penalty 96.1 (errors doubled 24.0) mass limit 5.1
+    both chi2 4.9 penalty 43.0 (errors doubled 10.8) mass limit 7.7
+following field only (mostly saturated) 31 transits, noise 0.064
+    five chi2 32.4 penalty 63.2 (errors doubled 15.8) mass limit 7.1
+    drift chi2 28.6 penalty 54.5 (errors doubled 13.6) mass limit 7.5
+    inner chi2 18.0 penalty 46.8 (errors doubled 11.7) mass limit 7.7
+    both chi2 14.4 penalty 30.6 (errors doubled 7.6) mass limit 9.2
+both fields 59 transits, noise 0.066
+    five chi2 60.0 penalty 222.8 (errors doubled 55.7) mass limit 4.4
+    drift chi2 55.0 penalty 148.2 (errors doubled 37.0) mass limit 5.1
+    inner chi2 27.5 penalty 162.9 (errors doubled 40.7) mass limit 4.1
+    both chi2 25.7 penalty 110.9 (errors doubled 27.7) mass limit 4.7
+acceleration without inner signal (RA, Dec) mas/yr^2 [ 0.024  -0.0252] +- [0.017  0.0179] chi2 for 2 parameters 5.0
+acceleration with inner signal (RA, Dec) mas/yr^2 [ 0.0101 -0.0208] +- [0.0178 0.018 ] chi2 for 2 parameters 1.9

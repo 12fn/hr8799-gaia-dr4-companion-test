@@ -1,0 +1,23 @@
+free-inclination circular fit: photocentre semi-major axis a0 (mas), equivalent mass, 99.87% upper mass by posterior draws; jitter 0.066 and 2x larger (0.132)
+  a=1.35 a0=0.113 m=5.30 upper=9.4 | inflated errors: upper=12.2 | signal expected for 10 MJup 0.214 mas
+  a=2.00 a0=0.050 m=1.58 upper=4.5 | inflated errors: upper=6.5 | signal expected for 10 MJup 0.318 mas
+  a=2.28 a0=0.022 m=0.62 upper=3.3 | inflated errors: upper=5.2 | signal expected for 10 MJup 0.362 mas
+  a=2.50 a0=0.023 m=0.59 upper=3.2 | inflated errors: upper=5.0 | signal expected for 10 MJup 0.397 mas
+  a=2.72 a0=0.044 m=1.02 upper=3.3 | inflated errors: upper=5.0 | signal expected for 10 MJup 0.432 mas
+  a=3.09 a0=0.054 m=1.09 upper=3.0 | inflated errors: upper=4.5 | signal expected for 10 MJup 0.491 mas
+  a=3.33 a0=0.056 m=1.06 upper=3.0 | inflated errors: upper=4.8 | signal expected for 10 MJup 0.529 mas
+injection: add Lagrange Model companions (coplanar circular, 200 random phases) to the real residuals, recover mass
+  m=10.00 a=3.09: recovered 10.09 +- 0.42; 5-par residual rms would be 0.237-0.294 mas (real data: 0.092)
+  m=11.00 a=2.72: recovered 11.08 +- 0.39; 5-par residual rms would be 0.252-0.292 mas (real data: 0.092)
+  m=11.46 a=2.28: recovered 11.50 +- 0.35; 5-par residual rms would be 0.238-0.264 mas (real data: 0.092)
+  m=14.00 a=3.33: recovered 14.13 +- 0.44; 5-par residual rms would be 0.329-0.403 mas (real data: 0.092)
+drop |resid|>0.2 mas: 1 transits removed; [(1.347, np.float64(5.18)), (2.28, np.float64(0.72)), (2.72, np.float64(1.03)), (3.33, np.float64(1.06))]
+Hill spacing (mutual Hill radii) and Wisdom overlap edges
+  Lagrange 11.5 MJ@2.28 + JWST 2@6.77        Delta=6.9 (two-planet Hill-stable if >3.46)
+  Lagrange 14@3.33 + JWST 7@5.9 (worst)      Delta=3.4 (two-planet Hill-stable if >3.46)
+  DR4 5@1.35 + JWST 2@6.77                   Delta=11.6 (two-planet Hill-stable if >3.46)
+  JWST 2@6.77 + e                            Delta=6.4 (two-planet Hill-stable if >3.46)
+  JWST 2@7.9 + e                             Delta=5.4 (two-planet Hill-stable if >3.46)
+  JWST 7@7.9 + e                             Delta=4.7 (two-planet Hill-stable if >3.46)
+  e + d                                      Delta=3.2 (two-planet Hill-stable if >3.46)
+  chaotic zone edges: outside Lagrange 14 MJ@3.33: 4.63 au; inside e (7.4 MJ, 16.1 au) circular: 10.85 au; measured from e pericentre (13.8): 8.55 au

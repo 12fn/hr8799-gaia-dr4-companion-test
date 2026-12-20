@@ -1,0 +1,8 @@
+HD 8673 b refined: P 1820 d e 0.81 size 0.749+-0.033 mas w 148 i 92 rms 0.053 | published P 1645 e 0.73
+HD 50554 b refined: P 1309 d e 0.48 size 0.274+-0.027 mas w 178 i 86 rms 0.047 | published P 1240 e 0.48
+HD 33564 b refined: P 404 d e 0.32 size 0.403+-0.031 mas w 69 i 114 rms 0.151 | published P 388 e 0.34
+HD 10697 b refined: P 1073 d e 0.21 size 0.387+-0.030 mas w 59 i 113 rms 0.048 | published P 1075 e 0.10
+real_0.2 [('P 0.0-1.0', 209, '2sig 90%', 'median size ratio 1.033'), ('P 1.0-2.6', 194, '2sig 86%', 'median size ratio 1.058'), ('P 2.6-5.2', 488, '2sig 95%', 'median size ratio 1.039'), ('P 5.2-8.0', 85, '2sig 68%', 'median size ratio 1.156'), ('P 8.0-20.0', 24, '2sig 58%', 'median size ratio 0.791')]
+gauss_0.2 [('P 0.0-1.0', 206, '2sig 96%', 'median size ratio 1.018'), ('P 1.0-2.6', 194, '2sig 94%', 'median size ratio 1.016'), ('P 2.6-5.2', 479, '2sig 95%', 'median size ratio 1.020'), ('P 5.2-8.0', 98, '2sig 87%', 'median size ratio 1.044'), ('P 8.0-20.0', 23, '2sig 70%', 'median size ratio 0.839')]
+real_0.6 [('P 0.0-1.0', 210, '2sig 92%', 'median size ratio 1.051'), ('P 1.0-2.6', 176, '2sig 85%', 'median size ratio 1.049'), ('P 2.6-5.2', 495, '2sig 89%', 'median size ratio 1.054'), ('P 5.2-8.0', 97, '2sig 81%', 'median size ratio 1.099'), ('P 8.0-20.0', 22, '2sig 68%', 'median size ratio 0.916')]
+exit 0

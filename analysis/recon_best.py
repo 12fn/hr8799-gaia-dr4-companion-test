@@ -1,0 +1,1 @@
+import sys; V=sys.argv[1]; sys.argv[1]='9'; exec(open('designA.py').read().replace("ord(JOB)","ord(V)").replace("{JOB}","best_{V}")); rep(V+' best-coplanar orbit, e<=0.2',*run(V,1000,'best-coplanar',.2))

@@ -1,0 +1,5 @@
+long-baseline motion: DR3 108.526 -49.675 | DR4 108.509 -49.683 (+-0.023, 0.017) | Kervella+2022 108.527 -49.676
+DR3: anomaly (-0.242+-0.061, -0.365+-0.062), size 0.438 mas/yr, chi2 against zero 50 (2 dof) | planets b-e predict (-0.218+-0.027, -0.300+-0.036) | left over (-0.024, -0.065), chi2 0.9 (2 dof) | predicted acceleration (-0.0314, -0.0017) mas/yr2
+DR4 5-parameter: anomaly (-0.265+-0.024, -0.287+-0.018), size 0.390 mas/yr, chi2 against zero 377 (2 dof) | planets b-e predict (-0.245+-0.031, -0.283+-0.035) | left over (-0.020, -0.004), chi2 0.4 (2 dof) | predicted acceleration (-0.0302, 0.0012) mas/yr2
+DR4 with its 471-d orbit: anomaly (-0.261+-0.024, -0.275+-0.019), size 0.379 mas/yr, chi2 against zero 333 (2 dof) | planets b-e predict (-0.240+-0.031, -0.277+-0.035) | left over (-0.021, 0.002), chi2 0.6 (2 dof) | predicted acceleration (-0.0296, 0.0011) mas/yr2
+my free acceleration, planets NOT removed: (-0.0063+-0.0163, -0.0241+-0.0172); Gaia orbit+acceleration solution (-0.0381+-0.0121, -0.0086+-0.0162)

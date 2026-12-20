@@ -1,0 +1,2 @@
+no companion: chi2 60.0 for 59 transits, 5 parameters
+B best-coplanar orbit, e<=0.2                  n=1000 | >25: 100.00%  >100 (errors doubled): 99.40% | min 29, 1st pct 134, median 583 | 2-3 au mode only: 100.00% / 99.33% | worst at a=4.97 m=6.3  [44 s]

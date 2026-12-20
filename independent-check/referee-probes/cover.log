@@ -1,0 +1,20 @@
+target chi2 54.0 amin 1.9978539986098491 db [0.33758022] min sb 24.91869334043313 max angle sine 0.01354726813324482
+0 1 remaining fraction 1 elapsed 0.01
+1 2 remaining fraction 1 elapsed 0.01
+2 4 remaining fraction 1 elapsed 0.01
+3 8 remaining fraction 1 elapsed 0.02
+4 16 remaining fraction 1 elapsed 0.02
+5 32 remaining fraction 1 elapsed 0.04
+6 64 remaining fraction 1 elapsed 0.07
+7 128 remaining fraction 1 elapsed 0.13
+8 256 remaining fraction 0.8476562 elapsed 0.23
+9 434 remaining fraction 0.6777344 elapsed 0.38
+10 694 remaining fraction 0.4589844 elapsed 0.60
+11 940 remaining fraction 0.2905273 elapsed 0.89
+12 1190 remaining fraction 0.1901855 elapsed 1.48
+13 1558 remaining fraction 0.1046143 elapsed 2.07
+14 1714 remaining fraction 0.05395508 elapsed 2.68
+15 1768 remaining fraction 0.01889038 elapsed 3.43
+16 1238 remaining fraction 0.002624512 elapsed 3.77
+17 344 remaining fraction 0 elapsed 3.83
+COVERED. Outer cells checked 10391

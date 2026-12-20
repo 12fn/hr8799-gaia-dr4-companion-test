@@ -1,0 +1,5 @@
+Running as unit: hr8799-b.scope; invocation ID: 3865229be8d2486db4ea8b6028ff33e6
+real residuals, e<=0.2: detected (>25) 100.0% ; a0 within 2 sigma 89.2% (P<5.2 yr: 92.0%) ; within 20% of truth 83.3% ; period within 10%: 85.4% (P<5.2 yr 94.7%) [174 s]
+gauss residuals, e<=0.2: detected (>25) 100.0% ; a0 within 2 sigma 93.8% (P<5.2 yr: 95.2%) ; within 20% of truth 90.1% ; period within 10%: 88.7% (P<5.2 yr 97.4%) [352 s]
+real residuals, e<=0.6: detected (>25) 100.0% ; a0 within 2 sigma 88.0% (P<5.2 yr: 89.2%) ; within 20% of truth 75.8% ; period within 10%: 84.4% (P<5.2 yr 94.0%) [518 s]
+exit 0

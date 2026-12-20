@@ -1,0 +1,9 @@
+referee 4.024 au orbit: 64.31 (or 20.68) ; our refined minimum there 20.68
+{"ms": 1.47, "acceleration": false, "gaia_signal": false, "chi2_without": 59.99, "period_without": null, "penalty": 222.76, "doubled": 55.69, "a": 2.0, "m": 10.0, "e": 0.2, "period_with": null}
+{"ms": 1.47, "acceleration": false, "gaia_signal": true, "chi2_without": 27.54, "period_without": 483.0, "penalty": 162.87, "doubled": 40.72, "a": 2.0, "m": 10.0, "e": 0.2, "period_with": 507.0}
+{"ms": 1.47, "acceleration": true, "gaia_signal": false, "chi2_without": 54.95, "period_without": null, "penalty": 148.2, "doubled": 37.05, "a": 2.0, "m": 10.0, "e": 0.2, "period_with": null}
+{"ms": 1.47, "acceleration": true, "gaia_signal": true, "chi2_without": 25.74, "period_without": 477.0, "penalty": 110.94, "doubled": 27.74, "a": 2.0, "m": 10.0, "e": 0.2, "period_with": 507.0}
+{"ms": 1.71, "acceleration": false, "gaia_signal": false, "chi2_without": 59.99, "period_without": null, "penalty": 170.83, "doubled": 42.71, "a": 2.0, "m": 10.0, "e": 0.2, "period_with": null}
+{"ms": 1.71, "acceleration": false, "gaia_signal": true, "chi2_without": 27.54, "period_without": 483.0, "penalty": 119.18, "doubled": 29.8, "a": 2.0, "m": 10.0, "e": 0.2, "period_with": 501.0}
+{"ms": 1.71, "acceleration": true, "gaia_signal": false, "chi2_without": 54.95, "period_without": null, "penalty": 115.94, "doubled": 28.99, "a": 2.08, "m": 10.0, "e": 0.2, "period_with": null}
+{"ms": 1.71, "acceleration": true, "gaia_signal": true, "chi2_without": 25.74, "period_without": 477.0, "penalty": 68.65, "doubled": 17.16, "a": 2.0, "m": 10.0, "e": 0.2, "period_with": 477.0}
