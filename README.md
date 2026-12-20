@@ -66,7 +66,7 @@ A literature search up to 20 December 2026 found no earlier published test of th
 | `analysis/` | Main analysis. `dr4_fit.py` reads the epochs and removes the known planets; `engine.py` finds the lowest penalty for a given mass and distance |
 | `analysis/strengthen/` | Plans written before the later tests, their outputs, and a summary in `RESULTS-noise-drift.md` |
 | `analysis/papers/` | The public Gaia DR4 epoch file for HR 8799 |
-| `independent-check/` | The second analysis: report, code and logs |
+| `independent-check/` | The second analysis: report, code and logs. `bash reproduce.sh --verify` repeats its checks; `data/` holds copies of the two input files it reads |
 
 To repeat the main steps (Python 3 with NumPy, SciPy and Matplotlib), run these inside `analysis/`:
 
@@ -80,7 +80,9 @@ python3 ecc_inner_cop.py  # same plane, eccentric inner signal
 python3 ecc_inner.py      # any tilt, eccentric inner signal
 ```
 
-Some scripts start 12-14 processes. `recon.py`, which rebuilds the DR3 posterior, needs an image of Figure 3 of Lagrange et al. (2026). It is not included for copyright reasons, so `designA.py`, `dr3cons.py`, `inject.py` and `figure2.py` cannot be rerun without it; their outputs are stored. The comparison stars' epoch files are not included either; `fetch_epochs.py` downloads them from the ESA archive. These steps have not yet been rerun from a fresh copy of this repository.
+Some scripts start 12-14 processes. `recon.py`, which rebuilds the DR3 posterior, needs an image of Figure 3 of Lagrange et al. (2026). It is not included for copyright reasons, so `designA.py`, `dr3cons.py`, `inject.py` and `figure2.py` cannot be rerun without it; their outputs are stored. The comparison stars' epoch files are not included either; `fetch_epochs.py` downloads them from the ESA archive. Several scripts rewrite their stored outputs (for example `dr4_mass_limits.json`, `hip_joint.json`), so a rerun leaves the git tree changed, usually only in the last digits.
+
+**Rerun from a fresh copy (20 December 2026,** Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Linux aarch64, 4 cores, on a second machine): `independent-check/reproduce.sh --verify` passed (largest chi-squared difference from direct least squares 9e-12 over 91 fits; both lower-bound checks covered). `dr4_fit.py`, `hip_joint.py` (all 12 rows within 0.1 of the stored values) and `leave_out.py` (all penalties within 0.5) ran without errors. The other scripts have not been rerun from a fresh copy.
 
 ## Cite and license
 
