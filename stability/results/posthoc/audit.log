@@ -1,0 +1,18 @@
+C 40 20 Counter({'intact': 20}) Counter({('0', '0'): 20})
+by mass Counter({('8', 'intact'): 13, ('9', 'intact'): 5, ('10', 'intact'): 2})
+share_e_le_02 min median mean max 0.3397137186 0.8948294304 0.765828857905 0.9952650316
+f_emax min median mean max 0.2001327312 0.20041716055 0.200450060965 0.2013033576
+energy_rel_peak_sampled min median mean max 2.460223855e-12 4.860690288e-12 4.32040590135e-12 5.900179712e-12
+T 10 46 Counter({'intact': 46}) Counter({('0', '0'): 46})
+by mass Counter({('8', 'intact'): 35, ('9', 'intact'): 9, ('10', 'intact'): 2})
+share_e_le_02 min median mean max 0.0008984412114 0.0903491474 0.1383045398421826 0.4870474337
+f_emax min median mean max 0.2183499055 0.3513387152 0.3617426433869565 0.5510211787
+energy_rel_peak_sampled min median mean max 4.910343137e-13 1.2021072675e-12 1.162761183047826e-12 2.02496537e-12
+Selection verified ['T1159_2', 'T1163_2', 'T1164_2', 'T1169_2', 'T1170_2', 'T1177_2', 'T1178_2', 'T1185_2', 'T1194_2', 'T1227_2', 'T1232_2', 'T1094_2', 'T1073_2', 'T2156_2', 'T1050_2', 'T2163_2', 'T1055_2', 'T1118_2', 'T2186_2', 'T1107_2']
+T 40 20 Counter({'intact': 20}) Counter({('0', '0'): 20})
+by mass Counter({('9', 'intact'): 9, ('8', 'intact'): 9, ('10', 'intact'): 2})
+share_e_le_02 min median mean max 0.001038954387 0.1285056162 0.1415130215265 0.3142901098
+f_emax min median mean max 0.2284833036 0.3614616781 0.3625319707 0.5126096517
+energy_rel_peak_sampled min median mean max 3.252657703e-12 4.4746458385000005e-12 4.3751987408e-12 5.344735012e-12
+control row overlap {'1050'}
+Verified 86 outcomes against states including 60 extensions and 26 existing records

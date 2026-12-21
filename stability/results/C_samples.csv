@@ -1,0 +1,4 @@
+Myr,gate,N,known,unknown,broken,broken_pct_grid,broken_pct_known,strained,strained_pct_grid,strained_pct_known,intact,intact_pct_grid,intact_pct_known,loss_i,disruption_ii,both_events,i_without_ii_outer_10k_at_stop,strained_q,strained_rms,strained_q+rms,survived,median_share_e_le_02,survivor_median_share_e_le_02,survivor_median_f_emax
+1,pass,484,484,0,0,0.0,0.0,0,0.0,0.0,484,100.0,100.0,0,0,0,0,0,0,0,484,0.8930202334499999,0.8930202334499999,0.20039412755000002
+10,pass,60,60,0,0,0.0,0.0,0,0.0,0.0,60,100.0,100.0,0,0,0,0,0,0,0,60,0.9070296983999999,0.9070296983999999,0.20041384165
+40,pass,20,20,0,0,0.0,0.0,0,0.0,0.0,20,100.0,100.0,0,0,0,0,0,0,0,20,0.8948294304,0.8948294304,0.20041716055

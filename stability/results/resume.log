@@ -1,0 +1,1377 @@
+Sun Dec 20 10:35:33 2026 /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-r2d719c111000442a99080a1856757c8d.scope {5, 6, 7, 8, 9, 15, 16, 17, 18, 19} tmp/native/librebound.so Sun Dec 20 18:32:45 2026
+Sun Dec 20 10:35:33 2026 high-1C queued 72
+Sun Dec 20 10:36:04 2026 high-1C 1 72 C5676_0 intact  yr 1000000 err 4.5e-14 cpu 41.7 peakMB 62.0
+Sun Dec 20 10:36:07 2026 high-1C 2 72 C5699_0 intact  yr 1000000 err 1.2e-13 cpu 41.8 peakMB 63.9
+Sun Dec 20 10:36:15 2026 high-1C 3 72 C2156_0 intact  yr 1000000 err 1.1e-13 cpu 74.0 peakMB 64.3
+Sun Dec 20 10:36:24 2026 high-1C 4 72 C1119_0 intact  yr 1000000 err 2.1e-13 cpu 76.4 peakMB 64.7
+Sun Dec 20 10:36:41 2026 high-1C 5 72 C1154_0 intact  yr 1000000 err 5.6e-14 cpu 76.6 peakMB 65.2
+Sun Dec 20 10:36:43 2026 high-1C 6 72 C1115_0 intact  yr 1000000 err 1.1e-13 cpu 76.8 peakMB 65.7
+Sun Dec 20 10:36:43 2026 high-1C 7 72 C2214_0 intact  yr 1000000 err 4.2e-14 cpu 73.5 peakMB 65.8
+Sun Dec 20 10:36:45 2026 high-1C 8 72 C2151_0 intact  yr 1000000 err 4.7e-14 cpu 73.9 peakMB 66.3
+Sun Dec 20 10:36:46 2026 high-1C 9 72 C1155_0 intact  yr 1000000 err 9.9e-14 cpu 76.6 peakMB 66.6
+Sun Dec 20 10:36:46 2026 high-1C 10 72 C2204_0 intact  yr 1000000 err 1.5e-13 cpu 73.7 peakMB 66.6
+Sun Dec 20 10:36:53 2026 high-1C 11 72 C5149_0 intact  yr 1000000 err 1.3e-13 cpu 43.2 peakMB 67.7
+Sun Dec 20 10:37:00 2026 high-1C 12 72 C5670_0 intact  yr 1000000 err 1.5e-13 cpu 42.1 peakMB 67.7
+Sun Dec 20 10:37:10 2026 high-1C 13 72 C5133_0 intact  yr 1000000 err 1.1e-13 cpu 42.9 peakMB 67.7
+Sun Dec 20 10:37:25 2026 high-1C 14 72 C5674_0 intact  yr 1000000 err 1.8e-13 cpu 41.9 peakMB 67.7
+Sun Dec 20 10:37:26 2026 high-1C 15 72 C5686_0 intact  yr 1000000 err 1.3e-13 cpu 42.2 peakMB 67.7
+Sun Dec 20 10:37:26 2026 high-1C 16 72 C1148_0 intact  yr 1000000 err 1.8e-13 cpu 76.6 peakMB 67.7
+Sun Dec 20 10:37:30 2026 high-1C 17 72 C5716_0 intact  yr 1000000 err 9.4e-14 cpu 42.7 peakMB 67.7
+Sun Dec 20 10:37:30 2026 high-1C 18 72 C4683_0 intact  yr 1000000 err 1.8e-13 cpu 44.2 peakMB 67.7
+Sun Dec 20 10:37:38 2026 high-1C 19 72 C4675_0 intact  yr 1000000 err 6.3e-14 cpu 44.5 peakMB 67.7
+Sun Dec 20 10:37:43 2026 high-1C 20 72 C5135_0 intact  yr 1000000 err 9.2e-14 cpu 42.9 peakMB 67.7
+Sun Dec 20 10:37:57 2026 high-1C 21 72 C2207_0 intact  yr 1000000 err 8.9e-14 cpu 73.8 peakMB 67.8
+Sun Dec 20 10:38:06 2026 high-1C 22 72 C1144_0 intact  yr 1000000 err 8.6e-14 cpu 76.4 peakMB 68.0
+Sun Dec 20 10:38:25 2026 high-1C 23 72 C5710_0 intact  yr 1000000 err 2.8e-14 cpu 42.0 peakMB 68.2
+Sun Dec 20 10:38:32 2026 high-1C 24 72 C1086_0 intact  yr 1000000 err 4.8e-14 cpu 77.3 peakMB 68.3
+Sun Dec 20 10:38:42 2026 high-1C 25 72 C2896_0 intact  yr 1000000 err 2.6e-13 cpu 71.4 peakMB 68.4
+Sun Dec 20 10:38:48 2026 high-1C 26 72 C1116_0 intact  yr 1000000 err 1.6e-13 cpu 76.9 peakMB 68.6
+Sun Dec 20 10:38:48 2026 high-1C 27 72 C2200_0 intact  yr 1000000 err 1.2e-13 cpu 74.1 peakMB 68.6
+Sun Dec 20 10:38:53 2026 high-1C 28 72 C1135_0 intact  yr 1000000 err 5.9e-14 cpu 76.8 peakMB 68.6
+Sun Dec 20 10:38:53 2026 high-1C 29 72 C1132_0 intact  yr 1000000 err 7.1e-14 cpu 76.6 peakMB 68.6
+Sun Dec 20 10:39:05 2026 high-1C 30 72 C1130_0 intact  yr 1000000 err 7e-14 cpu 76.7 peakMB 68.6
+Sun Dec 20 10:39:10 2026 high-1C 31 72 C5156_0 intact  yr 1000000 err 1.3e-13 cpu 42.9 peakMB 68.6
+Sun Dec 20 10:39:15 2026 high-1C 32 72 C2202_0 intact  yr 1000000 err 8.8e-14 cpu 73.8 peakMB 68.6
+Sun Dec 20 10:39:27 2026 high-1C 33 72 C1073_0 intact  yr 1000000 err 1.2e-13 cpu 77.3 peakMB 68.6
+Sun Dec 20 10:39:30 2026 high-1C 34 72 C5697_0 intact  yr 1000000 err 1.2e-13 cpu 42.1 peakMB 68.6
+Sun Dec 20 10:39:35 2026 high-1C 35 72 C5693_0 intact  yr 1000000 err 1.4e-13 cpu 42.0 peakMB 68.6
+Sun Dec 20 10:39:51 2026 high-1C 36 72 C1077_0 intact  yr 1000000 err 8.2e-14 cpu 77.9 peakMB 68.6
+Sun Dec 20 10:40:01 2026 high-1C 37 72 C1060_0 intact  yr 1000000 err 2.4e-13 cpu 77.0 peakMB 68.7
+Sun Dec 20 10:40:05 2026 high-1C 38 72 C1096_0 intact  yr 1000000 err 1.4e-13 cpu 76.6 peakMB 68.9
+Sun Dec 20 10:40:11 2026 high-1C 39 72 C1118_0 intact  yr 1000000 err 1.5e-13 cpu 76.8 peakMB 69.1
+Sun Dec 20 10:40:15 2026 high-1C 40 72 C5157_0 intact  yr 1000000 err 1.4e-13 cpu 43.0 peakMB 69.1
+Sun Dec 20 10:40:24 2026 high-1C 41 72 C1108_0 intact  yr 1000000 err 1.8e-13 cpu 77.0 peakMB 69.1
+Sun Dec 20 10:40:30 2026 high-1C 42 72 C1103_0 intact  yr 1000000 err 1.2e-13 cpu 78.1 peakMB 69.1
+Sun Dec 20 10:40:34 2026 high-1C 43 72 C1146_0 intact  yr 1000000 err 1.8e-13 cpu 76.6 peakMB 69.3
+Sun Dec 20 10:40:45 2026 high-1C 44 72 C1156_0 intact  yr 1000000 err 1.6e-13 cpu 76.9 peakMB 69.5
+Sun Dec 20 10:40:50 2026 high-1C 45 72 C5709_0 intact  yr 1000000 err 8.2e-14 cpu 42.9 peakMB 69.5
+Sun Dec 20 10:40:52 2026 high-1C 46 72 C2166_0 intact  yr 1000000 err 2.5e-13 cpu 75.0 peakMB 69.5
+Sun Dec 20 10:40:54 2026 high-1C 47 72 C5701_0 intact  yr 1000000 err 1.5e-13 cpu 42.2 peakMB 69.5
+Sun Dec 20 10:41:11 2026 high-1C 48 72 C1045_0 intact  yr 1000000 err 2e-13 cpu 77.1 peakMB 69.5
+Sun Dec 20 10:41:13 2026 high-1C 49 72 C5139_0 intact  yr 1000000 err 1.4e-13 cpu 42.8 peakMB 69.5
+Sun Dec 20 10:41:19 2026 high-1C 50 72 C1105_0 intact  yr 1000000 err 2.1e-13 cpu 76.8 peakMB 69.5
+Sun Dec 20 10:41:27 2026 high-1C 51 72 C2891_0 intact  yr 1000000 err 1.7e-13 cpu 71.5 peakMB 69.5
+Sun Dec 20 10:41:39 2026 high-1C 52 72 C2209_0 intact  yr 1000000 err 8.7e-14 cpu 74.3 peakMB 69.5
+Sun Dec 20 10:41:51 2026 high-1C 53 72 C2212_0 intact  yr 1000000 err 1.3e-13 cpu 76.3 peakMB 69.5
+Sun Dec 20 10:42:01 2026 high-1C 54 72 C5690_0 intact  yr 1000000 err 3.5e-14 cpu 42.0 peakMB 69.5
+Sun Dec 20 10:42:03 2026 high-1C 55 72 C1048_0 intact  yr 1000000 err 1.7e-13 cpu 77.0 peakMB 69.5
+Sun Dec 20 10:42:06 2026 high-1C 56 72 C2892_0 intact  yr 1000000 err 2.2e-13 cpu 71.3 peakMB 69.5
+Sun Dec 20 10:42:07 2026 high-1C 57 72 C1065_0 intact  yr 1000000 err 2.4e-13 cpu 76.4 peakMB 69.5
+Sun Dec 20 10:42:07 2026 high-1C 58 72 C2193_0 intact  yr 1000000 err 9.2e-14 cpu 74.2 peakMB 69.5
+Sun Dec 20 10:42:27 2026 high-1C 59 72 C2165_0 intact  yr 1000000 err 1.1e-13 cpu 73.8 peakMB 69.5
+Sun Dec 20 10:42:28 2026 high-1C 60 72 C1114_0 intact  yr 1000000 err 6.4e-14 cpu 76.7 peakMB 69.5
+Sun Dec 20 10:42:44 2026 high-1C 61 72 C1113_0 intact  yr 1000000 err 2e-13 cpu 76.7 peakMB 69.5
+Sun Dec 20 10:42:46 2026 high-1C 62 72 C4664_0 intact  yr 1000000 err 1.7e-13 cpu 44.2 peakMB 69.5
+Sun Dec 20 10:42:51 2026 high-1C 63 72 C2895_0 intact  yr 1000000 err 2.6e-13 cpu 72.0 peakMB 69.5
+Sun Dec 20 10:42:51 2026 high-1C 64 72 C5708_0 intact  yr 1000000 err 2.8e-14 cpu 44.2 peakMB 69.7
+Sun Dec 20 10:43:09 2026 high-1C 65 72 C1100_0 intact  yr 1000000 err 3.2e-13 cpu 77.4 peakMB 69.7
+Sun Dec 20 10:43:09 2026 high-1C 66 72 C5687_0 intact  yr 1000000 err 5.5e-14 cpu 42.1 peakMB 69.7
+Sun Dec 20 10:43:21 2026 high-1C 67 72 C1101_0 intact  yr 1000000 err 7.6e-14 cpu 76.4 peakMB 69.7
+Sun Dec 20 10:43:21 2026 high-1C 68 72 C2211_0 intact  yr 1000000 err 1.3e-13 cpu 73.6 peakMB 69.7
+Sun Dec 20 10:43:22 2026 high-1C 69 72 C2203_0 intact  yr 1000000 err 4.7e-14 cpu 73.9 peakMB 69.7
+Sun Dec 20 10:43:29 2026 high-1C 70 72 C5142_0 intact  yr 1000000 err 5.1e-14 cpu 42.5 peakMB 69.7
+Sun Dec 20 10:43:44 2026 high-1C 71 72 C1079_0 intact  yr 1000000 err 1.2e-13 cpu 76.0 peakMB 69.7
+Sun Dec 20 10:44:00 2026 high-1C 72 72 C1040_0 intact  yr 1000000 err 1e-13 cpu 75.7 peakMB 69.7
+Sun Dec 20 10:44:00 2026 high-1C complete 72 of 72
+Sun Dec 20 10:44:00 2026 end, peak memory bytes 70332416
+
+Sun Dec 20 10:44:02 2026 /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-r103346fbce1a446d8b20eb84269153c4.scope {5, 6, 7, 8, 9, 15, 16, 17, 18, 19} tmp/native/librebound.so Sun Dec 20 18:32:45 2026
+Sun Dec 20 10:44:02 2026 high-1C queued 0
+Sun Dec 20 10:44:02 2026 high-1T queued 968
+Sun Dec 20 10:44:03 2026 high-1T 1 968 T5726_2 1000000 broken impact_Sf yr 22569 err 1.2e-12 cpu 1.6 peakMB 74.9
+Sun Dec 20 10:45:00 2026 high-1T 2 968 T5726_1 1000000 broken distance_c yr 1000000 err 5.5e-14 cpu 58.2 peakMB 79.0
+Sun Dec 20 10:45:36 2026 high-1T 3 968 T2155_2 1000000 intact  yr 1000000 err 1.3e-13 cpu 93.8 peakMB 79.4
+Sun Dec 20 10:45:55 2026 high-1T 4 968 T2155_1 1000000 strained rms yr 1000000 err 2.7e-13 cpu 112.4 peakMB 79.7
+Sun Dec 20 10:46:04 2026 high-1T 5 968 T2239_2 1000000 strained rms yr 1000000 err 7.9e-13 cpu 121.6 peakMB 80.0
+Sun Dec 20 10:46:20 2026 high-1T 6 968 T1268_2 1000000 strained rms yr 1000000 err 4e-13 cpu 138.4 peakMB 80.2
+Sun Dec 20 10:46:21 2026 high-1T 7 968 T1279_1 1000000 broken distance_c yr 1000000 err 3.8e-13 cpu 137.4 peakMB 80.4
+Sun Dec 20 10:46:22 2026 high-1T 8 968 T1273_2 1000000 broken impact_Sf yr 207000 err 2.4e-12 cpu 26.8 peakMB 80.4
+Sun Dec 20 10:46:23 2026 high-1T 9 968 T2239_1 1000000 strained rms yr 1000000 err 9.6e-13 cpu 140.9 peakMB 80.4
+Sun Dec 20 10:46:24 2026 high-1T 10 968 T1268_1 1000000 strained rms yr 1000000 err 3.4e-13 cpu 142.0 peakMB 80.4
+Sun Dec 20 10:46:26 2026 high-1T 11 968 T5165_2 1000000 broken impact_Sf yr 56155 err 1.8e-12 cpu 4.5 peakMB 80.5
+Sun Dec 20 10:46:28 2026 high-1T 12 968 T1278_2 1000000 strained q+rms yr 1000000 err 1.7e-12 cpu 145.1 peakMB 80.5
+Sun Dec 20 10:46:34 2026 high-1T 13 968 T1278_1 1000000 broken distance_e+distance_d yr 1000000 err 5.6e-13 cpu 151.8 peakMB 80.6
+Sun Dec 20 10:46:53 2026 high-1T 14 968 T5165_1 1000000 broken escape_b yr 455022 err 3.8e-12 cpu 30.8 peakMB 81.5
+Sun Dec 20 10:47:00 2026 high-1T 15 968 T1151_1 1000000 broken impact_Sf yr 275456 err 2.3e-12 cpu 36.2 peakMB 81.7
+Sun Dec 20 10:47:02 2026 high-1T 16 968 T1276_2 1000000 broken impact_Sf yr 246340 err 3e-12 cpu 34.3 peakMB 81.7
+Sun Dec 20 10:47:20 2026 high-1T 17 968 T1257_2 1000000 broken impact_Sf yr 207436 err 5e-12 cpu 26.7 peakMB 81.7
+Sun Dec 20 10:47:34 2026 high-1T 18 968 T1279_2 1000000 strained q+rms yr 1000000 err 8.9e-12 cpu 152.3 peakMB 81.7
+Sun Dec 20 10:47:36 2026 high-1T 19 968 T1273_1 1000000 strained rms yr 1000000 err 9.5e-14 cpu 119.7 peakMB 81.8
+Sun Dec 20 10:47:53 2026 high-1T 20 968 T1237_1 1000000 strained rms yr 1000000 err 8.4e-14 cpu 108.1 peakMB 81.8
+Sun Dec 20 10:48:09 2026 high-1T 21 968 T1151_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 101.9 peakMB 81.8
+Sun Dec 20 10:48:44 2026 high-1T 22 968 T1237_2 1000000 strained q+rms yr 1000000 err 3.7e-12 cpu 141.2 peakMB 81.8
+Sun Dec 20 10:48:48 2026 high-1T 23 968 T1257_1 1000000 strained rms yr 1000000 err 4.3e-13 cpu 132.7 peakMB 81.8
+Sun Dec 20 10:48:51 2026 high-1T 24 968 T1276_1 1000000 strained rms yr 1000000 err 4.3e-13 cpu 142.2 peakMB 81.9
+Sun Dec 20 10:48:54 2026 high-1T 25 968 T1187_1 1000000 broken impact_Sf yr 47155 err 7.5e-12 cpu 5.6 peakMB 81.9
+Sun Dec 20 10:49:09 2026 high-1T 26 968 T1190_1 1000000 strained rms yr 1000000 err 2.8e-13 cpu 126.5 peakMB 81.9
+Sun Dec 20 10:49:11 2026 high-1T 27 968 T2175_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 110.6 peakMB 82.0
+Sun Dec 20 10:49:12 2026 high-1T 28 968 T1190_2 1000000 strained q+rms yr 1000000 err 1.9e-12 cpu 127.7 peakMB 82.0
+Sun Dec 20 10:49:30 2026 high-1T 29 968 T4684_2 1000000 broken impact_Sf yr 237617 err 2.7e-12 cpu 20.8 peakMB 82.1
+Sun Dec 20 10:49:44 2026 high-1T 30 968 T1277_2 1000000 broken impact_Sf yr 275344 err 2.1e-12 cpu 31.5 peakMB 82.1
+Sun Dec 20 10:49:53 2026 high-1T 31 968 T4684_1 1000000 broken impact_dc yr 827167 err 9.2e-12 cpu 58.6 peakMB 82.2
+Sun Dec 20 10:50:02 2026 high-1T 32 968 T1258_2 1000000 broken impact_Sf yr 135856 err 2.6e-12 cpu 16.8 peakMB 82.2
+Sun Dec 20 10:50:07 2026 high-1T 33 968 T1274_2 1000000 strained rms yr 1000000 err 2.8e-13 cpu 133.6 peakMB 82.2
+Sun Dec 20 10:50:10 2026 high-1T 34 968 T2175_2 1000000 strained q+rms yr 1000000 err 2.6e-12 cpu 152.3 peakMB 82.2
+Sun Dec 20 10:50:15 2026 high-1T 35 968 T1274_1 1000000 strained q+rms yr 1000000 err 3.3e-12 cpu 155.7 peakMB 82.3
+Sun Dec 20 10:50:24 2026 high-1T 36 968 T1187_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 92.1 peakMB 82.5
+Sun Dec 20 10:50:32 2026 high-1T 37 968 T1241_1 1000000 strained rms yr 1000000 err 2.3e-13 cpu 142.2 peakMB 82.5
+Sun Dec 20 10:50:45 2026 high-1T 38 968 T1241_2 1000000 strained rms yr 1000000 err 2.2e-13 cpu 120.7 peakMB 82.5
+Sun Dec 20 10:50:56 2026 high-1T 39 968 T5684_2 1000000 broken escape_c yr 473078 err 1e-10 cpu 45.3 peakMB 82.5
+Sun Dec 20 10:51:01 2026 high-1T 40 968 T5684_1 1000000 strained rms yr 1000000 err 4.3e-14 cpu 53.2 peakMB 82.5
+Sun Dec 20 10:51:11 2026 high-1T 41 968 T5739_2 1000000 broken impact_Sf yr 115319 err 5.2e-12 cpu 9.9 peakMB 82.6
+Sun Dec 20 10:51:22 2026 high-1T 42 968 T1258_1 1000000 strained rms yr 1000000 err 2.9e-13 cpu 111.1 peakMB 82.8
+Sun Dec 20 10:51:27 2026 high-1T 43 968 T1277_1 1000000 strained rms yr 1000000 err 2.8e-13 cpu 133.9 peakMB 82.8
+Sun Dec 20 10:51:37 2026 high-1T 44 968 T1104_2 1000000 broken impact_Sf yr 106474 err 1.6e-12 cpu 14.7 peakMB 82.8
+Sun Dec 20 10:51:43 2026 high-1T 45 968 T1173_2 1000000 intact  yr 1000000 err 1e-13 cpu 100.0 peakMB 82.9
+Sun Dec 20 10:51:55 2026 high-1T 46 968 T5739_1 1000000 strained rms yr 1000000 err 6.6e-14 cpu 58.6 peakMB 82.9
+Sun Dec 20 10:52:10 2026 high-1T 47 968 T1173_1 1000000 strained rms yr 1000000 err 2.7e-13 cpu 135.9 peakMB 83.0
+Sun Dec 20 10:52:22 2026 high-1T 48 968 T1250_2 1000000 broken impact_Sf yr 214303 err 5.4e-12 cpu 26.9 peakMB 83.0
+Sun Dec 20 10:52:42 2026 high-1T 49 968 T1231_1 1000000 strained rms yr 1000000 err 1.7e-13 cpu 128.9 peakMB 83.3
+Sun Dec 20 10:52:43 2026 high-1T 50 968 T1275_1 1000000 strained rms yr 1000000 err 3.8e-13 cpu 147.0 peakMB 83.6
+Sun Dec 20 10:52:52 2026 high-1T 51 968 T1231_2 1000000 strained rms yr 1000000 err 4.8e-13 cpu 125.7 peakMB 83.6
+Sun Dec 20 10:52:55 2026 high-1T 52 968 T1104_1 1000000 strained rms yr 1000000 err 1.4e-13 cpu 102.7 peakMB 83.6
+Sun Dec 20 10:53:02 2026 high-1T 53 968 T1275_2 1000000 strained q+rms yr 1000000 err 1.6e-12 cpu 156.7 peakMB 83.6
+Sun Dec 20 10:53:09 2026 high-1T 54 968 T1253_1 1000000 broken impact_Sf yr 51226 err 3.9e-12 cpu 5.9 peakMB 83.6
+Sun Dec 20 10:53:09 2026 high-1T 55 968 T1152_1 1000000 broken impact_Sf yr 205891 err 2.1e-12 cpu 26.8 peakMB 83.6
+Sun Dec 20 10:53:45 2026 high-1T 56 968 T1250_1 1000000 strained rms yr 1000000 err 1.5e-13 cpu 119.6 peakMB 83.6
+Sun Dec 20 10:53:51 2026 high-1T 57 968 T1271_1 1000000 strained rms yr 1000000 err 5.8e-13 cpu 142.3 peakMB 83.6
+Sun Dec 20 10:53:56 2026 high-1T 58 968 T2219_2 1000000 intact  yr 1000000 err 1.2e-13 cpu 93.2 peakMB 83.6
+Sun Dec 20 10:54:04 2026 high-1T 59 968 T1271_2 1000000 strained q+rms yr 1000000 err 1.6e-12 cpu 145.9 peakMB 83.6
+Sun Dec 20 10:54:29 2026 high-1T 60 968 T2219_1 1000000 strained rms yr 1000000 err 1.3e-12 cpu 138.8 peakMB 83.6
+Sun Dec 20 10:54:37 2026 high-1T 61 968 T1266_2 1000000 intact  yr 1000000 err 1.1e-13 cpu 100.1 peakMB 83.6
+Sun Dec 20 10:54:48 2026 high-1T 62 968 T1253_2 1000000 intact  yr 1000000 err 1.3e-13 cpu 98.1 peakMB 83.9
+Sun Dec 20 10:54:55 2026 high-1T 63 968 T5741_2 1000000 broken impact_Sf yr 81019 err 2.5e-12 cpu 7.0 peakMB 83.9
+Sun Dec 20 10:54:59 2026 high-1T 64 968 T5741_1 1000000 broken escape_b yr 355717 err 4.9e-14 cpu 21.8 peakMB 84.0
+Sun Dec 20 10:55:12 2026 high-1T 65 968 T1152_2 1000000 strained q+rms yr 1000000 err 4.4e-13 cpu 148.1 peakMB 84.0
+Sun Dec 20 10:55:16 2026 high-1T 66 968 T1266_1 1000000 strained rms yr 1000000 err 4.2e-13 cpu 140.9 peakMB 84.0
+Sun Dec 20 10:55:16 2026 high-1T 67 968 T1166_2 1000000 intact  yr 1000000 err 1.1e-13 cpu 91.3 peakMB 84.0
+Sun Dec 20 10:55:17 2026 high-1T 68 968 T5714_1 1000000 broken impact_Sf yr 57256 err 1.6e-12 cpu 4.4 peakMB 84.0
+Sun Dec 20 10:55:30 2026 high-1T 69 968 T1076_2 1000000 intact  yr 1000000 err 1.9e-13 cpu 93.0 peakMB 84.0
+Sun Dec 20 10:55:34 2026 high-1T 70 968 T1166_1 1000000 strained rms yr 1000000 err 3.2e-13 cpu 144.1 peakMB 84.0
+Sun Dec 20 10:55:47 2026 high-1T 71 968 T5714_2 1000000 broken escape_b yr 329009 err 2e-11 cpu 30.4 peakMB 84.1
+Sun Dec 20 10:56:14 2026 high-1T 72 968 T1194_1 1000000 broken impact_Sf yr 209654 err 1.8e-12 cpu 26.8 peakMB 84.1
+Sun Dec 20 10:56:17 2026 high-1T 73 968 T1076_1 1000000 strained rms yr 1000000 err 4.8e-13 cpu 144.6 peakMB 84.4
+Sun Dec 20 10:56:21 2026 high-1T 74 968 T1269_1 1000000 strained rms yr 1000000 err 1.7e-13 cpu 135.4 peakMB 84.4
+Sun Dec 20 10:56:24 2026 high-1T 75 968 T1171_2 1000000 intact  yr 1000000 err 1.8e-13 cpu 83.3 peakMB 84.4
+Sun Dec 20 10:56:26 2026 high-1T 76 968 T2170_1 1000000 broken impact_Sf yr 95654 err 2.1e-12 cpu 8.7 peakMB 84.4
+Sun Dec 20 10:56:57 2026 high-1T 77 968 T1269_2 1000000 strained q+rms yr 1000000 err 9.2e-13 cpu 146.2 peakMB 84.4
+Sun Dec 20 10:57:00 2026 high-1T 78 968 T1270_2 1000000 intact  yr 1000000 err 1.2e-13 cpu 100.9 peakMB 84.4
+Sun Dec 20 10:57:03 2026 high-1T 79 968 T1246_1 1000000 broken impact_Sf yr 48130 err 2.6e-12 cpu 5.7 peakMB 84.4
+Sun Dec 20 10:57:04 2026 high-1T 80 968 T1272_2 1000000 broken impact_Sf yr 274512 err 5.3e-12 cpu 37.2 peakMB 84.4
+Sun Dec 20 10:57:14 2026 high-1T 81 968 T5720_2 1000000 broken impact_Sf yr 109162 err 1.9e-12 cpu 9.6 peakMB 84.6
+Sun Dec 20 10:57:15 2026 high-1T 82 968 T1230_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 99.9 peakMB 84.6
+Sun Dec 20 10:57:19 2026 high-1T 83 968 T5720_1 1000000 broken escape_b yr 201547 err 2.1e-11 cpu 15.2 peakMB 84.6
+Sun Dec 20 10:57:34 2026 high-1T 84 968 T1171_1 1000000 strained q+rms yr 1000000 err 1.2e-12 cpu 156.0 peakMB 84.6
+Sun Dec 20 10:57:35 2026 high-1T 85 968 T1147_2 1000000 broken impact_Sf yr 174740 err 2.1e-12 cpu 19.6 peakMB 84.6
+Sun Dec 20 10:57:40 2026 high-1T 86 968 T1194_2 1000000 intact  yr 1000000 err 1.8e-13 cpu 84.4 peakMB 84.6
+Sun Dec 20 10:57:41 2026 high-1T 87 968 T1260_1 1000000 broken impact_Sf yr 48693 err 1.2e-12 cpu 5.7 peakMB 84.8
+Sun Dec 20 10:57:43 2026 high-1T 88 968 T2170_2 1000000 intact  yr 1000000 err 2.3e-13 cpu 81.8 peakMB 84.8
+Sun Dec 20 10:57:48 2026 high-1T 89 968 T1270_1 1000000 strained q+rms yr 1000000 err 1.1e-12 cpu 150.7 peakMB 84.9
+Sun Dec 20 10:57:49 2026 high-1T 90 968 T1230_1 1000000 strained rms yr 1000000 err 1.9e-13 cpu 138.0 peakMB 84.9
+Sun Dec 20 10:57:57 2026 high-1T 91 968 T1157_2 1000000 broken impact_Sf yr 70207 err 9e-12 cpu 7.2 peakMB 84.9
+Sun Dec 20 10:57:59 2026 high-1T 92 968 T1204_1 1000000 broken impact_Sf yr 134897 err 2.4e-12 cpu 16.9 peakMB 84.9
+Sun Dec 20 10:58:34 2026 high-1T 93 968 T1246_2 1000000 intact  yr 1000000 err 2.1e-13 cpu 93.2 peakMB 84.9
+Sun Dec 20 10:58:40 2026 high-1T 94 968 T1239_1 1000000 broken impact_Sf yr 49789 err 2.3e-12 cpu 5.9 peakMB 84.9
+Sun Dec 20 10:58:44 2026 high-1T 95 968 T1272_1 1000000 strained rms yr 1000000 err 3e-13 cpu 138.2 peakMB 84.9
+Sun Dec 20 10:59:09 2026 high-1T 96 968 T1265_2 1000000 intact  yr 1000000 err 1.9e-13 cpu 95.0 peakMB 85.0
+Sun Dec 20 10:59:16 2026 high-1T 97 968 T1204_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 91.7 peakMB 85.0
+Sun Dec 20 10:59:36 2026 high-1T 98 968 T1147_1 1000000 strained rms yr 1000000 err 6e-13 cpu 141.3 peakMB 85.0
+Sun Dec 20 10:59:38 2026 high-1T 99 968 T1267_2 1000000 intact  yr 1000000 err 1.1e-13 cpu 98.2 peakMB 85.1
+Sun Dec 20 10:59:48 2026 high-1T 100 968 T1265_1 1000000 strained rms yr 1000000 err 3.7e-13 cpu 147.2 peakMB 85.1
+Sun Dec 20 11:00:00 2026 high-1T 101 968 T1157_1 1000000 strained rms yr 1000000 err 1.8e-13 cpu 130.8 peakMB 85.2
+Sun Dec 20 11:00:05 2026 high-1T 102 968 T2227_1 1000000 broken impact_Sf yr 36348 err 1.3e-12 cpu 4.5 peakMB 85.4
+Sun Dec 20 11:00:06 2026 high-1T 103 968 T1260_2 1000000 strained q+rms yr 1000000 err 3.2e-13 cpu 145.0 peakMB 85.7
+Sun Dec 20 11:00:13 2026 high-1T 104 968 T1239_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 91.4 peakMB 85.9
+Sun Dec 20 11:00:28 2026 high-1T 105 968 T1267_1 1000000 strained q+rms yr 1000000 err 8.5e-13 cpu 149.1 peakMB 85.9
+Sun Dec 20 11:00:38 2026 high-1T 106 968 T1175_1 1000000 strained rms yr 1000000 err 1.4e-13 cpu 112.9 peakMB 85.9
+Sun Dec 20 11:01:11 2026 high-1T 107 968 T1046_2 1000000 intact  yr 1000000 err 2.1e-13 cpu 94.1 peakMB 85.9
+Sun Dec 20 11:01:14 2026 high-1T 108 968 T1228_2 1000000 intact  yr 1000000 err 1.5e-13 cpu 84.7 peakMB 85.9
+Sun Dec 20 11:01:33 2026 high-1T 109 968 T2227_2 1000000 intact  yr 1000000 err 1.8e-13 cpu 86.7 peakMB 85.9
+Sun Dec 20 11:01:39 2026 high-1T 110 968 T1175_2 1000000 strained q+rms yr 1000000 err 2.5e-12 cpu 148.1 peakMB 85.9
+Sun Dec 20 11:01:46 2026 high-1T 111 968 T1046_1 1000000 strained rms yr 1000000 err 6.2e-13 cpu 148.0 peakMB 85.9
+Sun Dec 20 11:02:11 2026 high-1T 112 968 T1063_1 1000000 broken impact_Sf yr 278496 err 4.5e-12 cpu 36.7 peakMB 85.9
+Sun Dec 20 11:02:23 2026 high-1T 113 968 T2190_1 1000000 strained rms yr 1000000 err 3.2e-13 cpu 134.7 peakMB 85.9
+Sun Dec 20 11:02:25 2026 high-1T 114 968 T1228_1 1000000 strained q+rms yr 1000000 err 1.3e-12 cpu 162.9 peakMB 85.9
+Sun Dec 20 11:02:35 2026 high-1T 115 968 T1263_2 1000000 broken impact_Sf yr 193890 err 1.3e-12 cpu 21.0 peakMB 85.9
+Sun Dec 20 11:02:36 2026 high-1T 116 968 T2190_2 1000000 strained rms yr 1000000 err 6.1e-13 cpu 137.7 peakMB 85.9
+Sun Dec 20 11:02:40 2026 high-1T 117 968 T1220_1 1000000 broken impact_Sf yr 136397 err 1e-12 cpu 16.9 peakMB 86.0
+Sun Dec 20 11:03:00 2026 high-1T 118 968 T1063_2 1000000 intact  yr 1000000 err 2.3e-13 cpu 78.1 peakMB 86.2
+Sun Dec 20 11:03:09 2026 high-1T 119 968 T1261_1 1000000 strained q+rms yr 1000000 err 6.1e-13 cpu 156.6 peakMB 86.2
+Sun Dec 20 11:03:10 2026 high-1T 120 968 T1261_2 1000000 strained q+rms yr 1000000 err 5e-12 cpu 148.5 peakMB 86.2
+Sun Dec 20 11:03:35 2026 high-1T 121 968 T2237_2 1000000 strained q+rms yr 1000000 err 1.6e-12 cpu 136.9 peakMB 86.2
+Sun Dec 20 11:03:42 2026 high-1T 122 968 T2237_1 1000000 strained q+rms yr 1000000 err 6.1e-13 cpu 146.1 peakMB 86.4
+Sun Dec 20 11:04:05 2026 high-1T 123 968 T1263_1 1000000 strained rms yr 1000000 err 3.6e-13 cpu 135.7 peakMB 86.4
+Sun Dec 20 11:04:07 2026 high-1T 124 968 T1081_2 1000000 broken impact_Sf yr 163981 err 2.6e-12 cpu 24.1 peakMB 86.4
+Sun Dec 20 11:04:17 2026 high-1T 125 968 T2168_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 100.5 peakMB 86.4
+Sun Dec 20 11:04:21 2026 high-1T 126 968 T2232_1 1000000 broken impact_Sf yr 37782 err 3.5e-12 cpu 4.7 peakMB 86.4
+Sun Dec 20 11:04:25 2026 high-1T 127 968 T1264_2 1000000 broken impact_Sf yr 138285 err 4.6e-12 cpu 17.4 peakMB 86.4
+Sun Dec 20 11:04:40 2026 high-1T 128 968 T2216_2 1000000 intact  yr 1000000 err 1.9e-13 cpu 88.7 peakMB 86.5
+Sun Dec 20 11:04:45 2026 high-1T 129 968 T1220_2 1000000 strained rms yr 1000000 err 3.4e-13 cpu 138.4 peakMB 86.5
+Sun Dec 20 11:04:47 2026 high-1T 130 968 T1127_2 1000000 broken impact_Sf yr 49470 err 6.7e-12 cpu 5.9 peakMB 86.5
+Sun Dec 20 11:04:51 2026 high-1T 131 968 T5740_2 1000000 broken impact_Sf yr 54674 err 2.5e-12 cpu 4.3 peakMB 86.5
+Sun Dec 20 11:04:59 2026 high-1T 132 968 T1235_2 1000000 strained rms yr 1000000 err 3.5e-13 cpu 115.3 peakMB 87.0
+Sun Dec 20 11:05:03 2026 high-1T 133 968 T5740_1 1000000 broken escape_b yr 238651 err 1.1e-11 cpu 16.6 peakMB 87.0
+Sun Dec 20 11:05:03 2026 high-1T 134 968 T1235_1 1000000 strained rms yr 1000000 err 3.4e-13 cpu 140.0 peakMB 87.0
+Sun Dec 20 11:05:09 2026 high-1T 135 968 T2168_2 1000000 strained q+rms yr 1000000 err 2.2e-12 cpu 150.2 peakMB 87.0
+Sun Dec 20 11:05:16 2026 high-1T 136 968 T1081_1 1000000 strained rms yr 1000000 err 1.2e-13 cpu 98.4 peakMB 87.0
+Sun Dec 20 11:05:27 2026 high-1T 137 968 T1252_1 1000000 broken impact_Sf yr 135147 err 3.3e-12 cpu 17.1 peakMB 87.0
+Sun Dec 20 11:05:31 2026 high-1T 138 968 T2216_1 1000000 strained rms yr 1000000 err 4.1e-13 cpu 138.6 peakMB 87.0
+Sun Dec 20 11:05:37 2026 high-1T 139 968 T1211_2 1000000 broken impact_Sf yr 53391 err 2.4e-12 cpu 6.2 peakMB 87.0
+Sun Dec 20 11:06:07 2026 high-1T 140 968 T2232_2 1000000 strained rms yr 1000000 err 3.3e-13 cpu 101.5 peakMB 87.1
+Sun Dec 20 11:06:09 2026 high-1T 141 968 T1264_1 1000000 strained rms yr 1000000 err 2.6e-13 cpu 120.3 peakMB 87.3
+Sun Dec 20 11:06:10 2026 high-1T 142 968 T1127_1 1000000 strained rms yr 1000000 err 2.3e-13 cpu 103.1 peakMB 87.3
+Sun Dec 20 11:06:44 2026 high-1T 143 968 T2897_2 1000000 strained rms yr 1000000 err 3.4e-13 cpu 99.4 peakMB 87.3
+Sun Dec 20 11:06:50 2026 high-1T 144 968 T1252_2 1000000 intact  yr 1000000 err 2.9e-13 cpu 91.9 peakMB 87.3
+Sun Dec 20 11:06:52 2026 high-1T 145 968 T2221_1 1000000 strained rms yr 1000000 err 1.7e-13 cpu 119.6 peakMB 87.3
+Sun Dec 20 11:07:02 2026 high-1T 146 968 T1186_1 1000000 broken impact_Sf yr 127625 err 8.6e-12 cpu 17.0 peakMB 87.3
+Sun Dec 20 11:07:11 2026 high-1T 147 968 T1211_1 1000000 strained rms yr 1000000 err 3.7e-13 cpu 102.5 peakMB 87.3
+Sun Dec 20 11:07:14 2026 high-1T 148 968 T2897_1 1000000 strained rms yr 1000000 err 2e-13 cpu 128.9 peakMB 87.3
+Sun Dec 20 11:07:18 2026 high-1T 149 968 T1238_1 1000000 broken impact_Sf yr 51308 err 2.8e-12 cpu 6.1 peakMB 87.3
+Sun Dec 20 11:07:21 2026 high-1T 150 968 T2221_2 1000000 strained rms yr 1000000 err 8.5e-13 cpu 139.4 peakMB 87.3
+Sun Dec 20 11:07:21 2026 high-1T 151 968 T5150_2 1000000 broken impact_Sf yr 201191 err 4.4e-12 cpu 18.7 peakMB 87.3
+Sun Dec 20 11:07:28 2026 high-1T 152 968 T2149_2 1000000 intact  yr 1000000 err 2.6e-13 cpu 79.4 peakMB 87.3
+Sun Dec 20 11:07:30 2026 high-1T 153 968 T5150_1 1000000 broken escape_e yr 511206 err 4.2e-13 cpu 36.9 peakMB 87.3
+Sun Dec 20 11:07:40 2026 high-1T 154 968 T1233_2 1000000 intact  yr 1000000 err 5.4e-14 cpu 86.8 peakMB 87.3
+Sun Dec 20 11:07:56 2026 high-1T 155 968 T1216_2 1000000 broken impact_Sf yr 244905 err 4e-12 cpu 34.5 peakMB 87.5
+Sun Dec 20 11:08:01 2026 high-1T 156 968 T2149_1 1000000 strained q+rms yr 1000000 err 3e-12 cpu 141.2 peakMB 87.6
+Sun Dec 20 11:08:07 2026 high-1T 157 968 T5154_2 1000000 broken impact_Sf yr 485284 err 5.4e-12 cpu 39.0 peakMB 87.7
+Sun Dec 20 11:08:08 2026 high-1T 158 968 T1219_2 1000000 broken impact_Sf yr 58104 err 4.2e-12 cpu 6.4 peakMB 87.7
+Sun Dec 20 11:08:11 2026 high-1T 159 968 T5154_1 1000000 broken escape_b yr 667872 err 1.9e-13 cpu 48.8 peakMB 87.7
+Sun Dec 20 11:08:15 2026 high-1T 160 968 T1262_2 1000000 broken impact_Sf yr 240941 err 4.7e-12 cpu 34.4 peakMB 87.7
+Sun Dec 20 11:08:17 2026 high-1T 161 968 T1186_2 1000000 intact  yr 1000000 err 2.6e-13 cpu 85.9 peakMB 87.7
+Sun Dec 20 11:08:42 2026 high-1T 162 968 T1238_2 1000000 intact  yr 1000000 err 1.3e-13 cpu 85.5 peakMB 87.8
+Sun Dec 20 11:08:44 2026 high-1T 163 968 T1233_1 1000000 broken escape_e yr 944938 err 5.8e-12 cpu 152.8 peakMB 87.8
+Sun Dec 20 11:08:51 2026 high-1T 164 968 T1244_2 1000000 broken impact_Sf yr 257316 err 6.8e-12 cpu 35.5 peakMB 87.8
+Sun Dec 20 11:09:43 2026 high-1T 165 968 T1219_1 1000000 strained rms yr 1000000 err 2.1e-13 cpu 105.1 peakMB 87.8
+Sun Dec 20 11:09:45 2026 high-1T 166 968 T1216_1 1000000 strained rms yr 1000000 err 8.2e-13 cpu 143.7 peakMB 87.8
+Sun Dec 20 11:09:50 2026 high-1T 167 968 T5744_2 1000000 broken impact_Sf yr 53978 err 1.1e-12 cpu 4.3 peakMB 87.8
+Sun Dec 20 11:09:57 2026 high-1T 168 968 T2183_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 107.2 peakMB 87.8
+Sun Dec 20 11:09:57 2026 high-1T 169 968 T1244_1 1000000 strained rms yr 1000000 err 1.5e-13 cpu 103.9 peakMB 87.8
+Sun Dec 20 11:10:03 2026 high-1T 170 968 T1262_1 1000000 strained rms yr 1000000 err 6e-13 cpu 148.5 peakMB 87.8
+Sun Dec 20 11:10:14 2026 high-1T 171 968 T1202_2 1000000 broken impact_Sf yr 125764 err 5.7e-12 cpu 16.4 peakMB 87.8
+Sun Dec 20 11:10:18 2026 high-1T 172 968 T5744_1 1000000 broken escape_b yr 511216 err 5.5e-14 cpu 33.8 peakMB 87.8
+Sun Dec 20 11:10:19 2026 high-1T 173 968 T1191_1 1000000 strained rms yr 1000000 err 1.5e-13 cpu 118.1 peakMB 87.8
+Sun Dec 20 11:10:23 2026 high-1T 174 968 T2186_1 1000000 broken impact_Sf yr 189203 err 1.8e-12 cpu 24.3 peakMB 88.1
+Sun Dec 20 11:10:29 2026 high-1T 175 968 T1191_2 1000000 broken impact_Sf yr 684706 err 9.9e-12 cpu 104.0 peakMB 88.1
+Sun Dec 20 11:10:30 2026 high-1T 176 968 T1087_2 1000000 intact  yr 1000000 err 1.2e-13 cpu 97.1 peakMB 88.3
+Sun Dec 20 11:10:31 2026 high-1T 177 968 T4673_2 1000000 broken impact_Sf yr 21622 err 1.4e-12 cpu 1.7 peakMB 88.4
+Sun Dec 20 11:10:47 2026 high-1T 178 968 T2183_2 1000000 strained q+rms yr 1000000 err 3.1e-12 cpu 155.7 peakMB 88.5
+Sun Dec 20 11:10:56 2026 high-1T 179 968 T1184_2 1000000 broken impact_Sf yr 214001 err 1.2e-11 cpu 32.5 peakMB 88.5
+Sun Dec 20 11:11:04 2026 high-1T 180 968 T1243_2 1000000 broken impact_Sf yr 326819 err 2.4e-12 cpu 44.9 peakMB 88.5
+Sun Dec 20 11:11:18 2026 high-1T 181 968 T1087_1 1000000 strained q+rms yr 1000000 err 9.6e-13 cpu 149.6 peakMB 88.5
+Sun Dec 20 11:11:25 2026 high-1T 182 968 T2186_2 1000000 intact  yr 1000000 err 1.1e-13 cpu 80.8 peakMB 88.5
+Sun Dec 20 11:11:27 2026 high-1T 183 968 T4673_1 1000000 strained rms yr 1000000 err 1.2e-13 cpu 58.3 peakMB 88.7
+Sun Dec 20 11:11:31 2026 high-1T 184 968 T1202_1 1000000 strained rms yr 1000000 err 8.4e-14 cpu 97.9 peakMB 88.7
+Sun Dec 20 11:11:35 2026 high-1T 185 968 T1133_1 1000000 broken impact_Sf yr 128780 err 5.4e-12 cpu 16.5 peakMB 88.7
+Sun Dec 20 11:11:46 2026 high-1T 186 968 T1259_1 1000000 broken impact_Sf yr 129714 err 5.6e-12 cpu 17.0 peakMB 88.7
+Sun Dec 20 11:12:07 2026 high-1T 187 968 T1184_1 1000000 strained rms yr 1000000 err 2e-13 cpu 106.0 peakMB 88.7
+Sun Dec 20 11:12:07 2026 high-1T 188 968 T1243_1 1000000 strained rms yr 1000000 err 1.7e-13 cpu 111.6 peakMB 88.7
+Sun Dec 20 11:12:12 2026 high-1T 189 968 T5671_2 1000000 broken impact_Sf yr 55014 err 4.2e-12 cpu 4.3 peakMB 88.8
+Sun Dec 20 11:12:20 2026 high-1T 190 968 T1229_2 1000000 intact  yr 1000000 err 1.9e-13 cpu 90.5 peakMB 88.9
+Sun Dec 20 11:12:32 2026 high-1T 191 968 T5671_1 1000000 broken escape_c yr 334904 err 1.3e-10 cpu 24.2 peakMB 88.9
+Sun Dec 20 11:12:38 2026 high-1T 192 968 T1161_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 91.6 peakMB 89.0
+Sun Dec 20 11:13:04 2026 high-1T 193 968 T1229_1 1000000 strained rms yr 1000000 err 5.7e-13 cpu 149.1 peakMB 89.3
+Sun Dec 20 11:13:10 2026 high-1T 194 968 T1133_2 1000000 intact  yr 1000000 err 1.1e-13 cpu 103.0 peakMB 89.3
+Sun Dec 20 11:13:16 2026 high-1T 195 968 T4669_2 1000000 broken impact_Sf yr 55299 err 9.5e-13 cpu 4.8 peakMB 89.3
+Sun Dec 20 11:13:20 2026 high-1T 196 968 T1259_2 1000000 intact  yr 1000000 err 1.3e-13 cpu 103.5 peakMB 89.3
+Sun Dec 20 11:13:24 2026 high-1T 197 968 T1232_1 1000000 broken impact_Sf yr 51457 err 2.7e-12 cpu 6.0 peakMB 89.3
+Sun Dec 20 11:13:26 2026 high-1T 198 968 T1161_1 1000000 strained rms yr 1000000 err 3.2e-13 cpu 146.4 peakMB 89.3
+Sun Dec 20 11:13:36 2026 high-1T 199 968 T1206_2 1000000 intact  yr 1000000 err 1.9e-13 cpu 105.4 peakMB 89.7
+Sun Dec 20 11:13:42 2026 high-1T 200 968 T1109_1 1000000 broken impact_Sf yr 46182 err 2.8e-12 cpu 5.6 peakMB 89.7
+Sun Dec 20 11:13:43 2026 high-1T 201 968 T1169_1 1000000 broken impact_Sf yr 158381 err 2e-12 cpu 18.7 peakMB 89.7
+Sun Dec 20 11:13:51 2026 high-1T 202 968 T4669_1 1000000 broken impact_Sf yr 572214 err 2.8e-08 cpu 44.2 peakMB 89.7
+Sun Dec 20 11:14:09 2026 high-1T 203 968 T1179_2 1000000 intact  yr 1000000 err 1.7e-13 cpu 87.5 peakMB 89.7
+Sun Dec 20 11:14:17 2026 high-1T 204 968 T1206_1 1000000 strained q+rms yr 1000000 err 3.9e-12 cpu 157.9 peakMB 89.7
+Sun Dec 20 11:14:36 2026 high-1T 205 968 T1249_1 1000000 strained rms yr 1000000 err 5.2e-13 cpu 139.0 peakMB 89.7
+Sun Dec 20 11:14:44 2026 high-1T 206 968 T1232_2 1000000 intact  yr 1000000 err 2.8e-13 cpu 82.8 peakMB 89.7
+Sun Dec 20 11:14:48 2026 high-1T 207 968 T1249_2 1000000 strained q+rms yr 1000000 err 7.2e-12 cpu 143.4 peakMB 89.8
+Sun Dec 20 11:14:52 2026 high-1T 208 968 T2187_1 1000000 broken impact_Sf yr 127791 err 2.5e-12 cpu 15.8 peakMB 89.8
+Sun Dec 20 11:14:58 2026 high-1T 209 968 T1169_2 1000000 intact  yr 1000000 err 6.8e-14 cpu 87.0 peakMB 89.8
+Sun Dec 20 11:15:15 2026 high-1T 210 968 T1179_1 1000000 strained q+rms yr 1000000 err 1.7e-12 cpu 158.3 peakMB 89.8
+Sun Dec 20 11:15:19 2026 high-1T 211 968 T1109_2 1000000 intact  yr 1000000 err 1.7e-13 cpu 94.0 peakMB 89.8
+Sun Dec 20 11:15:20 2026 high-1T 212 968 T5721_2 1000000 broken impact_Sf yr 55493 err 1.9e-12 cpu 4.3 peakMB 89.9
+Sun Dec 20 11:15:32 2026 high-1T 213 968 T5721_1 1000000 broken escape_c yr 437503 err 4.6e-13 cpu 32.9 peakMB 89.9
+Sun Dec 20 11:15:36 2026 high-1T 214 968 T1247_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 101.5 peakMB 89.9
+Sun Dec 20 11:15:41 2026 high-1T 215 968 T5742_2 1000000 broken impact_Sf yr 53242 err 1.1e-12 cpu 4.3 peakMB 90.1
+Sun Dec 20 11:15:57 2026 high-1T 216 968 T1188_2 1000000 intact  yr 1000000 err 6.9e-14 cpu 96.2 peakMB 90.3
+Sun Dec 20 11:16:05 2026 high-1T 217 968 T1247_1 1000000 broken escape_c yr 873275 err 1.5e-12 cpu 136.9 peakMB 90.3
+Sun Dec 20 11:16:15 2026 high-1T 218 968 T2187_2 1000000 intact  yr 1000000 err 1.3e-13 cpu 87.8 peakMB 90.3
+Sun Dec 20 11:16:32 2026 high-1T 219 968 T5742_1 1000000 broken escape_b yr 932254 err 1.6e-13 cpu 58.1 peakMB 90.3
+Sun Dec 20 11:16:44 2026 high-1T 220 968 T1188_1 1000000 strained q+rms yr 1000000 err 6.2e-13 cpu 150.7 peakMB 90.4
+Sun Dec 20 11:16:55 2026 high-1T 221 968 T5745_2 1000000 broken impact_Sf yr 119110 err 2.2e-12 cpu 9.9 peakMB 90.4
+Sun Dec 20 11:16:59 2026 high-1T 222 968 T1236_1 1000000 strained rms yr 1000000 err 2.2e-13 cpu 125.6 peakMB 90.4
+Sun Dec 20 11:17:00 2026 high-1T 223 968 T1236_2 1000000 strained q+rms yr 1000000 err 2.6e-13 cpu 124.8 peakMB 90.4
+Sun Dec 20 11:17:16 2026 high-1T 224 968 T1090_1 1000000 strained rms yr 1000000 err 2.3e-13 cpu 114.7 peakMB 90.4
+Sun Dec 20 11:17:26 2026 high-1T 225 968 T5745_1 1000000 broken escape_b yr 748398 err 2.7e-12 cpu 53.0 peakMB 90.4
+Sun Dec 20 11:17:33 2026 high-1T 226 968 T1168_1 1000000 strained rms yr 1000000 err 2.1e-13 cpu 110.1 peakMB 90.4
+Sun Dec 20 11:17:40 2026 high-1T 227 968 T1168_2 1000000 intact  yr 1000000 err 2.9e-13 cpu 101.6 peakMB 90.4
+Sun Dec 20 11:17:47 2026 high-1T 228 968 T1221_1 1000000 broken impact_Sf yr 49386 err 3.4e-12 cpu 5.8 peakMB 90.4
+Sun Dec 20 11:18:04 2026 high-1T 229 968 T1090_2 1000000 strained q+rms yr 1000000 err 6.8e-12 cpu 160.2 peakMB 90.4
+Sun Dec 20 11:18:26 2026 high-1T 230 968 T1165_2 1000000 intact  yr 1000000 err 1e-13 cpu 85.7 peakMB 90.6
+Sun Dec 20 11:18:34 2026 high-1T 231 968 T1117_1 1000000 intact  yr 1000000 err 4e-14 cpu 91.9 peakMB 90.6
+Sun Dec 20 11:18:40 2026 high-1T 232 968 T1123_1 1000000 strained q+rms yr 1000000 err 3.8e-13 cpu 151.9 peakMB 90.6
+Sun Dec 20 11:18:46 2026 high-1T 233 968 T1123_2 1000000 strained q+rms yr 1000000 err 7.4e-13 cpu 148.1 peakMB 90.6
+Sun Dec 20 11:18:48 2026 high-1T 234 968 T5743_2 1000000 broken impact_Sf yr 82740 err 3.3e-12 cpu 7.1 peakMB 90.6
+Sun Dec 20 11:18:52 2026 high-1T 235 968 T5161_2 1000000 broken impact_Sf yr 291573 err 1.5e-12 cpu 24.8 peakMB 90.7
+Sun Dec 20 11:19:03 2026 high-1T 236 968 T5743_1 1000000 broken escape_e yr 398612 err 5e-13 cpu 27.7 peakMB 90.7
+Sun Dec 20 11:19:06 2026 high-1T 237 968 T5161_1 1000000 strained rms yr 1000000 err 6.8e-14 cpu 61.0 peakMB 90.7
+Sun Dec 20 11:19:22 2026 high-1T 238 968 T1254_2 1000000 intact  yr 1000000 err 1e-13 cpu 105.6 peakMB 90.7
+Sun Dec 20 11:19:23 2026 high-1T 239 968 T1203_1 1000000 broken impact_Sf yr 258825 err 7.5e-12 cpu 35.6 peakMB 90.7
+Sun Dec 20 11:19:24 2026 high-1T 240 968 T1245_1 1000000 broken impact_Sf yr 128729 err 2.7e-12 cpu 16.8 peakMB 90.7
+Sun Dec 20 11:19:27 2026 high-1T 241 968 T1092_2 1000000 broken impact_Sf yr 162613 err 5.8e-12 cpu 24.0 peakMB 90.7
+Sun Dec 20 11:19:28 2026 high-1T 242 968 T1165_1 1000000 strained q+rms yr 1000000 err 2.4e-12 cpu 151.5 peakMB 90.7
+Sun Dec 20 11:20:00 2026 high-1T 243 968 T1117_2 1000000 strained q+rms yr 1000000 err 2.8e-12 cpu 160.3 peakMB 91.1
+Sun Dec 20 11:20:07 2026 high-1T 244 968 T1227_1 1000000 broken impact_Sf yr 48758 err 9.6e-13 cpu 5.8 peakMB 91.3
+Sun Dec 20 11:20:09 2026 high-1T 245 968 T1254_1 1000000 strained q+rms yr 1000000 err 3.2e-12 cpu 161.0 peakMB 91.3
+Sun Dec 20 11:20:18 2026 high-1T 246 968 T1203_2 1000000 intact  yr 1000000 err 7.8e-14 cpu 87.4 peakMB 91.3
+Sun Dec 20 11:20:20 2026 high-1T 247 968 T1221_2 1000000 strained q+rms yr 1000000 err 2.1e-12 cpu 148.9 peakMB 91.3
+Sun Dec 20 11:20:33 2026 high-1T 248 968 T1092_1 1000000 strained rms yr 1000000 err 2.3e-13 cpu 98.3 peakMB 91.3
+Sun Dec 20 11:20:50 2026 high-1T 249 968 T2226_2 1000000 broken impact_Sf yr 210777 err 6.9e-12 cpu 29.7 peakMB 91.3
+Sun Dec 20 11:20:53 2026 high-1T 250 968 T1245_2 1000000 intact  yr 1000000 err 1.7e-13 cpu 88.4 peakMB 91.3
+Sun Dec 20 11:20:57 2026 high-1T 251 968 T2228_2 1000000 intact  yr 1000000 err 8.8e-14 cpu 91.5 peakMB 91.4
+Sun Dec 20 11:21:12 2026 high-1T 252 968 T1140_1 1000000 strained rms yr 1000000 err 4.4e-14 cpu 101.7 peakMB 91.4
+Sun Dec 20 11:21:26 2026 high-1T 253 968 T5167_2 1000000 broken impact_Sf yr 144063 err 5.5e-12 cpu 12.8 peakMB 91.6
+Sun Dec 20 11:21:32 2026 high-1T 254 968 T1227_2 1000000 intact  yr 1000000 err 2.1e-13 cpu 80.8 peakMB 91.6
+Sun Dec 20 11:21:34 2026 high-1T 255 968 T5678_2 1000000 broken impact_Sf yr 22291 err 1.3e-12 cpu 1.6 peakMB 91.6
+Sun Dec 20 11:21:59 2026 high-1T 256 968 T2228_1 1000000 strained q+rms yr 1000000 err 9.1e-13 cpu 150.9 peakMB 91.6
+Sun Dec 20 11:22:03 2026 high-1T 257 968 T1051_2 1000000 intact  yr 1000000 err 6.8e-14 cpu 84.7 peakMB 91.6
+Sun Dec 20 11:22:08 2026 high-1T 258 968 T1140_2 1000000 strained q+rms yr 1000000 err 4.3e-12 cpu 154.2 peakMB 91.6
+Sun Dec 20 11:22:13 2026 high-1T 259 968 T2226_1 1000000 strained rms yr 1000000 err 2.2e-13 cpu 117.6 peakMB 91.6
+Sun Dec 20 11:22:15 2026 high-1T 260 968 T5167_1 1000000 broken escape_c yr 852512 err 2.3e-12 cpu 74.6 peakMB 91.7
+Sun Dec 20 11:22:34 2026 high-1T 261 968 T1240_2 1000000 intact  yr 1000000 err 3.4e-13 cpu 98.0 peakMB 91.8
+Sun Dec 20 11:22:36 2026 high-1T 262 968 T5678_1 1000000 broken distance_e+distance_d+distance_b yr 1000000 err 8.2e-14 cpu 68.0 peakMB 91.8
+Sun Dec 20 11:23:02 2026 high-1T 263 968 T1051_1 1000000 strained q+rms yr 1000000 err 3.2e-12 cpu 156.3 peakMB 91.8
+Sun Dec 20 11:23:27 2026 high-1T 264 968 T1240_1 1000000 strained q+rms yr 1000000 err 7.9e-13 cpu 152.9 peakMB 91.8
+Sun Dec 20 11:23:31 2026 high-1T 265 968 T1234_1 1000000 broken impact_Se yr 758173 err 2.4e-12 cpu 114.9 peakMB 91.8
+Sun Dec 20 11:23:35 2026 high-1T 266 968 T1234_2 1000000 intact  yr 1000000 err 2e-13 cpu 93.6 peakMB 91.8
+Sun Dec 20 11:23:45 2026 high-1T 267 968 T2224_2 1000000 intact  yr 1000000 err 9e-14 cpu 94.9 peakMB 91.8
+Sun Dec 20 11:23:49 2026 high-1T 268 968 T2172_2 1000000 intact  yr 1000000 err 6.2e-14 cpu 92.1 peakMB 91.8
+Sun Dec 20 11:23:52 2026 high-1T 269 968 T1064_1 1000000 broken impact_Sf yr 166680 err 4.2e-12 cpu 19.2 peakMB 91.8
+Sun Dec 20 11:24:16 2026 high-1T 270 968 T1251_2 1000000 broken impact_Sf yr 195645 err 3.4e-12 cpu 26.4 peakMB 91.8
+Sun Dec 20 11:24:24 2026 high-1T 271 968 T2224_1 1000000 strained rms yr 1000000 err 4.8e-13 cpu 138.8 peakMB 92.0
+Sun Dec 20 11:24:37 2026 high-1T 272 968 T2172_1 1000000 strained q+rms yr 1000000 err 1.3e-12 cpu 142.1 peakMB 92.0
+Sun Dec 20 11:25:00 2026 high-1T 273 968 T1255_2 1000000 strained q+rms yr 1000000 err 1.5e-12 cpu 140.3 peakMB 92.0
+Sun Dec 20 11:25:03 2026 high-1T 274 968 T1064_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 86.1 peakMB 92.0
+Sun Dec 20 11:25:08 2026 high-1T 275 968 T1255_1 1000000 strained rms yr 1000000 err 9.5e-13 cpu 150.6 peakMB 92.2
+Sun Dec 20 11:25:27 2026 high-1T 276 968 T1189_1 1000000 strained rms yr 1000000 err 3.2e-13 cpu 142.7 peakMB 92.2
+Sun Dec 20 11:25:30 2026 high-1T 277 968 T1189_2 1000000 strained rms yr 1000000 err 2.7e-13 cpu 120.9 peakMB 92.2
+Sun Dec 20 11:25:31 2026 high-1T 278 968 T5718_2 1000000 broken impact_Sf yr 54354 err 1.2e-12 cpu 4.3 peakMB 92.2
+Sun Dec 20 11:25:35 2026 high-1T 279 968 T1251_1 1000000 strained rms yr 1000000 err 2.1e-13 cpu 108.2 peakMB 92.2
+Sun Dec 20 11:25:41 2026 high-1T 280 968 T5718_1 1000000 broken escape_e yr 417871 err 9.8e-14 cpu 31.8 peakMB 92.2
+Sun Dec 20 11:25:42 2026 high-1T 281 968 T2215_2 1000000 intact  yr 1000000 err 1.2e-13 cpu 84.4 peakMB 92.2
+Sun Dec 20 11:26:12 2026 high-1T 282 968 T2154_2 1000000 intact  yr 1000000 err 7.2e-14 cpu 93.4 peakMB 92.2
+Sun Dec 20 11:26:17 2026 high-1T 283 968 T5166_2 1000000 broken impact_Sf yr 54023 err 2.7e-12 cpu 4.6 peakMB 92.2
+Sun Dec 20 11:26:17 2026 high-1T 284 968 T1256_2 1000000 broken impact_Sf yr 261106 err 4e-12 cpu 35.6 peakMB 92.2
+Sun Dec 20 11:26:22 2026 high-1T 285 968 T2215_1 1000000 strained q+rms yr 1000000 err 5.2e-12 cpu 148.2 peakMB 92.2
+Sun Dec 20 11:26:27 2026 high-1T 286 968 T5166_1 1000000 broken escape_f yr 548737 err 7.1e-12 cpu 43.3 peakMB 92.2
+Sun Dec 20 11:26:28 2026 high-1T 287 968 T2154_1 1000000 strained rms yr 1000000 err 1.5e-13 cpu 122.5 peakMB 92.2
+Sun Dec 20 11:26:55 2026 high-1T 288 968 T1185_1 1000000 broken impact_Sf yr 202820 err 1.7e-12 cpu 26.3 peakMB 92.2
+Sun Dec 20 11:27:08 2026 high-1T 289 968 T1054_2 1000000 intact  yr 1000000 err 2.3e-13 cpu 95.2 peakMB 92.2
+Sun Dec 20 11:27:15 2026 high-1T 290 968 T1242_1 1000000 strained rms yr 1000000 err 1.4e-13 cpu 133.0 peakMB 92.2
+Sun Dec 20 11:27:30 2026 high-1T 291 968 T1242_2 1000000 strained q+rms yr 1000000 err 2.3e-12 cpu 145.2 peakMB 92.2
+Sun Dec 20 11:27:30 2026 high-1T 292 968 T1054_1 1000000 strained rms yr 1000000 err 3.9e-13 cpu 116.8 peakMB 92.2
+Sun Dec 20 11:27:38 2026 high-1T 293 968 T5746_2 1000000 broken impact_Sf yr 80519 err 4.3e-12 cpu 7.2 peakMB 92.2
+Sun Dec 20 11:27:45 2026 high-1T 294 968 T2153_2 1000000 intact  yr 1000000 err 1.5e-13 cpu 86.1 peakMB 92.2
+Sun Dec 20 11:27:48 2026 high-1T 295 968 T1170_1 1000000 broken impact_Sf yr 96870 err 3.6e-12 cpu 9.2 peakMB 92.5
+Sun Dec 20 11:28:01 2026 high-1T 296 968 T1226_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 92.7 peakMB 92.5
+Sun Dec 20 11:28:02 2026 high-1T 297 968 T1256_1 1000000 strained rms yr 1000000 err 1.8e-13 cpu 143.6 peakMB 92.5
+Sun Dec 20 11:28:15 2026 high-1T 298 968 T5746_1 1000000 broken escape_e yr 633446 err 9.1e-14 cpu 43.5 peakMB 92.5
+Sun Dec 20 11:28:20 2026 high-1T 299 968 T1185_2 1000000 intact  yr 1000000 err 2.2e-13 cpu 82.2 peakMB 92.5
+Sun Dec 20 11:28:35 2026 high-1T 300 968 T2153_1 1000000 strained rms yr 1000000 err 3.4e-13 cpu 135.2 peakMB 92.5
+Sun Dec 20 11:28:44 2026 high-1T 301 968 T5732_2 1000000 broken impact_Sf yr 111676 err 1.8e-12 cpu 9.5 peakMB 92.6
+Sun Dec 20 11:28:49 2026 high-1T 302 968 T1226_1 1000000 strained rms yr 1000000 err 4.7e-13 cpu 143.9 peakMB 92.6
+Sun Dec 20 11:28:50 2026 high-1T 303 968 T1042_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 92.1 peakMB 92.6
+Sun Dec 20 11:29:09 2026 high-1T 304 968 T2177_1 1000000 broken impact_Sf yr 186009 err 4.4e-12 cpu 24.0 peakMB 92.6
+Sun Dec 20 11:29:09 2026 high-1T 305 968 T1170_2 1000000 intact  yr 1000000 err 8.2e-14 cpu 82.7 peakMB 92.9
+Sun Dec 20 11:29:14 2026 high-1T 306 968 T5172_2 1000000 broken impact_Sf yr 55664 err 1.1e-12 cpu 4.5 peakMB 92.9
+Sun Dec 20 11:29:27 2026 high-1T 307 968 T5732_1 1000000 broken escape_c yr 957518 err 8.4e-11 cpu 66.0 peakMB 93.2
+Sun Dec 20 11:29:42 2026 high-1T 308 968 T1068_2 1000000 intact  yr 1000000 err 9.9e-14 cpu 99.1 peakMB 93.4
+Sun Dec 20 11:29:42 2026 high-1T 309 968 T1042_1 1000000 strained rms yr 1000000 err 4.8e-13 cpu 150.4 peakMB 93.4
+Sun Dec 20 11:29:47 2026 high-1T 310 968 T1177_1 1000000 broken impact_Sf yr 155957 err 6.2e-12 cpu 18.3 peakMB 93.4
+Sun Dec 20 11:29:49 2026 high-1T 311 968 T5172_1 1000000 broken escape_b yr 814491 err 1.4e-13 cpu 57.6 peakMB 93.4
+Sun Dec 20 11:30:10 2026 high-1T 312 968 T1068_1 1000000 strained rms yr 1000000 err 4.1e-13 cpu 137.4 peakMB 93.4
+Sun Dec 20 11:30:10 2026 high-1T 313 968 T2177_2 1000000 intact  yr 1000000 err 1.2e-13 cpu 79.3 peakMB 93.5
+Sun Dec 20 11:30:19 2026 high-1T 314 968 T1057_1 1000000 broken impact_Sf yr 90962 err 1.9e-12 cpu 8.9 peakMB 93.5
+Sun Dec 20 11:30:21 2026 high-1T 315 968 T1091_2 1000000 broken impact_Sf yr 217876 err 2.8e-12 cpu 32.7 peakMB 93.5
+Sun Dec 20 11:30:34 2026 high-1T 316 968 T1248_1 1000000 strained rms yr 1000000 err 3.8e-13 cpu 147.4 peakMB 93.5
+Sun Dec 20 11:30:37 2026 high-1T 317 968 T1248_2 1000000 strained rms yr 1000000 err 5e-13 cpu 139.7 peakMB 93.5
+Sun Dec 20 11:30:43 2026 high-1T 318 968 T1066_2 1000000 intact  yr 1000000 err 1.2e-13 cpu 86.6 peakMB 93.5
+Sun Dec 20 11:30:46 2026 high-1T 319 968 T1208_2 1000000 broken impact_Sf yr 263931 err 4.7e-12 cpu 35.0 peakMB 93.5
+Sun Dec 20 11:31:06 2026 high-1T 320 968 T1177_2 1000000 intact  yr 1000000 err 1.9e-13 cpu 82.2 peakMB 93.5
+Sun Dec 20 11:31:31 2026 high-1T 321 968 T1091_1 1000000 strained rms yr 1000000 err 2.4e-13 cpu 107.0 peakMB 93.5
+Sun Dec 20 11:31:40 2026 high-1T 322 968 T1057_2 1000000 intact  yr 1000000 err 4.8e-14 cpu 80.5 peakMB 93.5
+Sun Dec 20 11:31:45 2026 high-1T 323 968 T1066_1 1000000 strained q+rms yr 1000000 err 4.3e-12 cpu 152.6 peakMB 93.5
+Sun Dec 20 11:32:09 2026 high-1T 324 968 T1162_2 1000000 intact  yr 1000000 err 9.8e-14 cpu 94.5 peakMB 93.5
+Sun Dec 20 11:32:11 2026 high-1T 325 968 T1208_1 1000000 strained rms yr 1000000 err 4.4e-13 cpu 141.2 peakMB 93.5
+Sun Dec 20 11:32:35 2026 high-1T 326 968 T1162_1 1000000 strained rms yr 1000000 err 2e-13 cpu 131.7 peakMB 93.5
+Sun Dec 20 11:32:42 2026 high-1T 327 968 T1181_2 1000000 intact  yr 1000000 err 2.1e-13 cpu 95.8 peakMB 93.5
+Sun Dec 20 11:32:53 2026 high-1T 328 968 T2181_1 1000000 strained rms yr 1000000 err 3.6e-13 cpu 135.0 peakMB 94.0
+Sun Dec 20 11:32:55 2026 high-1T 329 968 T2181_2 1000000 strained rms yr 1000000 err 3.1e-13 cpu 131.2 peakMB 94.0
+Sun Dec 20 11:33:08 2026 high-1T 330 968 T1181_1 1000000 strained rms yr 1000000 err 4.2e-13 cpu 140.9 peakMB 94.0
+Sun Dec 20 11:33:17 2026 high-1T 331 968 T1070_1 1000000 strained rms yr 1000000 err 2.2e-13 cpu 103.3 peakMB 94.0
+Sun Dec 20 11:33:23 2026 high-1T 332 968 T1214_1 1000000 broken impact_Sf yr 46395 err 1.3e-12 cpu 5.5 peakMB 94.0
+Sun Dec 20 11:33:25 2026 high-1T 333 968 T1070_2 1000000 intact  yr 1000000 err 1.8e-13 cpu 103.7 peakMB 94.0
+Sun Dec 20 11:33:48 2026 high-1T 334 968 T5673_1 1000000 broken escape_d yr 818465 err 8.7e-14 cpu 52.9 peakMB 94.0
+Sun Dec 20 11:34:04 2026 high-1T 335 968 T5680_2 1000000 broken impact_Sf yr 164148 err 4.2e-12 cpu 15.0 peakMB 94.0
+Sun Dec 20 11:34:08 2026 high-1T 336 968 T2234_1 1000000 strained rms yr 1000000 err 8.8e-13 cpu 141.3 peakMB 94.0
+Sun Dec 20 11:34:14 2026 high-1T 337 968 T2234_2 1000000 strained q+rms yr 1000000 err 5.6e-13 cpu 123.3 peakMB 94.0
+Sun Dec 20 11:34:18 2026 high-1T 338 968 T1110_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 102.5 peakMB 94.0
+Sun Dec 20 11:34:19 2026 high-1T 339 968 T5163_1 1000000 broken impact_Sf yr 55245 err 2.3e-12 cpu 4.6 peakMB 94.0
+Sun Dec 20 11:34:21 2026 high-1T 340 968 T5673_2 1000000 broken impact_Sb yr 840292 err 1.2e-10 cpu 71.3 peakMB 94.0
+Sun Dec 20 11:34:25 2026 high-1T 341 968 T5737_2 1000000 broken impact_Sf yr 61993 err 3.3e-12 cpu 4.6 peakMB 94.0
+Sun Dec 20 11:34:38 2026 high-1T 342 968 T1110_1 1000000 strained q+rms yr 1000000 err 2.5e-12 cpu 145.2 peakMB 94.0
+Sun Dec 20 11:34:42 2026 high-1T 343 968 T2236_2 1000000 broken impact_Sf yr 261534 err 1.4e-12 cpu 33.1 peakMB 94.0
+Sun Dec 20 11:34:45 2026 high-1T 344 968 T1167_2 1000000 strained rms yr 1000000 err 1.6e-13 cpu 109.2 peakMB 94.0
+Sun Dec 20 11:34:50 2026 high-1T 345 968 T5680_1 1000000 broken escape_b yr 882930 err 1.6e-10 cpu 84.1 peakMB 94.1
+Sun Dec 20 11:34:58 2026 high-1T 346 968 T1167_1 1000000 strained rms yr 1000000 err 5.3e-13 cpu 133.9 peakMB 94.2
+Sun Dec 20 11:35:06 2026 high-1T 347 968 T5173_2 1000000 broken impact_Sf yr 217047 err 9e-12 cpu 20.0 peakMB 94.2
+Sun Dec 20 11:35:13 2026 high-1T 348 968 T1205_1 1000000 broken impact_Sf yr 48504 err 1.5e-12 cpu 5.7 peakMB 94.2
+Sun Dec 20 11:35:18 2026 high-1T 349 968 T5737_1 1000000 strained rms yr 1000000 err 1.8e-13 cpu 56.5 peakMB 94.7
+Sun Dec 20 11:35:36 2026 high-1T 350 968 T5173_1 1000000 broken escape_d yr 717639 err 2.1e-13 cpu 52.7 peakMB 94.7
+Sun Dec 20 11:35:46 2026 high-1T 351 968 T5163_2 1000000 broken distance_d yr 1000000 err 1.2e-11 cpu 85.3 peakMB 94.7
+Sun Dec 20 11:35:46 2026 high-1T 352 968 T1214_2 1000000 strained q+rms yr 1000000 err 4.2e-13 cpu 140.8 peakMB 94.7
+Sun Dec 20 11:36:12 2026 high-1T 353 968 T1059_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 91.2 peakMB 94.7
+Sun Dec 20 11:36:19 2026 high-1T 354 968 T2236_1 1000000 strained rms yr 1000000 err 3.3e-13 cpu 128.5 peakMB 94.7
+Sun Dec 20 11:36:35 2026 high-1T 355 968 T1052_2 1000000 intact  yr 1000000 err 2.2e-13 cpu 92.2 peakMB 94.7
+Sun Dec 20 11:36:55 2026 high-1T 356 968 T1205_2 1000000 intact  yr 1000000 err 9.1e-14 cpu 98.4 peakMB 94.7
+Sun Dec 20 11:36:56 2026 high-1T 357 968 T1059_1 1000000 strained rms yr 1000000 err 4e-13 cpu 146.1 peakMB 94.7
+Sun Dec 20 11:37:10 2026 high-1T 358 968 T1150_1 1000000 strained rms yr 1000000 err 8.9e-14 cpu 107.0 peakMB 94.7
+Sun Dec 20 11:37:26 2026 high-1T 359 968 T1052_1 1000000 strained rms yr 1000000 err 9.3e-13 cpu 148.1 peakMB 94.9
+Sun Dec 20 11:37:40 2026 high-1T 360 968 T1222_2 1000000 broken impact_Sf yr 282615 err 1.6e-11 cpu 42.0 peakMB 95.1
+Sun Dec 20 11:37:45 2026 high-1T 361 968 T1163_1 1000000 broken impact_Sf yr 160597 err 1.3e-12 cpu 18.7 peakMB 95.3
+Sun Dec 20 11:38:03 2026 high-1T 362 968 T1150_2 1000000 strained q+rms yr 1000000 err 5e-13 cpu 143.6 peakMB 95.3
+Sun Dec 20 11:38:05 2026 high-1T 363 968 T5134_2 1000000 broken impact_Sf yr 22430 err 6.8e-13 cpu 1.6 peakMB 95.3
+Sun Dec 20 11:38:11 2026 high-1T 364 968 T2235_1 1000000 strained rms yr 1000000 err 1.5e-13 cpu 139.1 peakMB 95.3
+Sun Dec 20 11:38:12 2026 high-1T 365 968 T2235_2 1000000 strained q+rms yr 1000000 err 3.3e-12 cpu 139.5 peakMB 95.3
+Sun Dec 20 11:38:16 2026 high-1T 366 968 T1158_1 1000000 strained rms yr 1000000 err 4.2e-13 cpu 119.7 peakMB 95.3
+Sun Dec 20 11:38:42 2026 high-1T 367 968 T4678_2 1000000 broken impact_Sf yr 270180 err 4e-12 cpu 25.4 peakMB 95.3
+Sun Dec 20 11:38:42 2026 high-1T 368 968 T5134_1 1000000 broken escape_b yr 717600 err 1.2e-13 cpu 56.5 peakMB 95.3
+Sun Dec 20 11:38:50 2026 high-1T 369 968 T5168_2 1000000 broken impact_Sf yr 83983 err 3.1e-12 cpu 7.5 peakMB 95.3
+Sun Dec 20 11:38:55 2026 high-1T 370 968 T1158_2 1000000 strained q+rms yr 1000000 err 2.3e-12 cpu 150.9 peakMB 95.3
+Sun Dec 20 11:39:00 2026 high-1T 371 968 T4681_2 1000000 broken impact_Sf yr 55692 err 2.8e-12 cpu 4.7 peakMB 95.3
+Sun Dec 20 11:39:05 2026 high-1T 372 968 T2182_1 1000000 strained rms yr 1000000 err 1.5e-13 cpu 126.9 peakMB 95.3
+Sun Dec 20 11:39:07 2026 high-1T 373 968 T1163_2 1000000 intact  yr 1000000 err 9.4e-14 cpu 85.4 peakMB 95.3
+Sun Dec 20 11:39:10 2026 high-1T 374 968 T5722_2 1000000 broken impact_Sf yr 53530 err 6.3e-12 cpu 4.4 peakMB 95.3
+Sun Dec 20 11:39:10 2026 high-1T 375 968 T4678_1 1000000 broken escape_b yr 806532 err 8.1e-11 cpu 57.5 peakMB 95.3
+Sun Dec 20 11:39:15 2026 high-1T 376 968 T4677_2 1000000 broken impact_Sf yr 55216 err 2.1e-12 cpu 4.7 peakMB 95.3
+Sun Dec 20 11:39:16 2026 high-1T 377 968 T1222_1 1000000 strained q+rms yr 1000000 err 6.1e-12 cpu 157.8 peakMB 95.3
+Sun Dec 20 11:39:17 2026 high-1T 378 968 T5168_1 1000000 broken escape_e yr 474198 err 2.4e-10 cpu 34.0 peakMB 95.3
+Sun Dec 20 11:39:18 2026 high-1T 379 968 T5144_2 1000000 broken impact_Sf yr 22154 err 4.3e-12 cpu 1.6 peakMB 95.3
+Sun Dec 20 11:39:36 2026 high-1T 380 968 T2182_2 1000000 strained q+rms yr 1000000 err 1e-12 cpu 143.7 peakMB 95.3
+Sun Dec 20 11:39:47 2026 high-1T 381 968 T4681_1 1000000 strained rms yr 1000000 err 7.6e-14 cpu 56.1 peakMB 95.4
+Sun Dec 20 11:39:51 2026 high-1T 382 968 T5727_2 1000000 broken impact_Sf yr 157243 err 5.8e-12 cpu 14.2 peakMB 95.4
+Sun Dec 20 11:40:07 2026 high-1T 383 968 T2233_2 1000000 strained rms yr 1000000 err 5e-13 cpu 114.5 peakMB 95.4
+Sun Dec 20 11:40:07 2026 high-1T 384 968 T4677_1 1000000 strained rms yr 1000000 err 1.4e-13 cpu 59.6 peakMB 95.7
+Sun Dec 20 11:40:09 2026 high-1T 385 968 T5722_1 1000000 broken distance_c yr 1000000 err 3.4e-13 cpu 68.0 peakMB 95.7
+Sun Dec 20 11:40:10 2026 high-1T 386 968 T5727_1 1000000 broken escape_e yr 717284 err 2.9e-12 cpu 50.6 peakMB 95.7
+Sun Dec 20 11:40:18 2026 high-1T 387 968 T5171_2 1000000 broken impact_Sf yr 113044 err 1.9e-12 cpu 10.1 peakMB 95.7
+Sun Dec 20 11:40:18 2026 high-1T 388 968 T5144_1 1000000 strained rms yr 1000000 err 8.4e-14 cpu 60.6 peakMB 95.7
+Sun Dec 20 11:40:18 2026 high-1T 389 968 T5147_2 1000000 broken impact_Sf yr 83129 err 3.2e-12 cpu 7.3 peakMB 95.7
+Sun Dec 20 11:40:44 2026 high-1T 390 968 T2233_1 1000000 strained q+rms yr 1000000 err 2.3e-12 cpu 157.6 peakMB 95.7
+Sun Dec 20 11:40:49 2026 high-1T 391 968 T5704_2 1000000 broken impact_Sf yr 63418 err 2.7e-12 cpu 4.6 peakMB 95.7
+Sun Dec 20 11:40:53 2026 high-1T 392 968 T5171_1 1000000 broken escape_c yr 600885 err 5.3e-12 cpu 44.1 peakMB 95.7
+Sun Dec 20 11:40:56 2026 high-1T 393 968 T2220_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 99.6 peakMB 95.8
+Sun Dec 20 11:41:00 2026 high-1T 394 968 T5717_2 1000000 broken impact_Sf yr 82744 err 3e-12 cpu 7.0 peakMB 96.0
+Sun Dec 20 11:41:02 2026 high-1T 395 968 T1121_1 1000000 broken impact_Sf yr 49269 err 3.3e-12 cpu 5.7 peakMB 96.0
+Sun Dec 20 11:41:14 2026 high-1T 396 968 T5704_1 1000000 strained rms yr 1000000 err 2e-13 cpu 53.4 peakMB 96.0
+Sun Dec 20 11:41:19 2026 high-1T 397 968 T5147_1 1000000 strained rms yr 1000000 err 8.3e-14 cpu 66.2 peakMB 96.0
+Sun Dec 20 11:41:25 2026 high-1T 398 968 T5717_1 1000000 broken escape_b yr 376731 err 2.4e-12 cpu 33.2 peakMB 96.0
+Sun Dec 20 11:41:26 2026 high-1T 399 968 T2220_1 1000000 strained rms yr 1000000 err 2e-13 cpu 130.8 peakMB 96.0
+Sun Dec 20 11:41:27 2026 high-1T 400 968 T2893_2 1000000 intact  yr 1000000 err 4.5e-14 cpu 91.8 peakMB 96.0
+Sun Dec 20 11:41:32 2026 high-1T 401 968 T1193_2 1000000 broken impact_Sf yr 105228 err 4.6e-12 cpu 14.8 peakMB 96.0
+Sun Dec 20 11:41:47 2026 high-1T 402 968 T1213_1 1000000 broken impact_Sf yr 128454 err 4.6e-12 cpu 16.5 peakMB 96.0
+Sun Dec 20 11:41:53 2026 high-1T 403 968 T5159_2 1000000 broken impact_Sf yr 67426 err 2.5e-12 cpu 5.0 peakMB 96.0
+Sun Dec 20 11:42:14 2026 high-1T 404 968 T2893_1 1000000 strained q+rms yr 1000000 err 8.7e-13 cpu 133.1 peakMB 96.0
+Sun Dec 20 11:42:27 2026 high-1T 405 968 T2225_2 1000000 strained q+rms yr 1000000 err 6e-13 cpu 113.3 peakMB 96.0
+Sun Dec 20 11:42:41 2026 high-1T 406 968 T5159_1 1000000 strained rms yr 1000000 err 5.8e-14 cpu 56.6 peakMB 96.0
+Sun Dec 20 11:42:47 2026 high-1T 407 968 T1217_2 1000000 broken impact_Sf yr 213641 err 2e-12 cpu 27.5 peakMB 96.0
+Sun Dec 20 11:42:51 2026 high-1T 408 968 T2225_1 1000000 strained rms yr 1000000 err 4.8e-13 cpu 130.5 peakMB 96.0
+Sun Dec 20 11:42:51 2026 high-1T 409 968 T4676_2 1000000 broken impact_Sf yr 85664 err 2.6e-12 cpu 7.7 peakMB 96.0
+Sun Dec 20 11:43:03 2026 high-1T 410 968 T1121_2 1000000 intact  yr 1000000 err 1.3e-13 cpu 97.8 peakMB 96.0
+Sun Dec 20 11:43:05 2026 high-1T 411 968 T2157_1 1000000 broken impact_Sf yr 110462 err 2e-12 cpu 9.6 peakMB 96.0
+Sun Dec 20 11:43:10 2026 high-1T 412 968 T1193_1 1000000 strained rms yr 1000000 err 1.3e-13 cpu 102.2 peakMB 96.0
+Sun Dec 20 11:43:15 2026 high-1T 413 968 T5725_2 1000000 broken impact_Sf yr 53696 err 1.3e-12 cpu 4.3 peakMB 96.0
+Sun Dec 20 11:43:33 2026 high-1T 414 968 T1069_2 1000000 intact  yr 1000000 err 1.8e-13 cpu 100.8 peakMB 96.0
+Sun Dec 20 11:43:36 2026 high-1T 415 968 T1213_2 1000000 intact  yr 1000000 err 1.2e-13 cpu 102.1 peakMB 96.0
+Sun Dec 20 11:43:42 2026 high-1T 416 968 T4676_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 63.8 peakMB 96.1
+Sun Dec 20 11:43:44 2026 high-1T 417 968 T1069_1 1000000 strained rms yr 1000000 err 1.4e-13 cpu 115.2 peakMB 96.2
+Sun Dec 20 11:43:44 2026 high-1T 418 968 T5141_1 1000000 broken escape_c yr 316514 err 7.6e-12 cpu 23.9 peakMB 96.4
+Sun Dec 20 11:43:47 2026 high-1T 419 968 T5712_1 1000000 broken impact_Sf yr 24041 err 2.2e-12 cpu 1.6 peakMB 96.4
+Sun Dec 20 11:43:52 2026 high-1T 420 968 T5141_2 1000000 broken impact_Sf yr 203295 err 4.7e-12 cpu 18.3 peakMB 96.4
+Sun Dec 20 11:44:10 2026 high-1T 421 968 T1224_2 1000000 broken impact_Sf yr 143568 err 3.2e-12 cpu 17.4 peakMB 96.4
+Sun Dec 20 11:44:14 2026 high-1T 422 968 T5712_2 1000000 broken escape_f yr 358737 err 2.5e-13 cpu 28.6 peakMB 96.7
+Sun Dec 20 11:44:15 2026 high-1T 423 968 T5725_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 64.9 peakMB 96.9
+Sun Dec 20 11:44:18 2026 high-1T 424 968 T1200_2 1000000 broken impact_Sf yr 266476 err 3.2e-12 cpu 35.4 peakMB 96.9
+Sun Dec 20 11:44:28 2026 high-1T 425 968 T2157_2 1000000 intact  yr 1000000 err 2.3e-13 cpu 78.1 peakMB 96.9
+Sun Dec 20 11:44:29 2026 high-1T 426 968 T2223_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 89.4 peakMB 96.9
+Sun Dec 20 11:44:33 2026 high-1T 427 968 T1217_1 1000000 strained rms yr 1000000 err 2.7e-13 cpu 136.6 peakMB 96.9
+Sun Dec 20 11:44:35 2026 high-1T 428 968 T4682_2 1000000 broken impact_Sf yr 232724 err 3.7e-12 cpu 20.2 peakMB 96.9
+Sun Dec 20 11:45:06 2026 high-1T 429 968 T1072_1 1000000 broken impact_Sf yr 288613 err 3.9e-12 cpu 37.0 peakMB 97.0
+Sun Dec 20 11:45:21 2026 high-1T 430 968 T4682_1 1000000 strained rms yr 1000000 err 9.1e-14 cpu 71.4 peakMB 97.1
+Sun Dec 20 11:45:22 2026 high-1T 431 968 T2223_1 1000000 strained q+rms yr 1000000 err 7e-13 cpu 144.3 peakMB 97.1
+Sun Dec 20 11:45:33 2026 high-1T 432 968 T1200_1 1000000 strained rms yr 1000000 err 1.4e-13 cpu 115.6 peakMB 97.1
+Sun Dec 20 11:45:36 2026 high-1T 433 968 T4680_2 1000000 broken impact_Sf yr 146081 err 5.1e-12 cpu 13.6 peakMB 97.1
+Sun Dec 20 11:45:42 2026 high-1T 434 968 T1160_2 1000000 intact  yr 1000000 err 7.8e-14 cpu 83.6 peakMB 97.1
+Sun Dec 20 11:45:48 2026 high-1T 435 968 T1072_2 1000000 intact  yr 1000000 err 9.7e-14 cpu 78.8 peakMB 97.1
+Sun Dec 20 11:46:11 2026 high-1T 436 968 T1224_1 1000000 strained rms yr 1000000 err 3.7e-13 cpu 143.0 peakMB 97.1
+Sun Dec 20 11:46:16 2026 high-1T 437 968 T1197_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 100.0 peakMB 97.1
+Sun Dec 20 11:46:20 2026 high-1T 438 968 T4680_1 1000000 broken distance_e+distance_d yr 1000000 err 1.9e-12 cpu 73.3 peakMB 97.1
+Sun Dec 20 11:46:22 2026 high-1T 439 968 T1106_1 1000000 broken impact_Sf yr 352675 err 3.9e-12 cpu 45.4 peakMB 97.1
+Sun Dec 20 11:46:23 2026 high-1T 440 968 T5175_2 1000000 broken impact_Sf yr 122705 err 3.1e-12 cpu 10.6 peakMB 97.1
+Sun Dec 20 11:46:42 2026 high-1T 441 968 T5175_1 1000000 broken escape_c yr 861154 err 2.4e-12 cpu 52.7 peakMB 97.1
+Sun Dec 20 11:46:49 2026 high-1T 442 968 T1212_1 1000000 broken impact_Sf yr 200330 err 5.6e-12 cpu 26.2 peakMB 97.1
+Sun Dec 20 11:46:51 2026 high-1T 443 968 T1160_1 1000000 strained q+rms yr 1000000 err 2.1e-12 cpu 153.4 peakMB 97.2
+Sun Dec 20 11:47:05 2026 high-1T 444 968 T1180_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 90.9 peakMB 97.4
+Sun Dec 20 11:47:07 2026 high-1T 445 968 T1106_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 83.7 peakMB 97.4
+Sun Dec 20 11:47:09 2026 high-1T 446 968 T1197_1 1000000 strained q+rms yr 1000000 err 9.4e-13 cpu 153.9 peakMB 97.4
+Sun Dec 20 11:47:26 2026 high-1T 447 968 T1056_1 1000000 broken impact_Sf yr 164648 err 1.5e-12 cpu 18.8 peakMB 97.4
+Sun Dec 20 11:47:38 2026 high-1T 448 968 T2238_2 1000000 broken impact_Sf yr 264046 err 3.2e-12 cpu 32.8 peakMB 97.4
+Sun Dec 20 11:47:51 2026 high-1T 449 968 T1180_1 1000000 strained rms yr 1000000 err 9.8e-13 cpu 147.6 peakMB 97.4
+Sun Dec 20 11:47:59 2026 high-1T 450 968 T1212_2 1000000 intact  yr 1000000 err 1.7e-13 cpu 95.9 peakMB 97.4
+Sun Dec 20 11:48:16 2026 high-1T 451 968 T2171_2 1000000 intact  yr 1000000 err 1.1e-13 cpu 86.0 peakMB 97.4
+Sun Dec 20 11:48:27 2026 high-1T 452 968 T2894_1 1000000 strained rms yr 1000000 err 2.9e-13 cpu 128.5 peakMB 97.4
+Sun Dec 20 11:48:27 2026 high-1T 453 968 T2894_2 1000000 strained rms yr 1000000 err 2.4e-13 cpu 126.3 peakMB 97.4
+Sun Dec 20 11:48:31 2026 high-1T 454 968 T5158_2 1000000 broken impact_Sf yr 350050 err 2.7e-12 cpu 29.9 peakMB 97.4
+Sun Dec 20 11:48:32 2026 high-1T 455 968 T1056_2 1000000 intact  yr 1000000 err 1e-13 cpu 82.2 peakMB 97.4
+Sun Dec 20 11:48:53 2026 high-1T 456 968 T1201_2 1000000 broken impact_Sf yr 202459 err 3.4e-12 cpu 26.1 peakMB 97.4
+Sun Dec 20 11:48:57 2026 high-1T 457 968 T5158_1 1000000 strained rms yr 1000000 err 1.6e-13 cpu 65.2 peakMB 97.4
+Sun Dec 20 11:49:03 2026 high-1T 458 968 T1131_1 1000000 broken impact_Sf yr 258937 err 1.3e-12 cpu 34.7 peakMB 97.4
+Sun Dec 20 11:49:09 2026 high-1T 459 968 T2238_1 1000000 strained rms yr 1000000 err 2.7e-13 cpu 135.5 peakMB 97.4
+Sun Dec 20 11:49:10 2026 high-1T 460 968 T2171_1 1000000 strained q+rms yr 1000000 err 9.5e-12 cpu 145.9 peakMB 97.4
+Sun Dec 20 11:49:51 2026 high-1T 461 968 T5153_2 1000000 broken impact_Sd yr 503377 err 4.1e-09 cpu 47.7 peakMB 97.4
+Sun Dec 20 11:49:58 2026 high-1T 462 968 T1207_1 1000000 strained q+rms yr 1000000 err 8.9e-13 cpu 149.0 peakMB 97.4
+Sun Dec 20 11:49:59 2026 high-1T 463 968 T1131_2 1000000 intact  yr 1000000 err 1.3e-13 cpu 87.2 peakMB 97.7
+Sun Dec 20 11:50:05 2026 high-1T 464 968 T2231_2 1000000 broken impact_Sf yr 571365 err 8.2e-12 cpu 70.9 peakMB 98.0
+Sun Dec 20 11:50:07 2026 high-1T 465 968 T1201_1 1000000 strained rms yr 1000000 err 1.9e-13 cpu 107.9 peakMB 98.0
+Sun Dec 20 11:50:08 2026 high-1T 466 968 T5675_2 1000000 broken impact_Sf yr 113001 err 4e-12 cpu 9.5 peakMB 98.0
+Sun Dec 20 11:50:14 2026 high-1T 467 968 T1207_2 1000000 strained q+rms yr 1000000 err 1.5e-12 cpu 152.3 peakMB 98.0
+Sun Dec 20 11:50:16 2026 high-1T 468 968 T5153_1 1000000 broken distance_e+distance_d yr 1000000 err 2.6e-09 cpu 77.7 peakMB 98.0
+Sun Dec 20 11:50:20 2026 high-1T 469 968 T5675_1 1000000 broken escape_b yr 366518 err 8.2e-14 cpu 28.1 peakMB 98.0
+Sun Dec 20 11:50:24 2026 high-1T 470 968 T5736_2 1000000 broken impact_Sf yr 90929 err 3.2e-12 cpu 7.2 peakMB 98.0
+Sun Dec 20 11:50:31 2026 high-1T 471 968 T2231_1 1000000 strained rms yr 1000000 err 1.6e-13 cpu 116.9 peakMB 98.0
+Sun Dec 20 11:50:44 2026 high-1T 472 968 T1055_1 1000000 broken impact_Sf yr 271003 err 1.2e-11 cpu 36.2 peakMB 98.0
+Sun Dec 20 11:50:48 2026 high-1T 473 968 T1195_1 1000000 broken impact_Sf yr 128817 err 1.4e-12 cpu 16.3 peakMB 98.0
+Sun Dec 20 11:50:53 2026 high-1T 474 968 T2195_1 1000000 broken impact_Sf yr 235153 err 3.8e-12 cpu 31.7 peakMB 98.0
+Sun Dec 20 11:51:26 2026 high-1T 475 968 T1055_2 1000000 intact  yr 1000000 err 2.6e-13 cpu 77.1 peakMB 98.0
+Sun Dec 20 11:51:33 2026 high-1T 476 968 T1198_2 1000000 strained q+rms yr 1000000 err 1.1e-12 cpu 141.4 peakMB 98.0
+Sun Dec 20 11:51:37 2026 high-1T 477 968 T1198_1 1000000 strained rms yr 1000000 err 3.9e-13 cpu 144.9 peakMB 98.0
+Sun Dec 20 11:51:38 2026 high-1T 478 968 T5729_2 1000000 broken impact_Sf yr 54750 err 4.7e-12 cpu 4.3 peakMB 98.0
+Sun Dec 20 11:51:43 2026 high-1T 479 968 T2229_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 94.4 peakMB 98.0
+Sun Dec 20 11:51:47 2026 high-1T 480 968 T5736_1 1000000 strained rms yr 1000000 err 1.3e-10 cpu 90.2 peakMB 98.0
+Sun Dec 20 11:51:50 2026 high-1T 481 968 T2195_2 1000000 intact  yr 1000000 err 3.7e-14 cpu 81.8 peakMB 98.0
+Sun Dec 20 11:52:15 2026 high-1T 482 968 T5729_1 1000000 broken escape_d yr 673714 err 9e-11 cpu 45.8 peakMB 98.0
+Sun Dec 20 11:52:15 2026 high-1T 483 968 T1149_2 1000000 broken impact_Sf yr 56809 err 1.4e-12 cpu 6.3 peakMB 98.0
+Sun Dec 20 11:52:17 2026 high-1T 484 968 T1195_2 1000000 intact  yr 1000000 err 1.2e-13 cpu 87.4 peakMB 98.0
+Sun Dec 20 11:52:19 2026 high-1T 485 968 T2229_1 1000000 strained rms yr 1000000 err 1e-12 cpu 136.6 peakMB 98.0
+Sun Dec 20 11:52:23 2026 high-1T 486 968 T2159_2 1000000 intact  yr 1000000 err 4.4e-14 cpu 86.7 peakMB 98.0
+Sun Dec 20 11:52:29 2026 high-1T 487 968 T1050_1 1000000 broken impact_Sf yr 79988 err 9.5e-13 cpu 7.9 peakMB 98.0
+Sun Dec 20 11:52:36 2026 high-1T 488 968 T1218_2 1000000 broken impact_Sf yr 143249 err 2.9e-12 cpu 17.5 peakMB 98.0
+Sun Dec 20 11:52:44 2026 high-1T 489 968 T5174_2 1000000 broken impact_Sf yr 83099 err 2e-12 cpu 7.2 peakMB 98.1
+Sun Dec 20 11:53:05 2026 high-1T 490 968 T2159_1 1000000 strained rms yr 1000000 err 4.7e-13 cpu 133.5 peakMB 98.2
+Sun Dec 20 11:53:09 2026 high-1T 491 968 T5152_2 1000000 broken impact_Sf yr 54794 err 1.1e-12 cpu 4.5 peakMB 98.2
+Sun Dec 20 11:53:14 2026 high-1T 492 968 T1172_2 1000000 intact  yr 1000000 err 1.5e-13 cpu 84.6 peakMB 98.2
+Sun Dec 20 11:53:16 2026 high-1T 493 968 T1196_1 1000000 broken impact_Sf yr 49290 err 2e-12 cpu 5.7 peakMB 98.2
+Sun Dec 20 11:53:19 2026 high-1T 494 968 T5174_1 1000000 broken escape_b yr 798563 err 1.1e-13 cpu 49.4 peakMB 98.2
+Sun Dec 20 11:53:23 2026 high-1T 495 968 T1061_2 1000000 intact  yr 1000000 err 8e-14 cpu 99.5 peakMB 98.2
+Sun Dec 20 11:53:37 2026 high-1T 496 968 T1061_1 1000000 strained rms yr 1000000 err 1.2e-13 cpu 114.6 peakMB 98.2
+Sun Dec 20 11:53:45 2026 high-1T 497 968 T5723_1 1000000 broken escape_e yr 256808 err 7.8e-14 cpu 18.3 peakMB 98.2
+Sun Dec 20 11:53:48 2026 high-1T 498 968 T5152_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 57.8 peakMB 98.2
+Sun Dec 20 11:53:48 2026 high-1T 499 968 T1050_2 1000000 intact  yr 1000000 err 5.4e-14 cpu 78.7 peakMB 98.2
+Sun Dec 20 11:53:51 2026 high-1T 500 968 T1149_1 1000000 strained rms yr 1000000 err 1.3e-13 cpu 112.4 peakMB 98.2
+Sun Dec 20 11:53:53 2026 high-1T 501 968 T5723_2 1000000 broken impact_Sf yr 138775 err 8.2e-12 cpu 12.8 peakMB 98.4
+Sun Dec 20 11:54:04 2026 high-1T 502 968 T1102_2 1000000 broken impact_Sf yr 266406 err 4.6e-12 cpu 40.0 peakMB 98.4
+Sun Dec 20 11:54:24 2026 high-1T 503 968 T1172_1 1000000 strained rms yr 1000000 err 4.6e-13 cpu 147.7 peakMB 98.4
+Sun Dec 20 11:54:24 2026 high-1T 504 968 T1218_1 1000000 strained rms yr 1000000 err 3.7e-13 cpu 116.5 peakMB 98.4
+Sun Dec 20 11:54:27 2026 high-1T 505 968 T1176_2 1000000 broken impact_Sf yr 217949 err 3.2e-12 cpu 32.2 peakMB 98.4
+Sun Dec 20 11:55:02 2026 high-1T 506 968 T1196_2 1000000 intact  yr 1000000 err 1.1e-13 cpu 92.9 peakMB 98.4
+Sun Dec 20 11:55:21 2026 high-1T 507 968 T2158_2 1000000 intact  yr 1000000 err 2.5e-13 cpu 81.4 peakMB 98.4
+Sun Dec 20 11:55:31 2026 high-1T 508 968 T1164_1 1000000 broken impact_Sf yr 84343 err 1.8e-12 cpu 8.3 peakMB 98.4
+Sun Dec 20 11:55:34 2026 high-1T 509 968 T1102_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 120.9 peakMB 98.4
+Sun Dec 20 11:55:47 2026 high-1T 510 968 T1176_1 1000000 strained rms yr 1000000 err 1.7e-13 cpu 104.6 peakMB 98.4
+Sun Dec 20 11:55:49 2026 high-1T 511 968 T5695_2 1000000 broken impact_Sf yr 22453 err 1.4e-12 cpu 1.6 peakMB 98.4
+Sun Dec 20 11:55:55 2026 high-1T 512 968 T2189_2 1000000 intact  yr 1000000 err 2.3e-13 cpu 98.6 peakMB 98.6
+Sun Dec 20 11:56:03 2026 high-1T 513 968 T5733_2 1000000 broken impact_Sf yr 80999 err 1.2e-12 cpu 6.9 peakMB 98.6
+Sun Dec 20 11:56:23 2026 high-1T 514 968 T2208_2 1000000 broken impact_Sf yr 589486 err 3e-12 cpu 71.5 peakMB 98.6
+Sun Dec 20 11:56:30 2026 high-1T 515 968 T2158_1 1000000 strained q+rms yr 1000000 err 1.1e-12 cpu 144.2 peakMB 98.6
+Sun Dec 20 11:56:32 2026 high-1T 516 968 T5695_1 1000000 strained rms yr 1000000 err 6.9e-14 cpu 52.4 peakMB 99.1
+Sun Dec 20 11:56:33 2026 high-1T 517 968 T5733_1 1000000 broken escape_b yr 607388 err 2.7e-12 cpu 38.5 peakMB 99.1
+Sun Dec 20 11:56:39 2026 high-1T 518 968 T2189_1 1000000 strained q+rms yr 1000000 err 2.2e-12 cpu 143.0 peakMB 99.1
+Sun Dec 20 11:56:43 2026 high-1T 519 968 T5682_2 1000000 broken impact_Sf yr 54377 err 1.1e-12 cpu 4.3 peakMB 99.1
+Sun Dec 20 11:56:56 2026 high-1T 520 968 T1199_1 1000000 strained rms yr 1000000 err 1.8e-13 cpu 136.4 peakMB 99.1
+Sun Dec 20 11:56:58 2026 high-1T 521 968 T2208_1 1000000 strained rms yr 1000000 err 5.8e-13 cpu 134.9 peakMB 99.1
+Sun Dec 20 11:56:59 2026 high-1T 522 968 T1164_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 81.4 peakMB 99.1
+Sun Dec 20 11:57:04 2026 high-1T 523 968 T1199_2 1000000 strained q+rms yr 1000000 err 8.7e-12 cpu 144.1 peakMB 99.1
+Sun Dec 20 11:57:25 2026 high-1T 524 968 T1209_2 1000000 broken impact_Sf yr 218888 err 2.2e-12 cpu 27.6 peakMB 99.1
+Sun Dec 20 11:57:25 2026 high-1T 525 968 T5730_2 1000000 broken escape_f yr 506036 err 8.6e-12 cpu 51.3 peakMB 99.1
+Sun Dec 20 11:57:32 2026 high-1T 526 968 T5730_1 1000000 strained rms yr 1000000 err 9.7e-14 cpu 60.2 peakMB 99.1
+Sun Dec 20 11:57:34 2026 high-1T 527 968 T4670_2 1000000 broken impact_Sf yr 370980 err 2.8e-12 cpu 33.5 peakMB 99.1
+Sun Dec 20 11:57:42 2026 high-1T 528 968 T5682_1 1000000 strained rms yr 1000000 err 5.4e-14 cpu 66.1 peakMB 99.2
+Sun Dec 20 11:57:47 2026 high-1T 529 968 T4670_1 1000000 broken impact_Sf yr 561722 err 5.4e-11 cpu 47.9 peakMB 99.2
+Sun Dec 20 11:57:51 2026 high-1T 530 968 T5131_2 1000000 broken impact_Sf yr 199686 err 7.2e-12 cpu 18.7 peakMB 99.2
+Sun Dec 20 11:57:52 2026 high-1T 531 968 T1223_2 1000000 broken impact_Sf yr 194801 err 3.5e-12 cpu 25.6 peakMB 99.5
+Sun Dec 20 11:58:11 2026 high-1T 532 968 T5131_1 1000000 broken escape_f yr 466736 err 2.3e-11 cpu 44.3 peakMB 99.5
+Sun Dec 20 11:58:16 2026 high-1T 533 968 T5169_2 1000000 broken impact_Sf yr 54428 err 7.3e-13 cpu 4.4 peakMB 99.5
+Sun Dec 20 11:58:17 2026 high-1T 534 968 T1112_1 1000000 strained rms yr 1000000 err 2e-13 cpu 126.2 peakMB 99.5
+Sun Dec 20 11:58:30 2026 high-1T 535 968 T5706_2 1000000 broken impact_Sf yr 146458 err 1.2e-12 cpu 12.6 peakMB 99.5
+Sun Dec 20 11:58:38 2026 high-1T 536 968 T5169_1 1000000 broken escape_c yr 629646 err 2.5e-13 cpu 44.9 peakMB 99.5
+Sun Dec 20 11:58:49 2026 high-1T 537 968 T4686_2 1000000 broken impact_Sf yr 114839 err 1.7e-12 cpu 10.6 peakMB 99.5
+Sun Dec 20 11:58:49 2026 high-1T 538 968 T1209_1 1000000 strained rms yr 1000000 err 3.5e-13 cpu 122.9 peakMB 99.5
+Sun Dec 20 11:58:54 2026 high-1T 539 968 T4665_2 1000000 broken impact_Sf yr 56111 err 3.9e-12 cpu 4.6 peakMB 99.5
+Sun Dec 20 11:58:59 2026 high-1T 540 968 T1112_2 1000000 strained q+rms yr 1000000 err 3.7e-12 cpu 152.8 peakMB 99.5
+Sun Dec 20 11:59:15 2026 high-1T 541 968 T5706_1 1000000 strained rms yr 1000000 err 6.4e-14 cpu 58.7 peakMB 99.5
+Sun Dec 20 11:59:17 2026 high-1T 542 968 T1210_2 1000000 broken impact_Sf yr 139495 err 6.2e-12 cpu 17.0 peakMB 99.5
+Sun Dec 20 11:59:19 2026 high-1T 543 968 T1075_2 1000000 intact  yr 1000000 err 8.7e-14 cpu 87.6 peakMB 99.6
+Sun Dec 20 11:59:39 2026 high-1T 544 968 T1223_1 1000000 strained q+rms yr 1000000 err 7.2e-13 cpu 149.6 peakMB 99.6
+Sun Dec 20 11:59:39 2026 high-1T 545 968 T1174_1 1000000 strained rms yr 1000000 err 2.2e-13 cpu 123.4 peakMB 99.7
+Sun Dec 20 11:59:44 2026 high-1T 546 968 T5140_2 1000000 broken impact_Sf yr 290272 err 4.2e-12 cpu 25.7 peakMB 99.7
+Sun Dec 20 11:59:45 2026 high-1T 547 968 T5683_2 1000000 broken impact_Sf yr 22509 err 6e-13 cpu 1.6 peakMB 99.7
+Sun Dec 20 11:59:54 2026 high-1T 548 968 T4665_1 1000000 broken escape_c yr 746701 err 2.9e-11 cpu 64.9 peakMB 99.7
+Sun Dec 20 12:00:00 2026 high-1T 549 968 T1174_2 1000000 strained rms yr 1000000 err 3.1e-13 cpu 135.9 peakMB 99.7
+Sun Dec 20 12:00:02 2026 high-1T 550 968 T1192_2 1000000 broken impact_Sf yr 162836 err 2.3e-12 cpu 23.4 peakMB 99.7
+Sun Dec 20 12:00:06 2026 high-1T 551 968 T5140_1 1000000 broken escape_d yr 679330 err 1.9e-12 cpu 50.3 peakMB 99.7
+Sun Dec 20 12:00:14 2026 high-1T 552 968 T4686_1 1000000 broken distance_e+distance_c yr 1000000 err 8e-11 cpu 102.6 peakMB 99.7
+Sun Dec 20 12:00:16 2026 high-1T 553 968 T5719_2 1000000 broken impact_Sf yr 22926 err 1.5e-12 cpu 1.6 peakMB 99.8
+Sun Dec 20 12:00:26 2026 high-1T 554 968 T5719_1 1000000 broken escape_d yr 289701 err 7.6e-14 cpu 19.6 peakMB 99.8
+Sun Dec 20 12:00:27 2026 high-1T 555 968 T1075_1 1000000 strained q+rms yr 1000000 err 4.6e-12 cpu 158.1 peakMB 99.8
+Sun Dec 20 12:00:28 2026 high-1T 556 968 T5702_2 1000000 broken impact_Sf yr 315146 err 2e-12 cpu 24.8 peakMB 99.9
+Sun Dec 20 12:00:39 2026 high-1T 557 968 T5703_2 1000000 broken impact_Sf yr 147241 err 2.8e-12 cpu 12.9 peakMB 99.9
+Sun Dec 20 12:00:40 2026 high-1T 558 968 T5683_1 1000000 strained rms yr 1000000 err 1.4e-13 cpu 59.4 peakMB 100.2
+Sun Dec 20 12:00:43 2026 high-1T 559 968 T1210_1 1000000 strained rms yr 1000000 err 8.8e-14 cpu 106.6 peakMB 100.4
+Sun Dec 20 12:01:08 2026 high-1T 560 968 T5702_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 66.4 peakMB 100.4
+Sun Dec 20 12:01:10 2026 high-1T 561 968 T1192_1 1000000 strained rms yr 1000000 err 1.8e-13 cpu 109.2 peakMB 100.4
+Sun Dec 20 12:01:18 2026 high-1T 562 968 T5703_1 1000000 strained rms yr 1000000 err 1.7e-13 cpu 59.8 peakMB 100.4
+Sun Dec 20 12:01:31 2026 high-1T 563 968 T5731_2 1000000 broken impact_Sf yr 224494 err 3.8e-12 cpu 21.7 peakMB 100.4
+Sun Dec 20 12:01:32 2026 high-1T 564 968 T5136_2 1000000 broken impact_Sf yr 144240 err 1.9e-12 cpu 12.8 peakMB 100.4
+Sun Dec 20 12:01:33 2026 high-1T 565 968 T2217_2 1000000 intact  yr 1000000 err 2.6e-13 cpu 95.4 peakMB 100.4
+Sun Dec 20 12:01:38 2026 high-1T 566 968 T1178_1 1000000 broken impact_Sf yr 48823 err 6.7e-13 cpu 5.8 peakMB 100.4
+Sun Dec 20 12:01:40 2026 high-1T 567 968 T5731_1 1000000 broken escape_f yr 819563 err 9.2e-13 cpu 56.1 peakMB 100.4
+Sun Dec 20 12:01:44 2026 high-1T 568 968 T5136_1 1000000 broken escape_c yr 433599 err 1e-12 cpu 32.3 peakMB 100.4
+Sun Dec 20 12:01:55 2026 high-1T 569 968 T2217_1 1000000 strained rms yr 1000000 err 6.6e-13 cpu 127.3 peakMB 100.4
+Sun Dec 20 12:02:00 2026 high-1T 570 968 T5738_2 1000000 broken impact_Sf yr 183316 err 5.6e-12 cpu 15.2 peakMB 100.4
+Sun Dec 20 12:02:01 2026 high-1T 571 968 T4685_2 1000000 broken impact_Sf yr 269013 err 2.6e-12 cpu 22.9 peakMB 100.4
+Sun Dec 20 12:02:18 2026 high-1T 572 968 T1099_2 1000000 intact  yr 1000000 err 6.7e-14 cpu 96.0 peakMB 100.4
+Sun Dec 20 12:02:34 2026 high-1T 573 968 T4685_1 1000000 strained rms yr 1000000 err 5.7e-14 cpu 60.9 peakMB 100.5
+Sun Dec 20 12:02:36 2026 high-1T 574 968 T5705_2 1000000 broken impact_Sf yr 428713 err 1.3e-11 cpu 35.9 peakMB 100.5
+Sun Dec 20 12:02:41 2026 high-1T 575 968 T2230_2 1000000 strained q+rms yr 1000000 err 1.8e-12 cpu 131.1 peakMB 100.5
+Sun Dec 20 12:02:42 2026 high-1T 576 968 T2230_1 1000000 strained rms yr 1000000 err 5e-13 cpu 131.7 peakMB 100.5
+Sun Dec 20 12:02:52 2026 high-1T 577 968 T5164_2 1000000 broken impact_Sf yr 113420 err 2e-12 cpu 10.1 peakMB 100.5
+Sun Dec 20 12:02:55 2026 high-1T 578 968 T1178_2 1000000 intact  yr 1000000 err 4.7e-14 cpu 81.9 peakMB 100.5
+Sun Dec 20 12:02:57 2026 high-1T 579 968 T5738_1 1000000 broken distance_d+distance_c yr 1000000 err 4.7e-12 cpu 75.9 peakMB 100.5
+Sun Dec 20 12:03:03 2026 high-1T 580 968 T5705_1 1000000 broken distance_d yr 1000000 err 1e-13 cpu 67.7 peakMB 100.5
+Sun Dec 20 12:03:03 2026 high-1T 581 968 T1099_1 1000000 strained q+rms yr 1000000 err 8e-13 cpu 140.2 peakMB 100.5
+Sun Dec 20 12:03:12 2026 high-1T 582 968 T5164_1 1000000 broken escape_f yr 371976 err 1.5e-12 cpu 28.9 peakMB 100.5
+Sun Dec 20 12:03:16 2026 high-1T 583 968 T5677_2 1000000 broken impact_Sf yr 53791 err 2.9e-12 cpu 4.3 peakMB 100.5
+Sun Dec 20 12:03:45 2026 high-1T 584 968 T2218_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 85.9 peakMB 100.5
+Sun Dec 20 12:03:50 2026 high-1T 585 968 T5677_1 1000000 broken impact_Sf yr 599358 err 3.1e-11 cpu 46.4 peakMB 100.5
+Sun Dec 20 12:04:01 2026 high-1T 586 968 T5735_2 1000000 broken impact_Sf yr 179622 err 3.2e-12 cpu 15.6 peakMB 100.5
+Sun Dec 20 12:04:09 2026 high-1T 587 968 T1067_2 1000000 intact  yr 1000000 err 1.2e-13 cpu 90.9 peakMB 100.5
+Sun Dec 20 12:04:17 2026 high-1T 588 968 T5735_1 1000000 broken escape_e yr 844433 err 4.5e-12 cpu 60.2 peakMB 100.5
+Sun Dec 20 12:04:31 2026 high-1T 589 968 T5170_1 1000000 broken impact_fe yr 299927 err 7.1e-13 cpu 21.9 peakMB 100.5
+Sun Dec 20 12:04:33 2026 high-1T 590 968 T2218_1 1000000 strained q+rms yr 1000000 err 7.6e-12 cpu 150.7 peakMB 100.5
+Sun Dec 20 12:04:39 2026 high-1T 591 968 T5170_2 1000000 broken impact_Sf yr 213533 err 1.3e-11 cpu 21.2 peakMB 100.5
+Sun Dec 20 12:04:48 2026 high-1T 592 968 T2167_1 1000000 strained rms yr 1000000 err 1.9e-13 cpu 114.7 peakMB 100.5
+Sun Dec 20 12:04:52 2026 high-1T 593 968 T1183_1 1000000 strained rms yr 1000000 err 8.6e-14 cpu 113.9 peakMB 100.5
+Sun Dec 20 12:04:53 2026 high-1T 594 968 T5691_2 1000000 broken impact_Sf yr 643830 err 5.6e-11 cpu 51.1 peakMB 100.5
+Sun Dec 20 12:04:56 2026 high-1T 595 968 T5724_2 1000000 broken impact_Sf yr 81991 err 2.1e-12 cpu 6.9 peakMB 100.5
+Sun Dec 20 12:05:00 2026 high-1T 596 968 T1067_1 1000000 strained rms yr 1000000 err 3.5e-13 cpu 143.4 peakMB 100.6
+Sun Dec 20 12:05:01 2026 high-1T 597 968 T5137_2 1000000 broken impact_Sf yr 83524 err 2.3e-12 cpu 7.2 peakMB 100.6
+Sun Dec 20 12:05:03 2026 high-1T 598 968 T5685_1 1000000 broken escape_e yr 357493 err 9.1e-11 cpu 29.5 peakMB 100.6
+Sun Dec 20 12:05:09 2026 high-1T 599 968 T1225_2 1000000 broken impact_Sf yr 82020 err 4.3e-12 cpu 8.1 peakMB 100.6
+Sun Dec 20 12:05:09 2026 high-1T 600 968 T5685_2 1000000 broken impact_Sf yr 376488 err 3.2e-10 cpu 34.7 peakMB 100.9
+Sun Dec 20 12:05:10 2026 high-1T 601 968 T2167_2 1000000 strained rms yr 1000000 err 3.8e-13 cpu 132.0 peakMB 101.1
+Sun Dec 20 12:05:14 2026 high-1T 602 968 T5724_1 1000000 broken escape_e yr 482000 err 6.1e-14 cpu 34.2 peakMB 101.1
+Sun Dec 20 12:05:19 2026 high-1T 603 968 T5728_2 1000000 broken impact_Sf yr 108189 err 3.4e-12 cpu 9.5 peakMB 101.1
+Sun Dec 20 12:05:30 2026 high-1T 604 968 T5691_1 1000000 broken distance_e+distance_c+distance_b yr 1000000 err 1.9e-11 cpu 98.7 peakMB 101.1
+Sun Dec 20 12:05:34 2026 high-1T 605 968 T1183_2 1000000 strained q+rms yr 1000000 err 4.2e-12 cpu 149.8 peakMB 101.1
+Sun Dec 20 12:05:45 2026 high-1T 606 968 T1141_1 1000000 broken impact_Sf yr 310895 err 2e-12 cpu 42.6 peakMB 101.1
+Sun Dec 20 12:05:59 2026 high-1T 607 968 T5155_2 1000000 broken impact_Sf yr 157438 err 1.5e-12 cpu 13.4 peakMB 101.4
+Sun Dec 20 12:06:05 2026 high-1T 608 968 T5137_1 1000000 broken escape_b yr 846948 err 3e-11 cpu 70.1 peakMB 101.4
+Sun Dec 20 12:06:10 2026 high-1T 609 968 T5734_2 1000000 broken impact_Sf yr 53313 err 3.7e-13 cpu 4.3 peakMB 101.5
+Sun Dec 20 12:06:11 2026 high-1T 610 968 T1095_1 1000000 broken impact_Sf yr 472832 err 3.2e-12 cpu 58.3 peakMB 101.6
+Sun Dec 20 12:06:23 2026 high-1T 611 968 T5728_1 1000000 broken escape_f yr 970405 err 2.7e-12 cpu 71.7 peakMB 101.6
+Sun Dec 20 12:06:25 2026 high-1T 612 968 T2185_2 1000000 broken impact_Sf yr 107381 err 1.4e-12 cpu 14.0 peakMB 101.6
+Sun Dec 20 12:06:32 2026 high-1T 613 968 T1159_1 1000000 broken impact_Sf yr 93125 err 5.3e-12 cpu 8.8 peakMB 101.6
+Sun Dec 20 12:06:37 2026 high-1T 614 968 T5155_1 1000000 strained rms yr 1000000 err 1.2e-13 cpu 62.6 peakMB 101.6
+Sun Dec 20 12:06:38 2026 high-1T 615 968 T1141_2 1000000 intact  yr 1000000 err 8.3e-14 cpu 90.6 peakMB 101.6
+Sun Dec 20 12:06:39 2026 high-1T 616 968 T2188_1 1000000 broken impact_Sf yr 56887 err 1.6e-12 cpu 6.0 peakMB 101.6
+Sun Dec 20 12:06:42 2026 high-1T 617 968 T1095_2 1000000 intact  yr 1000000 err 4.4e-14 cpu 85.5 peakMB 101.6
+Sun Dec 20 12:06:43 2026 high-1T 618 968 T2222_1 1000000 broken impact_Sf yr 35956 err 2e-12 cpu 4.5 peakMB 101.6
+Sun Dec 20 12:06:57 2026 high-1T 619 968 T5734_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 57.1 peakMB 101.6
+Sun Dec 20 12:07:02 2026 high-1T 620 968 T1225_1 1000000 strained rms yr 1000000 err 2.8e-13 cpu 122.9 peakMB 101.6
+Sun Dec 20 12:07:11 2026 high-1T 621 968 T1137_2 1000000 broken impact_Sf yr 217962 err 2.1e-12 cpu 27.8 peakMB 101.6
+Sun Dec 20 12:07:21 2026 high-1T 622 968 T1182_1 1000000 strained rms yr 1000000 err 2.9e-13 cpu 120.3 peakMB 101.6
+Sun Dec 20 12:07:46 2026 high-1T 623 968 T1159_2 1000000 intact  yr 1000000 err 2e-13 cpu 79.5 peakMB 101.6
+Sun Dec 20 12:07:47 2026 high-1T 624 968 T2185_1 1000000 strained rms yr 1000000 err 1.7e-13 cpu 94.5 peakMB 101.6
+Sun Dec 20 12:07:48 2026 high-1T 625 968 T1182_2 1000000 strained q+rms yr 1000000 err 4.4e-13 cpu 136.5 peakMB 101.6
+Sun Dec 20 12:07:58 2026 high-1T 626 968 T2222_2 1000000 intact  yr 1000000 err 2.5e-13 cpu 76.3 peakMB 101.6
+Sun Dec 20 12:08:10 2026 high-1T 627 968 T2188_2 1000000 intact  yr 1000000 err 7.2e-14 cpu 91.2 peakMB 101.6
+Sun Dec 20 12:08:23 2026 high-1T 628 968 T4679_2 1000000 broken impact_Sf yr 372619 err 5e-12 cpu 34.6 peakMB 101.6
+Sun Dec 20 12:08:34 2026 high-1T 629 968 T1136_2 1000000 broken impact_Sf yr 258657 err 2.7e-12 cpu 34.9 peakMB 101.6
+Sun Dec 20 12:08:46 2026 high-1T 630 968 T1107_1 1000000 broken impact_Sf yr 269917 err 5.2e-12 cpu 35.9 peakMB 101.7
+Sun Dec 20 12:08:49 2026 high-1T 631 968 T4679_1 1000000 broken escape_c yr 791954 err 1.3e-10 cpu 60.7 peakMB 101.7
+Sun Dec 20 12:08:51 2026 high-1T 632 968 T1137_1 1000000 strained rms yr 1000000 err 2.8e-13 cpu 124.7 peakMB 101.9
+Sun Dec 20 12:09:01 2026 high-1T 633 968 T4671_2 1000000 broken impact_Sf yr 148333 err 1e-12 cpu 13.6 peakMB 102.0
+Sun Dec 20 12:09:06 2026 high-1T 634 968 T1122_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 102.3 peakMB 102.0
+Sun Dec 20 12:09:09 2026 high-1T 635 968 T1138_2 1000000 broken impact_Sf yr 138250 err 1.2e-12 cpu 17.2 peakMB 102.0
+Sun Dec 20 12:09:18 2026 high-1T 636 968 T2179_1 1000000 broken impact_Sf yr 106937 err 1.4e-12 cpu 9.4 peakMB 102.1
+Sun Dec 20 12:09:29 2026 high-1T 637 968 T2184_2 1000000 broken impact_Sf yr 158439 err 2.9e-12 cpu 22.4 peakMB 102.1
+Sun Dec 20 12:09:29 2026 high-1T 638 968 T4671_1 1000000 broken escape_c yr 709470 err 1.5e-13 cpu 54.4 peakMB 102.3
+Sun Dec 20 12:09:32 2026 high-1T 639 968 T1215_1 1000000 strained q+rms yr 1000000 err 9.8e-13 cpu 151.3 peakMB 102.5
+Sun Dec 20 12:09:39 2026 high-1T 640 968 T1215_2 1000000 strained q+rms yr 1000000 err 4.8e-12 cpu 153.9 peakMB 102.5
+Sun Dec 20 12:09:48 2026 high-1T 641 968 T1122_1 1000000 strained q+rms yr 1000000 err 3.9e-12 cpu 154.5 peakMB 102.5
+Sun Dec 20 12:09:48 2026 high-1T 642 968 T1107_2 1000000 intact  yr 1000000 err 2.3e-13 cpu 83.4 peakMB 102.5
+Sun Dec 20 12:10:03 2026 high-1T 643 968 T5145_2 1000000 broken impact_Sf yr 267658 err 5.5e-12 cpu 23.4 peakMB 102.5
+Sun Dec 20 12:10:06 2026 high-1T 644 968 T2162_1 1000000 broken impact_Sf yr 152582 err 1.2e-12 cpu 17.0 peakMB 102.5
+Sun Dec 20 12:10:08 2026 high-1T 645 968 T5145_1 1000000 broken escape_d yr 426923 err 5.8e-11 cpu 33.5 peakMB 102.5
+Sun Dec 20 12:10:14 2026 high-1T 646 968 T1136_1 1000000 strained rms yr 1000000 err 4.9e-13 cpu 143.6 peakMB 102.5
+Sun Dec 20 12:10:20 2026 high-1T 647 968 T2194_2 1000000 broken impact_Sf yr 101138 err 4e-12 cpu 13.7 peakMB 102.5
+Sun Dec 20 12:10:22 2026 high-1T 648 968 T5688_2 1000000 broken impact_Sf yr 81098 err 4.1e-12 cpu 7.0 peakMB 102.5
+Sun Dec 20 12:10:22 2026 high-1T 649 968 T4668_2 1000000 broken impact_Sf yr 85960 err 2.7e-12 cpu 7.6 peakMB 102.5
+Sun Dec 20 12:10:41 2026 high-1T 650 968 T2178_1 1000000 broken impact_Sf yr 155455 err 1.4e-12 cpu 17.5 peakMB 102.5
+Sun Dec 20 12:10:46 2026 high-1T 651 968 T1138_1 1000000 strained rms yr 1000000 err 2.9e-13 cpu 115.1 peakMB 102.6
+Sun Dec 20 12:10:50 2026 high-1T 652 968 T2184_1 1000000 strained rms yr 1000000 err 1.3e-13 cpu 107.0 peakMB 102.8
+Sun Dec 20 12:10:50 2026 high-1T 653 968 T2179_2 1000000 intact  yr 1000000 err 1.7e-13 cpu 88.6 peakMB 102.8
+Sun Dec 20 12:10:52 2026 high-1T 654 968 T2152_2 1000000 intact  yr 1000000 err 2e-13 cpu 79.9 peakMB 102.8
+Sun Dec 20 12:11:05 2026 high-1T 655 968 T2210_2 1000000 broken impact_Sf yr 122054 err 1.4e-12 cpu 15.0 peakMB 102.8
+Sun Dec 20 12:11:12 2026 high-1T 656 968 T2162_2 1000000 intact  yr 1000000 err 2.8e-13 cpu 83.1 peakMB 102.8
+Sun Dec 20 12:11:18 2026 high-1T 657 968 T5688_1 1000000 broken escape_e yr 880497 err 9.3e-12 cpu 68.4 peakMB 102.8
+Sun Dec 20 12:11:29 2026 high-1T 658 968 T1043_1 1000000 broken impact_Sf yr 220442 err 2e-12 cpu 22.5 peakMB 102.8
+Sun Dec 20 12:11:45 2026 high-1T 659 968 T4668_1 1000000 strained rms yr 1000000 err 7.9e-09 cpu 83.5 peakMB 102.8
+Sun Dec 20 12:11:47 2026 high-1T 660 968 T2194_1 1000000 strained rms yr 1000000 err 9e-14 cpu 100.7 peakMB 102.9
+Sun Dec 20 12:11:57 2026 high-1T 661 968 T2152_1 1000000 strained q+rms yr 1000000 err 1.6e-12 cpu 143.3 peakMB 102.9
+Sun Dec 20 12:12:06 2026 high-1T 662 968 T2178_2 1000000 intact  yr 1000000 err 1e-13 cpu 83.2 peakMB 102.9
+Sun Dec 20 12:12:14 2026 high-1T 663 968 T1124_2 1000000 broken impact_Sf yr 338620 err 4.2e-12 cpu 44.9 peakMB 103.2
+Sun Dec 20 12:12:19 2026 high-1T 664 968 T5146_2 1000000 broken impact_Sf yr 143839 err 7.3e-13 cpu 12.8 peakMB 103.2
+Sun Dec 20 12:12:33 2026 high-1T 665 968 T1043_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 79.6 peakMB 103.2
+Sun Dec 20 12:12:40 2026 high-1T 666 968 T2210_1 1000000 strained rms yr 1000000 err 1.9e-13 cpu 112.6 peakMB 103.2
+Sun Dec 20 12:12:50 2026 high-1T 667 968 T5681_2 1000000 broken impact_Sf yr 108559 err 6.4e-12 cpu 9.6 peakMB 103.2
+Sun Dec 20 12:13:00 2026 high-1T 668 968 T2191_1 1000000 strained rms yr 1000000 err 2.6e-13 cpu 128.0 peakMB 103.2
+Sun Dec 20 12:13:05 2026 high-1T 669 968 T5146_1 1000000 broken escape_d yr 971639 err 8.2e-14 cpu 67.6 peakMB 103.2
+Sun Dec 20 12:13:10 2026 high-1T 670 968 T1041_2 1000000 intact  yr 1000000 err 2.5e-13 cpu 83.0 peakMB 103.2
+Sun Dec 20 12:13:23 2026 high-1T 671 968 T5692_2 1000000 broken impact_Sf yr 140849 err 2.6e-12 cpu 12.2 peakMB 103.2
+Sun Dec 20 12:13:25 2026 high-1T 672 968 T2191_2 1000000 strained q+rms yr 1000000 err 1.6e-12 cpu 149.7 peakMB 103.2
+Sun Dec 20 12:13:31 2026 high-1T 673 968 T1128_2 1000000 broken impact_Sf yr 42308 err 5.6e-12 cpu 5.4 peakMB 103.2
+Sun Dec 20 12:13:37 2026 high-1T 674 968 T5681_1 1000000 broken escape_c yr 787598 err 3.4e-11 cpu 62.5 peakMB 103.2
+Sun Dec 20 12:13:40 2026 high-1T 675 968 T1124_1 1000000 strained rms yr 1000000 err 6.4e-13 cpu 140.3 peakMB 103.3
+Sun Dec 20 12:13:56 2026 high-1T 676 968 T2198_2 1000000 intact  yr 1000000 err 2e-13 cpu 95.2 peakMB 103.4
+Sun Dec 20 12:14:07 2026 high-1T 677 968 T5132_2 1000000 broken impact_Sf yr 112986 err 4.1e-12 cpu 10.2 peakMB 103.7
+Sun Dec 20 12:14:07 2026 high-1T 678 968 T2198_1 1000000 broken impact_Sf yr 763955 err 3.8e-12 cpu 112.0 peakMB 103.7
+Sun Dec 20 12:14:14 2026 high-1T 679 968 T5692_1 1000000 broken distance_e+distance_d+distance_c yr 1000000 err 4.5e-10 cpu 68.4 peakMB 103.7
+Sun Dec 20 12:14:23 2026 high-1T 680 968 T1071_2 1000000 broken impact_Sf yr 340890 err 4.1e-12 cpu 44.9 peakMB 103.7
+Sun Dec 20 12:14:27 2026 high-1T 681 968 T1041_1 1000000 strained q+rms yr 1000000 err 5.4e-12 cpu 158.0 peakMB 103.7
+Sun Dec 20 12:14:31 2026 high-1T 682 968 T5132_1 1000000 broken escape_d yr 571068 err 9e-12 cpu 48.5 peakMB 103.7
+Sun Dec 20 12:14:32 2026 high-1T 683 968 T1153_1 1000000 broken impact_Sf yr 129907 err 1.6e-12 cpu 16.4 peakMB 103.7
+Sun Dec 20 12:14:35 2026 high-1T 684 968 T1062_1 1000000 strained rms yr 1000000 err 2.6e-13 cpu 101.5 peakMB 103.7
+Sun Dec 20 12:14:41 2026 high-1T 685 968 T1080_2 1000000 broken impact_Sf yr 232063 err 4.9e-12 cpu 32.8 peakMB 103.7
+Sun Dec 20 12:14:42 2026 high-1T 686 968 T1139_2 1000000 broken impact_Sf yr 53305 err 1.7e-12 cpu 6.1 peakMB 103.8
+Sun Dec 20 12:14:47 2026 high-1T 687 968 T5138_2 1000000 broken impact_Sf yr 54500 err 7.9e-13 cpu 4.6 peakMB 103.8
+Sun Dec 20 12:15:02 2026 high-1T 688 968 T1128_1 1000000 strained rms yr 1000000 err 1.4e-13 cpu 94.1 peakMB 103.8
+Sun Dec 20 12:15:05 2026 high-1T 689 968 T1097_1 1000000 broken impact_Sf yr 127991 err 5.2e-12 cpu 16.4 peakMB 103.8
+Sun Dec 20 12:15:05 2026 high-1T 690 968 T1062_2 1000000 strained q+rms yr 1000000 err 1.7e-12 cpu 120.7 peakMB 103.8
+Sun Dec 20 12:15:10 2026 high-1T 691 968 T1071_1 1000000 strained rms yr 1000000 err 2.6e-13 cpu 95.9 peakMB 103.8
+Sun Dec 20 12:15:27 2026 high-1T 692 968 T2169_1 1000000 broken impact_Sf yr 156780 err 3.2e-12 cpu 17.3 peakMB 103.8
+Sun Dec 20 12:15:41 2026 high-1T 693 968 T5138_1 1000000 broken escape_e yr 772676 err 1.8e-10 cpu 58.2 peakMB 103.8
+Sun Dec 20 12:15:53 2026 high-1T 694 968 T1080_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 103.3 peakMB 103.8
+Sun Dec 20 12:16:11 2026 high-1T 695 968 T1047_2 1000000 intact  yr 1000000 err 1.2e-13 cpu 97.6 peakMB 103.8
+Sun Dec 20 12:16:18 2026 high-1T 696 968 T1139_1 1000000 strained rms yr 1000000 err 1.3e-13 cpu 103.4 peakMB 103.8
+Sun Dec 20 12:16:20 2026 high-1T 697 968 T1126_2 1000000 broken impact_Sf yr 200640 err 5e-12 cpu 26.5 peakMB 103.8
+Sun Dec 20 12:16:27 2026 high-1T 698 968 T1097_2 1000000 intact  yr 1000000 err 9.2e-14 cpu 84.2 peakMB 103.8
+Sun Dec 20 12:16:30 2026 high-1T 699 968 T2163_1 1000000 broken impact_Sf yr 102851 err 8.8e-13 cpu 9.1 peakMB 103.8
+Sun Dec 20 12:16:40 2026 high-1T 700 968 T1088_2 1000000 intact  yr 1000000 err 2e-13 cpu 92.0 peakMB 103.8
+Sun Dec 20 12:16:45 2026 high-1T 701 968 T1047_1 1000000 strained rms yr 1000000 err 4.2e-13 cpu 135.4 peakMB 103.8
+Sun Dec 20 12:16:53 2026 high-1T 702 968 T5162_1 1000000 broken impact_Sf yr 83983 err 5.2e-12 cpu 7.3 peakMB 103.8
+Sun Dec 20 12:16:54 2026 high-1T 703 968 T2169_2 1000000 intact  yr 1000000 err 6.2e-14 cpu 85.6 peakMB 103.8
+Sun Dec 20 12:17:06 2026 high-1T 704 968 T5696_2 1000000 broken impact_Sf yr 278137 err 3.1e-12 cpu 25.4 peakMB 103.8
+Sun Dec 20 12:17:06 2026 high-1T 705 968 T1153_2 1000000 strained q+rms yr 1000000 err 5.8e-12 cpu 157.5 peakMB 103.8
+Sun Dec 20 12:17:07 2026 high-1T 706 968 T5696_1 1000000 broken escape_e yr 495953 err 4.3e-12 cpu 37.0 peakMB 103.8
+Sun Dec 20 12:17:22 2026 high-1T 707 968 T1088_1 1000000 strained rms yr 1000000 err 3.5e-13 cpu 135.4 peakMB 103.8
+Sun Dec 20 12:17:23 2026 high-1T 708 968 T5162_2 1000000 broken escape_b yr 350617 err 4e-13 cpu 29.2 peakMB 103.8
+Sun Dec 20 12:17:36 2026 high-1T 709 968 T1126_1 1000000 strained rms yr 1000000 err 2.2e-13 cpu 111.5 peakMB 103.8
+Sun Dec 20 12:17:48 2026 high-1T 710 968 T2163_2 1000000 intact  yr 1000000 err 2.1e-13 cpu 79.3 peakMB 103.8
+Sun Dec 20 12:17:54 2026 high-1T 711 968 T1143_1 1000000 broken impact_Sf yr 135947 err 1.5e-12 cpu 16.9 peakMB 103.8
+Sun Dec 20 12:17:54 2026 high-1T 712 968 T2160_2 1000000 intact  yr 1000000 err 1.9e-13 cpu 94.3 peakMB 103.8
+Sun Dec 20 12:18:22 2026 high-1T 713 968 T2160_1 1000000 strained rms yr 1000000 err 2e-13 cpu 126.5 peakMB 103.8
+Sun Dec 20 12:18:29 2026 high-1T 714 968 T4667_2 1000000 broken impact_Sf yr 367892 err 3.6e-12 cpu 34.1 peakMB 103.8
+Sun Dec 20 12:18:44 2026 high-1T 715 968 T1129_1 1000000 intact  yr 1000000 err 8e-14 cpu 95.6 peakMB 103.8
+Sun Dec 20 12:18:49 2026 high-1T 716 968 T1120_1 1000000 broken impact_Sf yr 201050 err 4e-12 cpu 26.4 peakMB 103.8
+Sun Dec 20 12:18:58 2026 high-1T 717 968 T1089_1 1000000 strained rms yr 1000000 err 1.6e-13 cpu 122.6 peakMB 103.8
+Sun Dec 20 12:19:06 2026 high-1T 718 968 T4667_1 1000000 broken distance_d yr 1000000 err 1.5e-13 cpu 71.4 peakMB 103.8
+Sun Dec 20 12:19:15 2026 high-1T 719 968 T4674_2 1000000 broken impact_Sf yr 268469 err 3.2e-12 cpu 25.1 peakMB 103.8
+Sun Dec 20 12:19:32 2026 high-1T 720 968 T1111_2 1000000 strained q+rms yr 1000000 err 6e-13 cpu 125.5 peakMB 103.8
+Sun Dec 20 12:19:33 2026 high-1T 721 968 T1089_2 1000000 strained rms yr 1000000 err 4.2e-13 cpu 144.9 peakMB 103.8
+Sun Dec 20 12:19:36 2026 high-1T 722 968 T4674_1 1000000 broken escape_e yr 687489 err 1.6e-13 cpu 51.4 peakMB 103.8
+Sun Dec 20 12:19:36 2026 high-1T 723 968 T1143_2 1000000 intact  yr 1000000 err 4.1e-13 cpu 106.9 peakMB 103.8
+Sun Dec 20 12:19:38 2026 high-1T 724 968 T1129_2 1000000 strained q+rms yr 1000000 err 6.2e-13 cpu 149.5 peakMB 103.8
+Sun Dec 20 12:19:40 2026 high-1T 725 968 T5679_2 1000000 broken escape_e yr 356317 err 3.7e-12 cpu 33.0 peakMB 103.8
+Sun Dec 20 12:19:41 2026 high-1T 726 968 T4666_2 1000000 broken impact_Sf yr 21667 err 1.6e-12 cpu 1.7 peakMB 103.8
+Sun Dec 20 12:19:41 2026 high-1T 727 968 T5679_1 1000000 broken escape_f yr 411311 err 2.5e-11 cpu 41.3 peakMB 103.8
+Sun Dec 20 12:19:50 2026 high-1T 728 968 T1111_1 1000000 strained rms yr 1000000 err 7.7e-13 cpu 145.0 peakMB 103.8
+Sun Dec 20 12:20:03 2026 high-1T 729 968 T1120_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 91.5 peakMB 103.8
+Sun Dec 20 12:20:08 2026 high-1T 730 968 T2213_2 1000000 broken impact_Sf yr 204532 err 2.2e-12 cpu 24.7 peakMB 103.8
+Sun Dec 20 12:20:11 2026 high-1T 731 968 T1074_1 1000000 broken impact_Sf yr 75877 err 3.7e-12 cpu 7.7 peakMB 103.8
+Sun Dec 20 12:20:17 2026 high-1T 732 968 T1098_1 1000000 broken impact_Sf yr 44603 err 1.6e-12 cpu 5.4 peakMB 103.8
+Sun Dec 20 12:20:21 2026 high-1T 733 968 T2176_2 1000000 broken impact_Sf yr 223125 err 3.7e-12 cpu 30.9 peakMB 103.8
+Sun Dec 20 12:20:24 2026 high-1T 734 968 T4666_1 1000000 broken escape_e yr 574514 err 2.5e-11 cpu 44.6 peakMB 103.8
+Sun Dec 20 12:21:11 2026 high-1T 735 968 T2174_1 1000000 strained rms yr 1000000 err 1.2e-13 cpu 114.0 peakMB 103.8
+Sun Dec 20 12:21:17 2026 high-1T 736 968 T2176_1 1000000 strained rms yr 1000000 err 1.5e-13 cpu 95.3 peakMB 103.8
+Sun Dec 20 12:21:20 2026 high-1T 737 968 T1044_1 1000000 broken impact_Sf yr 77698 err 2.4e-12 cpu 7.8 peakMB 103.8
+Sun Dec 20 12:21:21 2026 high-1T 738 968 T2161_2 1000000 intact  yr 1000000 err 6.9e-14 cpu 102.3 peakMB 103.8
+Sun Dec 20 12:21:26 2026 high-1T 739 968 T1134_1 1000000 broken impact_Sf yr 43817 err 2.4e-12 cpu 5.3 peakMB 103.8
+Sun Dec 20 12:21:30 2026 high-1T 740 968 T2161_1 1000000 strained rms yr 1000000 err 1.5e-13 cpu 113.8 peakMB 103.8
+Sun Dec 20 12:21:32 2026 high-1T 741 968 T1074_2 1000000 intact  yr 1000000 err 2.1e-13 cpu 82.4 peakMB 103.8
+Sun Dec 20 12:21:38 2026 high-1T 742 968 T5707_2 1000000 broken impact_Sf yr 89004 err 2.4e-12 cpu 7.3 peakMB 103.8
+Sun Dec 20 12:21:47 2026 high-1T 743 968 T1098_2 1000000 intact  yr 1000000 err 1.8e-13 cpu 88.3 peakMB 103.8
+Sun Dec 20 12:21:49 2026 high-1T 744 968 T5151_2 1000000 broken impact_Sf yr 112055 err 1.7e-12 cpu 10.1 peakMB 103.8
+Sun Dec 20 12:21:59 2026 high-1T 745 968 T2174_2 1000000 strained rms yr 1000000 err 8.5e-13 cpu 143.1 peakMB 103.8
+Sun Dec 20 12:22:06 2026 high-1T 746 968 T2213_1 1000000 strained q+rms yr 1000000 err 5.1e-13 cpu 139.9 peakMB 103.8
+Sun Dec 20 12:22:10 2026 high-1T 747 968 T5713_1 1000000 broken impact_Sf yr 113164 err 3.1e-12 cpu 9.6 peakMB 103.8
+Sun Dec 20 12:22:19 2026 high-1T 748 968 T1078_2 1000000 intact  yr 1000000 err 8.2e-14 cpu 112.9 peakMB 103.8
+Sun Dec 20 12:22:20 2026 high-1T 749 968 T5707_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 52.7 peakMB 103.8
+Sun Dec 20 12:22:25 2026 high-1T 750 968 T1078_1 1000000 strained rms yr 1000000 err 2.2e-13 cpu 121.8 peakMB 103.8
+Sun Dec 20 12:22:29 2026 high-1T 751 968 T5713_2 1000000 broken escape_b yr 236844 err 7e-11 cpu 21.6 peakMB 103.8
+Sun Dec 20 12:22:30 2026 high-1T 752 968 T1049_1 1000000 broken impact_Sf yr 168715 err 3.5e-12 cpu 19.2 peakMB 103.8
+Sun Dec 20 12:22:31 2026 high-1T 753 968 T5143_2 1000000 broken impact_Sf yr 55260 err 1.7e-12 cpu 4.5 peakMB 103.8
+Sun Dec 20 12:22:32 2026 high-1T 754 968 T5700_2 1000000 broken impact_Sf yr 22800 err 3.3e-12 cpu 1.6 peakMB 103.8
+Sun Dec 20 12:22:38 2026 high-1T 755 968 T5151_1 1000000 strained rms yr 1000000 err 1.5e-13 cpu 63.6 peakMB 103.8
+Sun Dec 20 12:22:38 2026 high-1T 756 968 T1044_2 1000000 intact  yr 1000000 err 1.1e-13 cpu 78.2 peakMB 103.8
+Sun Dec 20 12:22:40 2026 high-1T 757 968 T1085_1 1000000 broken impact_Sf yr 85295 err 2.8e-12 cpu 8.4 peakMB 103.8
+Sun Dec 20 12:22:53 2026 high-1T 758 968 T2205_1 1000000 broken impact_Sf yr 117988 err 2.4e-12 cpu 14.7 peakMB 103.8
+Sun Dec 20 12:23:15 2026 high-1T 759 968 T2150_2 1000000 intact  yr 1000000 err 2.7e-13 cpu 83.9 peakMB 103.8
+Sun Dec 20 12:23:17 2026 high-1T 760 968 T5143_1 1000000 broken escape_c yr 721446 err 1.1e-12 cpu 56.0 peakMB 103.8
+Sun Dec 20 12:23:21 2026 high-1T 761 968 T5700_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 50.5 peakMB 103.8
+Sun Dec 20 12:23:30 2026 high-1T 762 968 T1134_2 1000000 strained rms yr 1000000 err 3.5e-13 cpu 125.2 peakMB 103.8
+Sun Dec 20 12:23:37 2026 high-1T 763 968 T1145_2 1000000 broken impact_Sf yr 289044 err 2.5e-12 cpu 41.5 peakMB 103.8
+Sun Dec 20 12:23:44 2026 high-1T 764 968 T1049_2 1000000 intact  yr 1000000 err 8.4e-14 cpu 80.2 peakMB 103.8
+Sun Dec 20 12:23:58 2026 high-1T 765 968 T1085_2 1000000 intact  yr 1000000 err 1.7e-13 cpu 83.8 peakMB 103.8
+Sun Dec 20 12:24:05 2026 high-1T 766 968 T2150_1 1000000 strained rms yr 1000000 err 2.4e-13 cpu 134.7 peakMB 103.8
+Sun Dec 20 12:24:07 2026 high-1T 767 968 T1084_1 1000000 broken impact_Sf yr 246616 err 9.6e-12 cpu 30.3 peakMB 103.8
+Sun Dec 20 12:24:16 2026 high-1T 768 968 T2205_2 1000000 intact  yr 1000000 err 1.3e-13 cpu 95.9 peakMB 103.8
+Sun Dec 20 12:24:43 2026 high-1T 769 968 T1058_2 1000000 intact  yr 1000000 err 1.9e-13 cpu 84.3 peakMB 103.8
+Sun Dec 20 12:25:07 2026 high-1T 770 968 T1084_2 1000000 intact  yr 1000000 err 5.9e-14 cpu 81.3 peakMB 103.8
+Sun Dec 20 12:25:18 2026 high-1T 771 968 T1145_1 1000000 strained q+rms yr 1000000 err 1.8e-11 cpu 153.0 peakMB 103.8
+Sun Dec 20 12:25:26 2026 high-1T 772 968 T1082_2 1000000 intact  yr 1000000 err 1.1e-13 cpu 78.1 peakMB 103.8
+Sun Dec 20 12:25:36 2026 high-1T 773 968 T5698_2 1000000 broken impact_Sf yr 120078 err 3.1e-12 cpu 9.9 peakMB 103.8
+Sun Dec 20 12:25:42 2026 high-1T 774 968 T2199_2 1000000 strained q+rms yr 1000000 err 7.8e-13 cpu 128.4 peakMB 103.8
+Sun Dec 20 12:25:42 2026 high-1T 775 968 T2164_2 1000000 intact  yr 1000000 err 8.2e-14 cpu 85.0 peakMB 103.8
+Sun Dec 20 12:25:44 2026 high-1T 776 968 T2199_1 1000000 strained q+rms yr 1000000 err 7.7e-13 cpu 138.8 peakMB 103.8
+Sun Dec 20 12:25:51 2026 high-1T 777 968 T5669_1 1000000 broken escape_e yr 179246 err 9.7e-11 cpu 14.8 peakMB 103.8
+Sun Dec 20 12:25:52 2026 high-1T 778 968 T1058_1 1000000 strained q+rms yr 1000000 err 1.8e-12 cpu 154.0 peakMB 103.8
+Sun Dec 20 12:25:54 2026 high-1T 779 968 T5669_2 1000000 broken impact_Sf yr 142659 err 2.7e-12 cpu 12.2 peakMB 103.8
+Sun Dec 20 12:26:06 2026 high-1T 780 968 T1082_1 1000000 strained q+rms yr 1000000 err 5.7e-13 cpu 125.4 peakMB 103.8
+Sun Dec 20 12:26:12 2026 high-1T 781 968 T5698_1 1000000 broken escape_e yr 847899 err 5.2e-14 cpu 53.4 peakMB 103.8
+Sun Dec 20 12:26:23 2026 high-1T 782 968 T2192_2 1000000 broken impact_Sf yr 206593 err 6.6e-12 cpu 29.6 peakMB 103.8
+Sun Dec 20 12:26:26 2026 high-1T 783 968 T1094_2 1000000 intact  yr 1000000 err 1.5e-13 cpu 78.5 peakMB 103.8
+Sun Dec 20 12:26:28 2026 high-1T 784 968 T1094_1 1000000 intact  yr 1000000 err 2.7e-13 cpu 101.6 peakMB 103.8
+Sun Dec 20 12:26:29 2026 high-1T 785 968 T2196_1 1000000 broken impact_Sf yr 131999 err 3.5e-12 cpu 15.8 peakMB 103.8
+Sun Dec 20 12:26:35 2026 high-1T 786 968 T2164_1 1000000 strained q+rms yr 1000000 err 2.3e-12 cpu 144.2 peakMB 103.8
+Sun Dec 20 12:26:40 2026 high-1T 787 968 T2201_2 1000000 broken impact_Sf yr 469893 err 1.8e-12 cpu 55.2 peakMB 103.8
+Sun Dec 20 12:27:06 2026 high-1T 788 968 T1083_1 1000000 broken impact_Sf yr 319867 err 3.7e-12 cpu 38.7 peakMB 103.8
+Sun Dec 20 12:27:10 2026 high-1T 789 968 T5689_2 1000000 broken impact_Sf yr 53523 err 3.4e-12 cpu 4.3 peakMB 103.8
+Sun Dec 20 12:27:12 2026 high-1T 790 968 T1125_2 1000000 broken impact_Sf yr 262978 err 3.4e-12 cpu 35.7 peakMB 103.8
+Sun Dec 20 12:27:13 2026 high-1T 791 968 T5672_2 1000000 broken impact_Sf yr 22879 err 3.5e-12 cpu 1.6 peakMB 103.8
+Sun Dec 20 12:27:18 2026 high-1T 792 968 T5715_1 1000000 broken impact_Sf yr 54822 err 2.5e-12 cpu 4.4 peakMB 103.8
+Sun Dec 20 12:27:38 2026 high-1T 793 968 T5689_1 1000000 broken escape_b yr 917580 err 1.3e-13 cpu 56.9 peakMB 103.8
+Sun Dec 20 12:27:43 2026 high-1T 794 968 T2206_1 1000000 broken impact_Sf yr 36145 err 1.2e-12 cpu 4.5 peakMB 103.8
+Sun Dec 20 12:27:43 2026 high-1T 795 968 T1053_2 1000000 intact  yr 1000000 err 6.1e-14 cpu 95.3 peakMB 103.8
+Sun Dec 20 12:27:44 2026 high-1T 796 968 T2201_1 1000000 strained rms yr 1000000 err 2.3e-13 cpu 117.8 peakMB 103.8
+Sun Dec 20 12:27:50 2026 high-1T 797 968 T2197_1 1000000 broken impact_Sf yr 61148 err 1.9e-12 cpu 6.4 peakMB 103.8
+Sun Dec 20 12:27:51 2026 high-1T 798 968 T2192_1 1000000 strained rms yr 1000000 err 3.3e-13 cpu 116.1 peakMB 103.8
+Sun Dec 20 12:27:53 2026 high-1T 799 968 T1083_2 1000000 intact  yr 1000000 err 7.7e-14 cpu 82.7 peakMB 103.8
+Sun Dec 20 12:27:53 2026 high-1T 800 968 T2196_2 1000000 intact  yr 1000000 err 1.5e-13 cpu 88.2 peakMB 103.8
+Sun Dec 20 12:27:57 2026 high-1T 801 968 T1093_2 1000000 broken impact_Sf yr 41205 err 1.2e-12 cpu 5.3 peakMB 103.8
+Sun Dec 20 12:27:57 2026 high-1T 802 968 T5715_2 1000000 broken escape_e yr 463141 err 2.1e-13 cpu 36.9 peakMB 103.8
+Sun Dec 20 12:28:04 2026 high-1T 803 968 T1053_1 1000000 strained rms yr 1000000 err 2.9e-13 cpu 126.6 peakMB 103.8
+Sun Dec 20 12:28:26 2026 high-1T 804 968 T5672_1 1000000 broken distance_e yr 1000000 err 2.8e-12 cpu 73.2 peakMB 103.8
+Sun Dec 20 12:28:33 2026 high-1T 805 968 T1142_1 1000000 broken impact_Sf yr 263213 err 3.5e-12 cpu 35.4 peakMB 103.8
+Sun Dec 20 12:28:33 2026 high-1T 806 968 T1125_1 1000000 strained rms yr 1000000 err 2.3e-13 cpu 121.1 peakMB 103.8
+Sun Dec 20 12:28:38 2026 high-1T 807 968 T5694_2 1000000 broken impact_Sf yr 53823 err 2e-12 cpu 4.3 peakMB 103.8
+Sun Dec 20 12:29:21 2026 high-1T 808 968 T2197_2 1000000 intact  yr 1000000 err 1.8e-13 cpu 93.9 peakMB 103.8
+Sun Dec 20 12:29:26 2026 high-1T 809 968 T1093_1 1000000 intact  yr 1000000 err 2.2e-13 cpu 92.9 peakMB 103.8
+Sun Dec 20 12:29:32 2026 high-1T 810 968 T2180_2 1000000 intact  yr 1000000 err 8.1e-14 cpu 94.8 peakMB 103.8
+Sun Dec 20 12:29:33 2026 high-1T 811 968 T5694_1 1000000 strained rms yr 1000000 err 7.4e-14 cpu 57.1 peakMB 103.8
+Sun Dec 20 12:29:37 2026 high-1T 812 968 T5148_2 1000000 broken impact_Sf yr 54314 err 3e-12 cpu 4.5 peakMB 103.8
+Sun Dec 20 12:29:39 2026 high-1T 813 968 T1142_2 1000000 intact  yr 1000000 err 1.7e-13 cpu 99.3 peakMB 103.8
+Sun Dec 20 12:29:42 2026 high-1T 814 968 T4672_2 1000000 broken impact_Sf yr 56166 err 1.9e-12 cpu 4.6 peakMB 103.8
+Sun Dec 20 12:29:43 2026 high-1T 815 968 T5160_2 1000000 broken impact_Sf yr 252796 err 3.1e-12 cpu 21.8 peakMB 103.8
+Sun Dec 20 12:29:44 2026 high-1T 816 968 T5711_1 1000000 broken impact_Sf yr 56747 err 7.6e-13 cpu 4.4 peakMB 103.8
+Sun Dec 20 12:29:47 2026 high-1T 817 968 T5160_1 1000000 strained rms yr 1000000 err 1.2e-13 cpu 66.8 peakMB 103.8
+Sun Dec 20 12:29:53 2026 high-1T 818 968 T2206_2 1000000 strained rms yr 1000000 err 1.1e-12 cpu 126.0 peakMB 103.8
+Sun Dec 20 12:30:01 2026 high-1T 819 968 T2156_1 1000000 broken impact_Sf yr 149127 err 2.2e-12 cpu 16.9 peakMB 103.8
+Sun Dec 20 12:30:04 2026 high-1T 820 968 T5711_2 1000000 broken escape_b yr 262545 err 8.3e-12 cpu 21.7 peakMB 103.8
+Sun Dec 20 12:30:06 2026 high-1T 821 968 T2173_2 1000000 intact  yr 1000000 err 1.8e-13 cpu 98.2 peakMB 103.8
+Sun Dec 20 12:30:07 2026 high-1T 822 968 T1154_1 1000000 broken impact_Sf yr 46302 err 1.8e-12 cpu 5.5 peakMB 103.8
+Sun Dec 20 12:30:18 2026 high-1T 823 968 T2180_1 1000000 strained q+rms yr 1000000 err 1.8e-12 cpu 141.6 peakMB 103.8
+Sun Dec 20 12:30:19 2026 high-1T 824 968 T2173_1 1000000 strained rms yr 1000000 err 1.4e-13 cpu 130.6 peakMB 103.8
+Sun Dec 20 12:30:22 2026 high-1T 825 968 T1115_2 1000000 broken impact_Sf yr 105201 err 2.8e-12 cpu 14.9 peakMB 103.8
+Sun Dec 20 12:30:25 2026 high-1T 826 968 T5148_1 1000000 strained rms yr 1000000 err 1.4e-13 cpu 57.9 peakMB 103.8
+Sun Dec 20 12:30:26 2026 high-1T 827 968 T5676_2 1000000 broken impact_Sf yr 81731 err 2.9e-12 cpu 6.9 peakMB 103.8
+Sun Dec 20 12:30:31 2026 high-1T 828 968 T5699_2 1000000 broken impact_Sf yr 63492 err 3e-12 cpu 4.7 peakMB 103.8
+Sun Dec 20 12:30:34 2026 high-1T 829 968 T1119_1 1000000 broken impact_Sf yr 350583 err 4.1e-12 cpu 45.5 peakMB 103.8
+Sun Dec 20 12:30:37 2026 high-1T 830 968 T4672_1 1000000 broken escape_b yr 809218 err 6e-10 cpu 63.3 peakMB 103.8
+Sun Dec 20 12:30:38 2026 high-1T 831 968 T5676_1 1000000 broken impact_Sf yr 255211 err 4.9e-12 cpu 18.8 peakMB 103.8
+Sun Dec 20 12:30:38 2026 high-1T 832 968 T1154_2 1000000 broken impact_Sf yr 227451 err 1.7e-12 cpu 33.0 peakMB 103.8
+Sun Dec 20 12:30:42 2026 high-1T 833 968 T2151_1 1000000 broken impact_Sf yr 67572 err 1.9e-12 cpu 6.7 peakMB 103.8
+Sun Dec 20 12:30:47 2026 high-1T 834 968 T2214_2 1000000 broken impact_Sf yr 130491 err 4.1e-12 cpu 15.5 peakMB 103.8
+Sun Dec 20 12:31:05 2026 high-1T 835 968 T1155_2 1000000 broken impact_Sf yr 186806 err 4.2e-12 cpu 25.4 peakMB 103.8
+Sun Dec 20 12:31:07 2026 high-1T 836 968 T2204_1 1000000 broken impact_Sf yr 187459 err 1.5e-12 cpu 24.2 peakMB 103.8
+Sun Dec 20 12:31:07 2026 high-1T 837 968 T2156_2 1000000 intact  yr 1000000 err 1.6e-13 cpu 80.3 peakMB 103.8
+Sun Dec 20 12:31:15 2026 high-1T 838 968 T1148_2 1000000 broken impact_Sf yr 68147 err 2.6e-12 cpu 7.2 peakMB 103.8
+Sun Dec 20 12:31:19 2026 high-1T 839 968 T5699_1 1000000 strained rms yr 1000000 err 7.7e-14 cpu 55.4 peakMB 103.8
+Sun Dec 20 12:31:23 2026 high-1T 840 968 T1119_2 1000000 intact  yr 1000000 err 8.6e-14 cpu 86.8 peakMB 103.8
+Sun Dec 20 12:31:30 2026 high-1T 841 968 T5670_2 1000000 broken impact_Sf yr 84167 err 1.8e-12 cpu 7.0 peakMB 103.8
+Sun Dec 20 12:31:41 2026 high-1T 842 968 T5149_2 1000000 broken impact_Sf yr 280119 err 7.3e-12 cpu 26.0 peakMB 103.8
+Sun Dec 20 12:31:46 2026 high-1T 843 968 T5133_2 1000000 broken impact_Sf yr 55575 err 9.9e-13 cpu 4.5 peakMB 103.8
+Sun Dec 20 12:31:53 2026 high-1T 844 968 T5670_1 1000000 broken escape_b yr 368756 err 5.3e-10 cpu 33.2 peakMB 103.8
+Sun Dec 20 12:31:55 2026 high-1T 845 968 T1115_1 1000000 strained rms yr 1000000 err 1.2e-13 cpu 105.3 peakMB 103.8
+Sun Dec 20 12:31:56 2026 high-1T 846 968 T2151_2 1000000 intact  yr 1000000 err 2.3e-13 cpu 76.5 peakMB 103.8
+Sun Dec 20 12:32:12 2026 high-1T 847 968 T5133_1 1000000 broken impact_Sf yr 496097 err 4e-12 cpu 39.8 peakMB 103.8
+Sun Dec 20 12:32:14 2026 high-1T 848 968 T5686_1 1000000 broken escape_b yr 263575 err 7.4e-13 cpu 18.5 peakMB 103.8
+Sun Dec 20 12:32:14 2026 high-1T 849 968 T5686_2 1000000 broken impact_Sf yr 196713 err 2.5e-12 cpu 17.0 peakMB 103.8
+Sun Dec 20 12:32:20 2026 high-1T 850 968 T2204_2 1000000 intact  yr 1000000 err 9.6e-14 cpu 91.4 peakMB 103.8
+Sun Dec 20 12:32:23 2026 high-1T 851 968 T5149_1 1000000 broken escape_c yr 985388 err 6.9e-10 cpu 73.9 peakMB 103.8
+Sun Dec 20 12:32:23 2026 high-1T 852 968 T5716_1 1000000 broken impact_Sf yr 22853 err 2.7e-12 cpu 1.6 peakMB 103.8
+Sun Dec 20 12:32:32 2026 high-1T 853 968 T5674_2 1000000 broken impact_Sf yr 197876 err 2.4e-12 cpu 17.3 peakMB 103.8
+Sun Dec 20 12:32:38 2026 high-1T 854 968 T1144_1 1000000 broken impact_Sf yr 46302 err 5.2e-12 cpu 5.6 peakMB 103.8
+Sun Dec 20 12:32:44 2026 high-1T 855 968 T4683_2 1000000 broken impact_Sf yr 262665 err 8e-12 cpu 22.7 peakMB 103.8
+Sun Dec 20 12:32:46 2026 high-1T 856 968 T2214_1 1000000 strained rms yr 1000000 err 3e-13 cpu 133.7 peakMB 103.8
+Sun Dec 20 12:32:46 2026 high-1T 857 968 T5674_1 1000000 broken escape_d yr 406073 err 6.3e-13 cpu 33.0 peakMB 103.8
+Sun Dec 20 12:32:50 2026 high-1T 858 968 T5716_2 1000000 broken escape_b yr 360280 err 8.2e-14 cpu 26.7 peakMB 103.8
+Sun Dec 20 12:33:06 2026 high-1T 859 968 T1155_1 1000000 strained q+rms yr 1000000 err 4.5e-12 cpu 144.8 peakMB 103.8
+Sun Dec 20 12:33:08 2026 high-1T 860 968 T1148_1 1000000 strained rms yr 1000000 err 3.5e-13 cpu 120.7 peakMB 103.8
+Sun Dec 20 12:33:19 2026 high-1T 861 968 T4683_1 1000000 strained rms yr 1000000 err 6.4e-14 cpu 62.5 peakMB 103.8
+Sun Dec 20 12:33:21 2026 high-1T 862 968 T4675_2 1000000 broken impact_Sf yr 370946 err 1.6e-12 cpu 33.9 peakMB 103.8
+Sun Dec 20 12:33:23 2026 high-1T 863 968 T4675_1 1000000 broken escape_c yr 477713 err 3.6e-11 cpu 36.6 peakMB 103.8
+Sun Dec 20 12:33:25 2026 high-1T 864 968 T5135_2 1000000 broken impact_Sf yr 357002 err 5.1e-12 cpu 33.8 peakMB 103.8
+Sun Dec 20 12:33:31 2026 high-1T 865 968 T1116_2 1000000 broken impact_Sf yr 36860 err 1.1e-12 cpu 4.8 peakMB 103.8
+Sun Dec 20 12:33:35 2026 high-1T 866 968 T5135_1 1000000 broken escape_e yr 551280 err 4.4e-12 cpu 46.0 peakMB 103.8
+Sun Dec 20 12:34:08 2026 high-1T 867 968 T2207_1 1000000 strained q+rms yr 1000000 err 2.2e-12 cpu 137.6 peakMB 103.8
+Sun Dec 20 12:34:20 2026 high-1T 868 968 T2207_2 1000000 strained q+rms yr 1000000 err 3.7e-12 cpu 142.5 peakMB 103.8
+Sun Dec 20 12:34:36 2026 high-1T 869 968 T1132_1 1000000 broken impact_Sf yr 210135 err 1.9e-12 cpu 26.7 peakMB 103.8
+Sun Dec 20 12:34:41 2026 high-1T 870 968 T1086_2 1000000 intact  yr 1000000 err 9.6e-14 cpu 89.6 peakMB 103.8
+Sun Dec 20 12:35:08 2026 high-1T 871 968 T1116_1 1000000 strained rms yr 1000000 err 1.3e-13 cpu 97.9 peakMB 103.8
+Sun Dec 20 12:35:14 2026 high-1T 872 968 T1086_1 1000000 broken impact_Sf yr 781957 err 5.2e-12 cpu 122.5 peakMB 103.8
+Sun Dec 20 12:35:15 2026 high-1T 873 968 T5710_1 1000000 broken impact_Sf yr 86223 err 3.2e-12 cpu 7.1 peakMB 103.8
+Sun Dec 20 12:35:17 2026 high-1T 874 968 T5710_2 1000000 broken impact_Sf yr 18997 err 1.4e-12 cpu 1.4 peakMB 103.8
+Sun Dec 20 12:35:17 2026 high-1T 875 968 T1144_2 1000000 strained q+rms yr 1000000 err 8.1e-13 cpu 152.0 peakMB 103.8
+Sun Dec 20 12:35:20 2026 high-1T 876 968 T2896_2 1000000 strained q+rms yr 1000000 err 3.2e-13 cpu 112.8 peakMB 103.8
+Sun Dec 20 12:35:24 2026 high-1T 877 968 T2200_2 1000000 broken impact_Sf yr 939943 err 2.2e-12 cpu 104.7 peakMB 103.8
+Sun Dec 20 12:35:37 2026 high-1T 878 968 T2896_1 1000000 strained rms yr 1000000 err 5e-13 cpu 133.4 peakMB 103.8
+Sun Dec 20 12:35:45 2026 high-1T 879 968 T1073_1 1000000 broken impact_Sf yr 173907 err 3.3e-12 cpu 19.5 peakMB 103.8
+Sun Dec 20 12:35:46 2026 high-1T 880 968 T2202_2 1000000 broken impact_Sf yr 190260 err 1.7e-12 cpu 24.4 peakMB 103.8
+Sun Dec 20 12:35:51 2026 high-1T 881 968 T5156_2 1000000 broken impact_Sf yr 66525 err 1.6e-12 cpu 4.9 peakMB 103.8
+Sun Dec 20 12:35:54 2026 high-1T 882 968 T2200_1 1000000 strained rms yr 1000000 err 3.3e-13 cpu 136.5 peakMB 103.8
+Sun Dec 20 12:36:02 2026 high-1T 883 968 T1132_2 1000000 intact  yr 1000000 err 1.8e-13 cpu 95.8 peakMB 103.8
+Sun Dec 20 12:36:51 2026 high-1T 884 968 T1130_2 1000000 intact  yr 1000000 err 2.5e-13 cpu 82.0 peakMB 103.8
+Sun Dec 20 12:36:51 2026 high-1T 885 968 T5156_1 1000000 strained rms yr 1000000 err 7.7e-14 cpu 55.8 peakMB 103.8
+Sun Dec 20 12:37:20 2026 high-1T 886 968 T1073_2 1000000 intact  yr 1000000 err 1.7e-13 cpu 86.0 peakMB 103.8
+Sun Dec 20 12:37:26 2026 high-1T 887 968 T2202_1 1000000 strained rms yr 1000000 err 1.2e-13 cpu 111.6 peakMB 103.8
+Sun Dec 20 12:37:28 2026 high-1T 888 968 T1096_1 1000000 broken impact_Sf yr 245454 err 2.8e-12 cpu 29.3 peakMB 103.8
+Sun Dec 20 12:37:28 2026 high-1T 889 968 T1135_1 1000000 strained q+rms yr 1000000 err 1.8e-12 cpu 144.4 peakMB 103.8
+Sun Dec 20 12:37:37 2026 high-1T 890 968 T1135_2 1000000 strained q+rms yr 1000000 err 3.4e-12 cpu 152.1 peakMB 103.8
+Sun Dec 20 12:37:47 2026 high-1T 891 968 T5693_2 1000000 broken impact_Sf yr 82443 err 7.2e-13 cpu 6.9 peakMB 103.8
+Sun Dec 20 12:37:58 2026 high-1T 892 968 T1077_2 1000000 intact  yr 1000000 err 1.2e-13 cpu 99.8 peakMB 103.8
+Sun Dec 20 12:38:00 2026 high-1T 893 968 T5697_2 1000000 broken impact_Sf yr 285709 err 1.7e-12 cpu 22.7 peakMB 103.8
+Sun Dec 20 12:38:04 2026 high-1T 894 968 T1130_1 1000000 strained q+rms yr 1000000 err 7e-13 cpu 147.8 peakMB 103.8
+Sun Dec 20 12:38:13 2026 high-1T 895 968 T5693_1 1000000 broken escape_e yr 555492 err 6.2e-13 cpu 36.8 peakMB 103.8
+Sun Dec 20 12:38:20 2026 high-1T 896 968 T1108_1 1000000 broken impact_Sf yr 132062 err 3.2e-12 cpu 16.6 peakMB 103.8
+Sun Dec 20 12:38:25 2026 high-1T 897 968 T1060_1 1000000 strained rms yr 1000000 err 3.5e-13 cpu 126.2 peakMB 103.8
+Sun Dec 20 12:38:37 2026 high-1T 898 968 T1077_1 1000000 strained rms yr 1000000 err 3.4e-13 cpu 136.0 peakMB 103.8
+Sun Dec 20 12:38:45 2026 high-1T 899 968 T5697_1 1000000 strained rms yr 1000000 err 7.5e-14 cpu 65.0 peakMB 103.8
+Sun Dec 20 12:38:49 2026 high-1T 900 968 T1103_2 1000000 broken impact_Sf yr 166263 err 5.6e-12 cpu 23.8 peakMB 103.8
+Sun Dec 20 12:38:52 2026 high-1T 901 968 T1060_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 93.4 peakMB 103.8
+Sun Dec 20 12:39:01 2026 high-1T 902 968 T1096_2 1000000 intact  yr 1000000 err 2.4e-13 cpu 81.8 peakMB 103.8
+Sun Dec 20 12:39:11 2026 high-1T 903 968 T1146_2 1000000 broken impact_Sf yr 198785 err 2.2e-12 cpu 25.9 peakMB 103.8
+Sun Dec 20 12:39:15 2026 high-1T 904 968 T1156_2 1000000 broken impact_Sf yr 153716 err 2.1e-12 cpu 18.4 peakMB 103.8
+Sun Dec 20 12:39:35 2026 high-1T 905 968 T5157_2 1000000 broken impact_Sf yr 279066 err 4.9e-12 cpu 24.5 peakMB 103.8
+Sun Dec 20 12:39:40 2026 high-1T 906 968 T1118_2 1000000 intact  yr 1000000 err 9e-14 cpu 80.7 peakMB 103.8
+Sun Dec 20 12:39:55 2026 high-1T 907 968 T1108_2 1000000 intact  yr 1000000 err 2e-13 cpu 87.7 peakMB 103.8
+Sun Dec 20 12:40:01 2026 high-1T 908 968 T5157_1 1000000 broken escape_c yr 729179 err 1.3e-13 cpu 51.0 peakMB 103.8
+Sun Dec 20 12:40:07 2026 high-1T 909 968 T1105_2 1000000 broken impact_Sf yr 36969 err 2.8e-12 cpu 4.8 peakMB 103.8
+Sun Dec 20 12:40:25 2026 high-1T 910 968 T1103_1 1000000 strained rms yr 1000000 err 1.7e-13 cpu 109.9 peakMB 103.8
+Sun Dec 20 12:40:40 2026 high-1T 911 968 T5709_2 1000000 broken impact_Sf yr 145424 err 4.4e-12 cpu 12.5 peakMB 103.8
+Sun Dec 20 12:41:08 2026 high-1T 912 968 T1118_1 1000000 strained q+rms yr 1000000 err 3.3e-12 cpu 152.0 peakMB 103.8
+Sun Dec 20 12:41:22 2026 high-1T 913 968 T1146_1 1000000 strained q+rms yr 1000000 err 8.4e-13 cpu 144.9 peakMB 103.8
+Sun Dec 20 12:41:23 2026 high-1T 914 968 T2166_2 1000000 intact  yr 1000000 err 1.7e-13 cpu 95.2 peakMB 103.8
+Sun Dec 20 12:41:23 2026 high-1T 915 968 T1045_2 1000000 intact  yr 1000000 err 9.4e-14 cpu 84.0 peakMB 103.8
+Sun Dec 20 12:41:23 2026 high-1T 916 968 T5709_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 60.2 peakMB 103.8
+Sun Dec 20 12:41:47 2026 high-1T 917 968 T5701_2 1000000 broken escape_b yr 336254 err 1.8e-10 cpu 30.1 peakMB 103.8
+Sun Dec 20 12:41:53 2026 high-1T 918 968 T2166_1 1000000 strained rms yr 1000000 err 5.2e-13 cpu 126.7 peakMB 103.8
+Sun Dec 20 12:41:54 2026 high-1T 919 968 T1105_1 1000000 intact  yr 1000000 err 5.2e-14 cpu 96.1 peakMB 103.8
+Sun Dec 20 12:41:54 2026 high-1T 920 968 T1156_1 1000000 strained rms yr 1000000 err 4.7e-13 cpu 145.5 peakMB 103.8
+Sun Dec 20 12:41:56 2026 high-1T 921 968 T5139_2 1000000 broken impact_Sf yr 21870 err 1.5e-12 cpu 1.6 peakMB 103.8
+Sun Dec 20 12:42:00 2026 high-1T 922 968 T2209_2 1000000 broken impact_Sf yr 199891 err 5.1e-12 cpu 24.8 peakMB 103.8
+Sun Dec 20 12:42:09 2026 high-1T 923 968 T5701_1 1000000 broken escape_c yr 915046 err 4.9e-11 cpu 62.4 peakMB 103.8
+Sun Dec 20 12:42:17 2026 high-1T 924 968 T1065_1 1000000 broken impact_Sf yr 70379 err 2.9e-12 cpu 7.3 peakMB 103.8
+Sun Dec 20 12:42:42 2026 high-1T 925 968 T1048_1 1000000 broken impact_Sf yr 266520 err 9.6e-12 cpu 36.0 peakMB 103.8
+Sun Dec 20 12:42:42 2026 high-1T 926 968 T2212_2 1000000 broken impact_Sf yr 276885 err 3.3e-12 cpu 34.0 peakMB 103.8
+Sun Dec 20 12:42:49 2026 high-1T 927 968 T1045_1 1000000 strained q+rms yr 1000000 err 9.5e-13 cpu 156.5 peakMB 103.8
+Sun Dec 20 12:43:10 2026 high-1T 928 968 T2193_2 1000000 broken impact_Sf yr 154669 err 4.1e-12 cpu 21.8 peakMB 103.8
+Sun Dec 20 12:43:10 2026 high-1T 929 968 T5139_1 1000000 strained rms yr 1000000 err 5.9e-14 cpu 64.9 peakMB 103.8
+Sun Dec 20 12:43:28 2026 high-1T 930 968 T1048_2 1000000 intact  yr 1000000 err 9e-14 cpu 76.6 peakMB 103.8
+Sun Dec 20 12:43:28 2026 high-1T 931 968 T2891_2 1000000 intact  yr 1000000 err 1.4e-13 cpu 89.4 peakMB 103.8
+Sun Dec 20 12:43:56 2026 high-1T 932 968 T1065_2 1000000 intact  yr 1000000 err 7.9e-14 cpu 81.5 peakMB 103.8
+Sun Dec 20 12:43:57 2026 high-1T 933 968 T1114_2 1000000 broken impact_Sf yr 162228 err 1.8e-12 cpu 23.7 peakMB 103.8
+Sun Dec 20 12:44:07 2026 high-1T 934 968 T2891_1 1000000 strained rms yr 1000000 err 4.6e-13 cpu 132.6 peakMB 103.8
+Sun Dec 20 12:44:09 2026 high-1T 935 968 T5690_2 1000000 broken impact_Sf yr 22350 err 3.4e-12 cpu 1.6 peakMB 103.8
+Sun Dec 20 12:44:14 2026 high-1T 936 968 T2209_1 1000000 strained rms yr 1000000 err 3.5e-13 cpu 132.2 peakMB 103.8
+Sun Dec 20 12:44:16 2026 high-1T 937 968 T2212_1 1000000 broken impact_Sf yr 765083 err 3.6e-12 cpu 112.6 peakMB 103.8
+Sun Dec 20 12:44:52 2026 high-1T 938 968 T2193_1 1000000 strained rms yr 1000000 err 1.1e-13 cpu 109.8 peakMB 103.8
+Sun Dec 20 12:45:00 2026 high-1T 939 968 T5690_1 1000000 strained rms yr 1000000 err 8.4e-14 cpu 54.6 peakMB 103.8
+Sun Dec 20 12:45:04 2026 high-1T 940 968 T2892_2 1000000 intact  yr 1000000 err 1.2e-13 cpu 94.6 peakMB 103.8
+Sun Dec 20 12:45:16 2026 high-1T 941 968 T2892_1 1000000 strained rms yr 1000000 err 7.6e-13 cpu 125.3 peakMB 103.8
+Sun Dec 20 12:45:24 2026 high-1T 942 968 T1114_1 1000000 strained rms yr 1000000 err 1.6e-13 cpu 113.7 peakMB 103.8
+Sun Dec 20 12:45:35 2026 high-1T 943 968 T2165_2 1000000 intact  yr 1000000 err 2.3e-13 cpu 88.9 peakMB 103.8
+Sun Dec 20 12:45:39 2026 high-1T 944 968 T4664_2 1000000 broken impact_Sf yr 147031 err 1.6e-12 cpu 13.7 peakMB 103.8
+Sun Dec 20 12:45:47 2026 high-1T 945 968 T1113_2 1000000 broken impact_Sf yr 678430 err 6.9e-12 cpu 86.3 peakMB 103.8
+Sun Dec 20 12:45:52 2026 high-1T 946 968 T2211_1 1000000 broken impact_Sf yr 37707 err 4.8e-12 cpu 4.7 peakMB 103.8
+Sun Dec 20 12:45:53 2026 high-1T 947 968 T4664_1 1000000 broken impact_Sd yr 409891 err 2.1e-10 cpu 35.5 peakMB 103.8
+Sun Dec 20 12:45:58 2026 high-1T 948 968 T2165_1 1000000 strained rms yr 1000000 err 5.4e-13 cpu 135.2 peakMB 103.8
+Sun Dec 20 12:46:12 2026 high-1T 949 968 T1113_1 1000000 strained rms yr 1000000 err 1.6e-13 cpu 115.3 peakMB 103.8
+Sun Dec 20 12:46:23 2026 high-1T 950 968 T2895_2 1000000 intact  yr 1000000 err 1.1e-13 cpu 88.6 peakMB 103.8
+Sun Dec 20 12:46:28 2026 high-1T 951 968 T2203_2 1000000 broken impact_Sf yr 38070 err 1.6e-12 cpu 4.7 peakMB 103.8
+Sun Dec 20 12:46:35 2026 high-1T 952 968 T5708_2 1000000 broken impact_Sf yr 425210 err 1.2e-11 cpu 34.8 peakMB 103.8
+Sun Dec 20 12:46:45 2026 high-1T 953 968 T5687_2 1000000 broken impact_Sf yr 112311 err 2.7e-12 cpu 9.5 peakMB 103.8
+Sun Dec 20 12:46:48 2026 high-1T 954 968 T5708_1 1000000 broken escape_b yr 755800 err 2.8e-11 cpu 50.9 peakMB 103.8
+Sun Dec 20 12:46:50 2026 high-1T 955 968 T2895_1 1000000 strained q+rms yr 1000000 err 3.9e-12 cpu 143.3 peakMB 103.8
+Sun Dec 20 12:46:58 2026 high-1T 956 968 T1040_1 1000000 broken impact_Sf yr 84657 err 2e-12 cpu 8.2 peakMB 103.8
+Sun Dec 20 12:47:18 2026 high-1T 957 968 T1100_2 1000000 strained rms yr 1000000 err 3.1e-13 cpu 127.6 peakMB 103.8
+Sun Dec 20 12:47:28 2026 high-1T 958 968 T1100_1 1000000 strained rms yr 1000000 err 2.3e-13 cpu 142.4 peakMB 103.8
+Sun Dec 20 12:47:38 2026 high-1T 959 968 T5687_1 1000000 broken impact_Se yr 889638 err 3.2e-11 cpu 65.8 peakMB 103.8
+Sun Dec 20 12:47:39 2026 high-1T 960 968 T5142_2 1000000 broken impact_Sf yr 113312 err 3.7e-12 cpu 10.1 peakMB 103.8
+Sun Dec 20 12:47:50 2026 high-1T 961 968 T1101_1 1000000 strained rms yr 1000000 err 1.4e-13 cpu 131.7 peakMB 103.8
+Sun Dec 20 12:47:59 2026 high-1T 962 968 T2203_1 1000000 strained rms yr 1000000 err 2.1e-13 cpu 102.1 peakMB 103.8
+Sun Dec 20 12:48:14 2026 high-1T 963 968 T1101_2 1000000 strained q+rms yr 1000000 err 9.6e-13 cpu 151.3 peakMB 103.8
+Sun Dec 20 12:48:16 2026 high-1T 964 968 T2211_2 1000000 strained q+rms yr 1000000 err 1.2e-12 cpu 139.2 peakMB 103.8
+Sun Dec 20 12:48:17 2026 high-1T 965 968 T1040_2 1000000 intact  yr 1000000 err 1.3e-13 cpu 77.0 peakMB 103.8
+Sun Dec 20 12:48:40 2026 high-1T 966 968 T1079_1 1000000 strained rms yr 1000000 err 1.3e-13 cpu 113.1 peakMB 103.8
+Sun Dec 20 12:48:59 2026 high-1T 967 968 T5142_1 1000000 broken distance_e+distance_d yr 1000000 err 7.9e-12 cpu 100.6 peakMB 103.8
+Sun Dec 20 12:49:22 2026 high-1T 968 968 T1079_2 1000000 strained q+rms yr 1000000 err 2.3e-12 cpu 151.9 peakMB 103.8
+Sun Dec 20 12:49:22 2026 high-1T complete 968 of 968
+Sun Dec 20 12:49:22 2026 high-10C queued 60
+Sun Dec 20 12:55:52 2026 high-10C 1 60 C5676_0 10000000 intact  yr 10000000 err 6.1e-13 cpu 419.0 peakMB 104.3
+Sun Dec 20 12:55:52 2026 high-10C 2 60 C5704_0 10000000 intact  yr 10000000 err 7.2e-13 cpu 421.2 peakMB 104.8
+Sun Dec 20 12:56:02 2026 high-10C 3 60 C5154_0 10000000 intact  yr 10000000 err 6.9e-13 cpu 430.6 peakMB 104.8
+Sun Dec 20 12:56:03 2026 high-10C 4 60 C5166_0 10000000 intact  yr 10000000 err 7.4e-13 cpu 430.5 peakMB 104.8
+Sun Dec 20 13:01:03 2026 high-10C 5 60 C2222_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 745.4 peakMB 104.8
+Sun Dec 20 13:01:04 2026 high-10C 6 60 C2165_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 743.9 peakMB 104.8
+Sun Dec 20 13:01:14 2026 high-10C 7 60 C2214_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 742.0 peakMB 104.8
+Sun Dec 20 13:01:26 2026 high-10C 8 60 C1133_0 10000000 intact  yr 10000000 err 1e-12 cpu 771.4 peakMB 104.8
+Sun Dec 20 13:01:27 2026 high-10C 9 60 C1050_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 771.0 peakMB 104.8
+Sun Dec 20 13:01:32 2026 high-10C 10 60 C1240_0 10000000 intact  yr 10000000 err 2.2e-12 cpu 769.7 peakMB 104.8
+Sun Dec 20 13:02:38 2026 high-10C 11 60 C5717_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 420.1 peakMB 104.8
+Sun Dec 20 13:02:52 2026 high-10C 12 60 C5718_0 10000000 intact  yr 10000000 err 7.7e-13 cpu 421.1 peakMB 104.8
+Sun Dec 20 13:08:01 2026 high-10C 13 60 C5695_0 10000000 intact  yr 10000000 err 4.5e-13 cpu 420.2 peakMB 105.0
+Sun Dec 20 13:08:03 2026 high-10C 14 60 C1083_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 768.6 peakMB 105.0
+Sun Dec 20 13:08:07 2026 high-10C 15 60 C1196_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 768.3 peakMB 105.0
+Sun Dec 20 13:08:10 2026 high-10C 16 60 C5162_0 10000000 intact  yr 10000000 err 6.5e-13 cpu 431.4 peakMB 105.0
+Sun Dec 20 13:09:09 2026 high-10C 17 60 C5743_0 10000000 intact  yr 10000000 err 7.8e-13 cpu 418.9 peakMB 105.0
+Sun Dec 20 13:12:25 2026 high-10C 18 60 C2154_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 738.0 peakMB 105.0
+Sun Dec 20 13:12:53 2026 high-10C 19 60 C1238_0 10000000 intact  yr 10000000 err 1.6e-12 cpu 765.1 peakMB 105.0
+Sun Dec 20 13:13:02 2026 high-10C 20 60 C1117_0 10000000 intact  yr 10000000 err 9.7e-13 cpu 767.3 peakMB 105.0
+Sun Dec 20 13:13:13 2026 high-10C 21 60 C1045_0 10000000 intact  yr 10000000 err 9.8e-13 cpu 766.2 peakMB 105.1
+Sun Dec 20 13:14:12 2026 high-10C 22 60 C2164_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 739.4 peakMB 105.1
+Sun Dec 20 13:18:53 2026 high-10C 23 60 C5135_0 10000000 intact  yr 10000000 err 5.7e-13 cpu 429.1 peakMB 105.1
+Sun Dec 20 13:19:13 2026 high-10C 24 60 C2177_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 739.0 peakMB 105.1
+Sun Dec 20 13:19:17 2026 high-10C 25 60 C2239_0 10000000 intact  yr 10000000 err 1.8e-12 cpu 733.1 peakMB 105.1
+Sun Dec 20 13:19:30 2026 high-10C 26 60 C5150_0 10000000 intact  yr 10000000 err 6.9e-13 cpu 430.0 peakMB 105.2
+Sun Dec 20 13:19:35 2026 high-10C 27 60 C1112_0 10000000 intact  yr 10000000 err 9.1e-13 cpu 765.0 peakMB 105.4
+Sun Dec 20 13:19:46 2026 high-10C 28 60 C1126_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 768.3 peakMB 105.4
+Sun Dec 20 13:20:17 2026 high-10C 29 60 C2226_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 736.2 peakMB 105.4
+Sun Dec 20 13:20:49 2026 high-10C 30 60 C4665_0 10000000 intact  yr 10000000 err 8.9e-13 cpu 438.6 peakMB 105.4
+Sun Dec 20 13:24:21 2026 high-10C 31 60 C2197_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 739.0 peakMB 105.4
+Sun Dec 20 13:24:29 2026 high-10C 32 60 C1158_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 768.3 peakMB 105.7
+Sun Dec 20 13:25:52 2026 high-10C 33 60 C5744_0 10000000 intact  yr 10000000 err 6.6e-13 cpu 416.0 peakMB 105.7
+Sun Dec 20 13:26:07 2026 high-10C 34 60 C5681_0 10000000 intact  yr 10000000 err 5.6e-13 cpu 419.0 peakMB 105.7
+Sun Dec 20 13:26:36 2026 high-10C 35 60 C5716_0 10000000 intact  yr 10000000 err 7.8e-13 cpu 418.6 peakMB 105.7
+Sun Dec 20 13:30:24 2026 high-10C 36 60 C1209_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 763.3 peakMB 105.7
+Sun Dec 20 13:30:44 2026 high-10C 37 60 C1221_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 764.2 peakMB 105.7
+Sun Dec 20 13:30:51 2026 high-10C 38 60 C1228_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 765.3 peakMB 105.7
+Sun Dec 20 13:31:03 2026 high-10C 39 60 C1054_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 764.6 peakMB 105.7
+Sun Dec 20 13:32:22 2026 high-10C 40 60 C1148_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 764.4 peakMB 105.7
+Sun Dec 20 13:35:07 2026 high-10C 41 60 C2893_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 713.0 peakMB 105.7
+Sun Dec 20 13:35:41 2026 high-10C 42 60 C2230_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 739.4 peakMB 105.7
+Sun Dec 20 13:37:23 2026 high-10C 43 60 C1257_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 764.3 peakMB 105.7
+Sun Dec 20 13:37:37 2026 high-10C 44 60 C1211_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 764.6 peakMB 105.7
+Sun Dec 20 13:37:40 2026 high-10C 45 60 C4686_0 10000000 intact  yr 10000000 err 7.4e-13 cpu 439.4 peakMB 105.7
+Sun Dec 20 13:37:43 2026 high-10C 46 60 C2185_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 737.5 peakMB 105.7
+Sun Dec 20 13:38:40 2026 high-10C 47 60 C5686_0 10000000 intact  yr 10000000 err 9e-13 cpu 418.8 peakMB 106.0
+Sun Dec 20 13:41:50 2026 high-10C 48 60 C2206_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 736.0 peakMB 106.0
+Sun Dec 20 13:41:59 2026 high-10C 49 60 C1058_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 764.8 peakMB 106.0
+Sun Dec 20 13:42:07 2026 high-10C 50 60 C5174_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 428.0 peakMB 106.0
+Sun Dec 20 13:42:22 2026 high-10C 51 60 C1082_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 763.7 peakMB 106.0
+Sun Dec 20 13:43:58 2026 high-10C 52 60 C5724_0 10000000 intact  yr 10000000 err 7.4e-13 cpu 418.0 peakMB 106.0
+Sun Dec 20 13:46:12 2026 high-10C 53 60 C2195_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 735.1 peakMB 106.0
+Sun Dec 20 13:48:15 2026 high-10C 54 60 C5175_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 427.1 peakMB 106.0
+Sun Dec 20 13:48:51 2026 high-10C 55 60 C1277_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 761.6 peakMB 106.0
+Sun Dec 20 13:49:04 2026 high-10C 56 60 C1271_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 760.4 peakMB 106.0
+Sun Dec 20 13:49:11 2026 high-10C 57 60 C1278_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 763.6 peakMB 106.0
+Sun Dec 20 13:50:10 2026 high-10C 58 60 C1106_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 765.2 peakMB 106.0
+Sun Dec 20 13:53:00 2026 high-10C 59 60 C2205_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 734.1 peakMB 106.0
+Sun Dec 20 13:53:28 2026 high-10C 60 60 C1234_0 10000000 intact  yr 10000000 err 1.6e-12 cpu 757.2 peakMB 106.0
+Sun Dec 20 13:53:28 2026 high-10C complete 60 of 60
+Sun Dec 20 13:53:28 2026 high-10+40C queued 972
+Sun Dec 20 13:54:49 2026 high-10+40C 1 972 T1278_2 10000000 broken impact_Sf yr 1489964 err 5.7e-12 cpu 225.7 peakMB 106.0
+Sun Dec 20 13:55:01 2026 high-10+40C 2 972 T2239_1 10000000 broken escape_d yr 1734811 err 9.6e-13 cpu 233.6 peakMB 106.0
+Sun Dec 20 13:55:30 2026 high-10+40C 3 972 T1268_1 10000000 broken escape_e yr 1924753 err 5.4e-13 cpu 263.8 peakMB 106.0
+Sun Dec 20 13:58:41 2026 high-10+40C 4 972 T1268_2 10000000 broken impact_Sf yr 3050711 err 1.8e-11 cpu 450.7 peakMB 106.1
+Sun Dec 20 13:59:43 2026 high-10+40C 5 972 C5726_0 10000000 intact  yr 10000000 err 6.8e-13 cpu 416.0 peakMB 106.1
+Sun Dec 20 14:01:52 2026 high-10+40C 6 972 T2155_2 10000000 broken impact_Sf yr 3756271 err 1.8e-10 cpu 475.1 peakMB 106.1
+Sun Dec 20 14:02:33 2026 high-10+40C 7 972 T1279_2 10000000 broken impact_Sf yr 1978742 err 1.5e-11 cpu 321.8 peakMB 106.7
+Sun Dec 20 14:02:51 2026 high-10+40C 8 972 T2239_2 10000000 broken impact_Sf yr 5216881 err 8.6e-12 cpu 682.6 peakMB 106.7
+Sun Dec 20 14:03:55 2026 high-10+40C 9 972 T2155_1 10000000 broken escape_e yr 5545787 err 1.5e-10 cpu 644.9 peakMB 106.7
+Sun Dec 20 14:04:43 2026 high-10+40C 10 972 C2155_0 10000000 intact  yr 10000000 err 8.8e-13 cpu 746.7 peakMB 106.7
+Sun Dec 20 14:05:01 2026 high-10+40C 11 972 C1268_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 768.8 peakMB 106.7
+Sun Dec 20 14:05:08 2026 high-10+40C 12 972 T1273_1 10000000 broken escape_d yr 2083186 err 3e-13 cpu 255.4 peakMB 106.8
+Sun Dec 20 14:07:13 2026 high-10+40C 13 972 T1237_2 10000000 broken impact_Sf yr 1787363 err 1.2e-11 cpu 265.5 peakMB 106.8
+Sun Dec 20 14:10:03 2026 high-10+40C 14 972 T1237_1 10000000 broken escape_d yr 3870367 err 2.1e-11 cpu 426.0 peakMB 106.8
+Sun Dec 20 14:10:20 2026 high-10+40C 15 972 C1279_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 772.0 peakMB 106.8
+Sun Dec 20 14:13:41 2026 high-10+40C 16 972 C5165_0 10000000 intact  yr 10000000 err 7.2e-13 cpu 430.8 peakMB 106.8
+Sun Dec 20 14:14:09 2026 high-10+40C 17 972 C1273_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 771.2 peakMB 106.8
+Sun Dec 20 14:14:58 2026 high-10+40C 18 972 C5166_0 40000000 intact  yr 40000000 err 2.7e-12 cpu 1717.4 peakMB 106.8
+Sun Dec 20 14:15:32 2026 high-10+40C 19 972 C1237_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 770.6 peakMB 106.8
+Sun Dec 20 14:16:22 2026 high-10+40C 20 972 C5154_0 40000000 intact  yr 40000000 err 2.5e-12 cpu 1719.3 peakMB 106.8
+Sun Dec 20 14:18:21 2026 high-10+40C 21 972 T1257_1 10000000 broken escape_c yr 2357452 err 4.3e-13 cpu 301.4 peakMB 106.8
+Sun Dec 20 14:19:42 2026 high-10+40C 22 972 T1276_1 10000000 broken impact_Sf yr 3047890 err 9.5e-11 cpu 425.9 peakMB 106.8
+Sun Dec 20 14:21:49 2026 high-10+40C 23 972 C1151_0 10000000 intact  yr 10000000 err 1.6e-12 cpu 769.7 peakMB 106.8
+Sun Dec 20 14:22:00 2026 high-10+40C 24 972 T1190_1 10000000 broken escape_c yr 1880635 err 6.4e-13 cpu 253.4 peakMB 106.8
+Sun Dec 20 14:26:57 2026 high-10+40C 25 972 C1276_0 10000000 intact  yr 10000000 err 1.6e-12 cpu 767.6 peakMB 106.8
+Sun Dec 20 14:27:20 2026 high-10+40C 26 972 T1190_2 10000000 broken escape_c yr 2514102 err 6.9e-12 cpu 377.5 peakMB 106.8
+Sun Dec 20 14:29:55 2026 high-10+40C 27 972 C1190_0 10000000 intact  yr 10000000 err 1.8e-12 cpu 766.3 peakMB 106.8
+Sun Dec 20 14:30:22 2026 high-10+40C 28 972 T1151_2 10000000 strained rms yr 10000000 err 5.8e-13 cpu 1182.8 peakMB 106.8
+Sun Dec 20 14:32:34 2026 high-10+40C 29 972 T2175_1 10000000 broken escape_c yr 3454810 err 9e-10 cpu 397.6 peakMB 106.8
+Sun Dec 20 14:33:17 2026 high-10+40C 30 972 C2214_0 40000000 intact  yr 40000000 err 4.7e-12 cpu 2974.7 peakMB 106.8
+Sun Dec 20 14:35:42 2026 high-10+40C 31 972 C2175_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 739.4 peakMB 106.8
+Sun Dec 20 14:36:38 2026 high-10+40C 32 972 T1274_1 10000000 broken impact_Sc yr 2395362 err 2.4e-10 cpu 374.5 peakMB 106.8
+Sun Dec 20 14:38:23 2026 high-10+40C 33 972 T2175_2 10000000 broken escape_b yr 4020489 err 5.2e-12 cpu 614.7 peakMB 106.8
+Sun Dec 20 14:39:26 2026 high-10+40C 34 972 T1241_1 10000000 broken escape_b yr 1435821 err 2.1e-12 cpu 203.1 peakMB 107.0
+Sun Dec 20 14:41:32 2026 high-10+40C 35 972 C2222_0 40000000 intact  yr 40000000 err 5.3e-12 cpu 2966.1 peakMB 107.0
+Sun Dec 20 14:41:44 2026 high-10+40C 36 972 T1274_2 10000000 broken escape_e yr 4178972 err 1.3e-11 cpu 609.8 peakMB 107.0
+Sun Dec 20 14:42:43 2026 high-10+40C 37 972 C1274_0 10000000 intact  yr 10000000 err 1.8e-12 cpu 767.0 peakMB 107.0
+Sun Dec 20 14:46:34 2026 high-10+40C 38 972 C1050_0 40000000 intact  yr 40000000 err 5.1e-12 cpu 3083.4 peakMB 107.1
+Sun Dec 20 14:48:19 2026 high-10+40C 39 972 C1241_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 764.2 peakMB 107.1
+Sun Dec 20 14:49:37 2026 high-10+40C 40 972 T1277_1 10000000 broken escape_c yr 1528672 err 3e-13 cpu 210.3 peakMB 107.3
+Sun Dec 20 14:49:47 2026 high-10+40C 41 972 C5676_0 40000000 intact  yr 40000000 err 3.3e-12 cpu 1674.2 peakMB 107.3
+Sun Dec 20 14:53:12 2026 high-10+40C 42 972 C1187_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 763.8 peakMB 107.3
+Sun Dec 20 14:53:12 2026 high-10+40C 43 972 C4684_0 10000000 intact  yr 10000000 err 6e-13 cpu 439.0 peakMB 107.3
+Sun Dec 20 14:53:35 2026 high-10+40C 44 972 C2165_0 40000000 intact  yr 40000000 err 5.7e-12 cpu 2961.7 peakMB 107.3
+Sun Dec 20 14:56:27 2026 high-10+40C 45 972 T1187_2 10000000 intact  yr 10000000 err 1.1e-12 cpu 904.3 peakMB 107.3
+Sun Dec 20 14:56:48 2026 high-10+40C 46 972 T1173_1 10000000 broken escape_e yr 2413638 err 6.5e-13 cpu 325.3 peakMB 107.3
+Sun Dec 20 14:59:49 2026 high-10+40C 47 972 C1133_0 40000000 intact  yr 40000000 err 4.8e-12 cpu 3078.2 peakMB 107.3
+Sun Dec 20 15:00:00 2026 high-10+40C 48 972 T1241_2 10000000 broken escape_b yr 9926690 err 8.7e-12 cpu 1337.3 peakMB 107.3
+Sun Dec 20 15:01:11 2026 high-10+40C 49 972 T5684_1 10000000 broken impact_Sf yr 2181600 err 2.1e-12 cpu 123.2 peakMB 107.3
+Sun Dec 20 15:01:11 2026 high-10+40C 50 972 C1258_0 10000000 intact  yr 10000000 err 1.6e-12 cpu 765.4 peakMB 107.3
+Sun Dec 20 15:02:56 2026 high-10+40C 51 972 C5704_0 40000000 intact  yr 40000000 err 2.7e-12 cpu 1675.6 peakMB 107.3
+Sun Dec 20 15:03:26 2026 high-10+40C 52 972 T1275_1 10000000 broken escape_e yr 1849706 err 1.5e-10 cpu 280.9 peakMB 107.3
+Sun Dec 20 15:04:01 2026 high-10+40C 53 972 T1258_1 10000000 broken escape_d yr 6732486 err 1e-10 cpu 755.1 peakMB 107.3
+Sun Dec 20 15:04:51 2026 high-10+40C 54 972 C1173_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 769.2 peakMB 107.3
+Sun Dec 20 15:06:08 2026 high-10+40C 55 972 C5684_0 10000000 intact  yr 10000000 err 6.3e-13 cpu 417.8 peakMB 107.3
+Sun Dec 20 15:06:42 2026 high-10+40C 56 972 T1275_2 10000000 broken impact_Sf yr 2163211 err 1.8e-11 cpu 351.1 peakMB 107.3
+Sun Dec 20 15:07:17 2026 high-10+40C 57 972 T1231_1 10000000 broken impact_Sc yr 2059358 err 4.6e-11 cpu 273.4 peakMB 107.3
+Sun Dec 20 15:12:41 2026 high-10+40C 58 972 C1275_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 764.2 peakMB 107.3
+Sun Dec 20 15:13:33 2026 high-10+40C 59 972 C5739_0 10000000 intact  yr 10000000 err 9.4e-13 cpu 417.3 peakMB 107.3
+Sun Dec 20 15:13:41 2026 high-10+40C 60 972 T5739_1 10000000 broken escape_c yr 1921654 err 1.3e-11 cpu 118.4 peakMB 107.3
+Sun Dec 20 15:14:17 2026 high-10+40C 61 972 C1240_0 40000000 intact  yr 40000000 err 5.9e-12 cpu 3063.0 peakMB 107.3
+Sun Dec 20 15:15:29 2026 high-10+40C 62 972 C1231_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 763.1 peakMB 107.3
+Sun Dec 20 15:15:47 2026 high-10+40C 63 972 T1173_2 10000000 strained rms yr 10000000 err 5.3e-13 cpu 1255.8 peakMB 107.3
+Sun Dec 20 15:16:44 2026 high-10+40C 64 972 T1271_1 10000000 broken escape_c yr 1522618 err 3.6e-12 cpu 216.2 peakMB 107.3
+Sun Dec 20 15:17:38 2026 high-10+40C 65 972 C5717_0 40000000 intact  yr 40000000 err 3.5e-12 cpu 1667.5 peakMB 107.3
+Sun Dec 20 15:20:41 2026 high-10+40C 66 972 T1271_2 10000000 broken impact_Sf yr 2444167 err 1.1e-09 cpu 439.8 peakMB 107.3
+Sun Dec 20 15:22:19 2026 high-10+40C 67 972 T1231_2 10000000 strained rms yr 10000000 err 1e-12 cpu 1095.3 peakMB 107.3
+Sun Dec 20 15:25:01 2026 high-10+40C 68 972 C1104_0 10000000 intact  yr 10000000 err 1.9e-12 cpu 763.6 peakMB 107.3
+Sun Dec 20 15:26:17 2026 high-10+40C 69 972 T1250_1 10000000 broken impact_Sf yr 5436938 err 1.5e-11 cpu 637.6 peakMB 107.3
+Sun Dec 20 15:27:30 2026 high-10+40C 70 972 C5718_0 40000000 intact  yr 40000000 err 2.9e-12 cpu 1666.9 peakMB 107.3
+Sun Dec 20 15:28:08 2026 high-10+40C 71 972 C1083_0 40000000 intact  yr 40000000 err 4.9e-12 cpu 3060.1 peakMB 107.3
+Sun Dec 20 15:28:12 2026 high-10+40C 72 972 C1250_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 763.0 peakMB 107.3
+Sun Dec 20 15:29:11 2026 high-10+40C 73 972 T1104_1 10000000 strained rms yr 10000000 err 9.9e-13 cpu 1031.0 peakMB 107.3
+Sun Dec 20 15:29:57 2026 high-10+40C 74 972 T2219_1 10000000 broken escape_c yr 2977846 err 7.3e-12 cpu 433.4 peakMB 107.3
+Sun Dec 20 15:30:26 2026 high-10+40C 75 972 T1266_1 10000000 broken escape_b yr 1176275 err 5.9e-13 cpu 169.1 peakMB 107.3
+Sun Dec 20 15:33:23 2026 high-10+40C 76 972 C2219_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 736.1 peakMB 107.3
+Sun Dec 20 15:36:43 2026 high-10+40C 77 972 T1266_2 10000000 broken escape_b yr 3614040 err 5.6e-13 cpu 476.1 peakMB 107.3
+Sun Dec 20 15:38:59 2026 high-10+40C 78 972 C1152_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 762.9 peakMB 107.3
+Sun Dec 20 15:40:06 2026 high-10+40C 79 972 T2219_2 10000000 intact  yr 10000000 err 6.3e-13 cpu 921.8 peakMB 107.3
+Sun Dec 20 15:40:41 2026 high-10+40C 80 972 C1266_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 763.1 peakMB 107.3
+Sun Dec 20 15:41:20 2026 high-10+40C 81 972 C1196_0 40000000 intact  yr 40000000 err 5.4e-12 cpu 3069.2 peakMB 107.3
+Sun Dec 20 15:44:31 2026 high-10+40C 82 972 T1152_2 10000000 broken impact_Sf yr 7045477 err 1.5e-11 cpu 1123.6 peakMB 107.3
+Sun Dec 20 15:46:42 2026 high-10+40C 83 972 T1166_1 10000000 broken escape_d yr 3468095 err 2.2e-12 cpu 503.2 peakMB 107.3
+Sun Dec 20 15:48:11 2026 high-10+40C 84 972 C1253_0 10000000 intact  yr 10000000 err 9.1e-13 cpu 761.6 peakMB 107.3
+Sun Dec 20 15:51:14 2026 high-10+40C 85 972 C2154_0 40000000 intact  yr 40000000 err 5.8e-12 cpu 2949.7 peakMB 107.3
+Sun Dec 20 15:51:33 2026 high-10+40C 86 972 C1166_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 761.9 peakMB 107.3
+Sun Dec 20 15:53:39 2026 high-10+40C 87 972 T1253_2 10000000 intact  yr 10000000 err 1.2e-12 cpu 975.1 peakMB 107.3
+Sun Dec 20 15:54:54 2026 high-10+40C 88 972 C5162_0 40000000 intact  yr 40000000 err 3.2e-12 cpu 1717.6 peakMB 107.3
+Sun Dec 20 15:57:12 2026 high-10+40C 89 972 T1269_1 10000000 broken escape_c yr 1960073 err 1.2e-11 cpu 273.1 peakMB 107.3
+Sun Dec 20 15:58:06 2026 high-10+40C 90 972 C1076_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 759.9 peakMB 107.3
+Sun Dec 20 15:58:11 2026 high-10+40C 91 972 T1166_2 10000000 intact  yr 10000000 err 1.1e-12 cpu 908.5 peakMB 107.3
+Sun Dec 20 15:59:02 2026 high-10+40C 92 972 C1238_0 40000000 intact  yr 40000000 err 5.2e-12 cpu 3061.7 peakMB 107.3
+Sun Dec 20 15:59:14 2026 high-10+40C 93 972 T1269_2 10000000 broken impact_Sf yr 1682101 err 2.8e-12 cpu 266.9 peakMB 107.3
+Sun Dec 20 15:59:37 2026 high-10+40C 94 972 T1076_1 10000000 broken escape_c yr 5544452 err 2e-10 cpu 828.6 peakMB 107.3
+Sun Dec 20 16:02:25 2026 high-10+40C 95 972 T1171_1 10000000 broken escape_b yr 2367900 err 2.9e-12 cpu 357.6 peakMB 107.3
+Sun Dec 20 16:04:24 2026 high-10+40C 96 972 C5741_0 10000000 intact  yr 10000000 err 9.8e-13 cpu 418.2 peakMB 107.3
+Sun Dec 20 16:05:05 2026 high-10+40C 97 972 C1269_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 761.5 peakMB 107.3
+Sun Dec 20 16:05:13 2026 high-10+40C 98 972 T1076_2 10000000 intact  yr 10000000 err 7.9e-13 cpu 929.9 peakMB 107.3
+Sun Dec 20 16:05:55 2026 high-10+40C 99 972 C5714_0 10000000 intact  yr 10000000 err 8.8e-13 cpu 418.1 peakMB 107.3
+Sun Dec 20 16:06:19 2026 high-10+40C 100 972 C1117_0 40000000 intact  yr 40000000 err 5.1e-12 cpu 3053.4 peakMB 107.3
+Sun Dec 20 16:06:26 2026 high-10+40C 101 972 T1230_1 10000000 broken escape_d yr 1166610 err 1.3e-12 cpu 167.9 peakMB 107.3
+Sun Dec 20 16:09:40 2026 high-10+40C 102 972 T1270_1 10000000 broken escape_c yr 3066446 err 1.1e-12 cpu 465.1 peakMB 107.3
+Sun Dec 20 16:09:40 2026 high-10+40C 103 972 C1171_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 763.3 peakMB 107.3
+Sun Dec 20 16:10:45 2026 high-10+40C 104 972 T1270_2 10000000 broken impact_Sf yr 3282868 err 4e-11 cpu 439.3 peakMB 107.3
+Sun Dec 20 16:11:51 2026 high-10+40C 105 972 T1171_2 10000000 intact  yr 10000000 err 1.4e-12 cpu 837.3 peakMB 107.3
+Sun Dec 20 16:12:29 2026 high-10+40C 106 972 C5695_0 40000000 intact  yr 40000000 err 2.7e-12 cpu 1671.2 peakMB 107.3
+Sun Dec 20 16:13:54 2026 high-10+40C 107 972 C1270_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 763.1 peakMB 107.3
+Sun Dec 20 16:15:22 2026 high-10+40C 108 972 T1272_1 10000000 broken escape_d yr 2171524 err 3.8e-10 cpu 310.5 peakMB 107.3
+Sun Dec 20 16:16:44 2026 high-10+40C 109 972 C1230_0 10000000 intact  yr 10000000 err 1.6e-12 cpu 765.0 peakMB 107.3
+Sun Dec 20 16:17:54 2026 high-10+40C 110 972 C1194_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 763.1 peakMB 107.3
+Sun Dec 20 16:19:35 2026 high-10+40C 111 972 C1045_0 40000000 intact  yr 40000000 err 5e-12 cpu 3052.0 peakMB 107.3
+Sun Dec 20 16:20:43 2026 high-10+40C 112 972 C2170_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 735.4 peakMB 107.3
+Sun Dec 20 16:21:34 2026 high-10+40C 113 972 T1147_1 10000000 broken escape_d yr 1822819 err 3.2e-12 cpu 260.0 peakMB 107.3
+Sun Dec 20 16:22:09 2026 high-10+40C 114 972 T1194_2 10000000 intact  yr 10000000 err 9.9e-13 cpu 832.0 peakMB 107.3
+Sun Dec 20 16:22:54 2026 high-10+40C 115 972 T2170_2 10000000 intact  yr 10000000 err 1.5e-12 cpu 808.8 peakMB 107.3
+Sun Dec 20 16:23:01 2026 high-10+40C 116 972 C5720_0 10000000 intact  yr 10000000 err 8.2e-13 cpu 418.9 peakMB 107.3
+Sun Dec 20 16:23:10 2026 high-10+40C 117 972 T1265_1 10000000 broken escape_b yr 1648098 err 1.2e-12 cpu 242.5 peakMB 107.3
+Sun Dec 20 16:23:16 2026 high-10+40C 118 972 C1272_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 761.1 peakMB 107.3
+Sun Dec 20 16:24:32 2026 high-10+40C 119 972 T1230_2 10000000 strained rms yr 10000000 err 8.6e-13 cpu 1189.7 peakMB 107.3
+Sun Dec 20 16:25:20 2026 high-10+40C 120 972 C1246_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 761.2 peakMB 107.3
+Sun Dec 20 16:28:19 2026 high-10+40C 121 972 T1260_2 10000000 broken escape_b yr 2983103 err 2.1e-12 cpu 461.4 peakMB 107.3
+Sun Dec 20 16:29:26 2026 high-10+40C 122 972 C1147_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 766.9 peakMB 107.3
+Sun Dec 20 16:29:26 2026 high-10+40C 123 972 T1246_2 10000000 intact  yr 10000000 err 5.5e-13 cpu 934.4 peakMB 107.3
+Sun Dec 20 16:29:46 2026 high-10+40C 124 972 T1157_1 10000000 broken escape_c yr 2975931 err 9.1e-13 cpu 394.2 peakMB 107.3
+Sun Dec 20 16:31:16 2026 high-10+40C 125 972 T1267_1 10000000 broken escape_b yr 1755351 err 2.2e-12 cpu 258.8 peakMB 107.3
+Sun Dec 20 16:32:14 2026 high-10+40C 126 972 C1265_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 764.2 peakMB 107.3
+Sun Dec 20 16:34:23 2026 high-10+40C 127 972 C1260_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 763.7 peakMB 107.3
+Sun Dec 20 16:34:46 2026 high-10+40C 128 972 C1204_0 10000000 intact  yr 10000000 err 9e-13 cpu 764.9 peakMB 107.3
+Sun Dec 20 16:35:12 2026 high-10+40C 129 972 T1265_2 10000000 broken escape_e yr 7879413 err 1.3e-12 cpu 872.0 peakMB 107.3
+Sun Dec 20 16:36:06 2026 high-10+40C 130 972 C1157_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 764.1 peakMB 107.3
+Sun Dec 20 16:37:09 2026 high-10+40C 131 972 T1204_2 10000000 intact  yr 10000000 err 1.2e-12 cpu 915.9 peakMB 107.3
+Sun Dec 20 16:39:50 2026 high-10+40C 132 972 C1267_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 762.5 peakMB 107.3
+Sun Dec 20 16:40:19 2026 high-10+40C 133 972 T1175_1 10000000 broken escape_c yr 3983073 err 1.4e-12 cpu 464.7 peakMB 107.3
+Sun Dec 20 16:40:22 2026 high-10+40C 134 972 T1228_1 10000000 broken escape_c yr 1174315 err 1.4e-12 cpu 194.6 peakMB 107.3
+Sun Dec 20 16:40:43 2026 high-10+40C 135 972 T1267_2 10000000 broken escape_c yr 6098549 err 2.2e-10 cpu 767.2 peakMB 107.3
+Sun Dec 20 16:41:23 2026 high-10+40C 136 972 C1239_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 764.5 peakMB 107.3
+Sun Dec 20 16:42:41 2026 high-10+40C 137 972 T1175_2 10000000 broken escape_e yr 4017701 err 5.3e-12 cpu 617.7 peakMB 107.3
+Sun Dec 20 16:43:26 2026 high-10+40C 138 972 T1046_1 10000000 broken escape_b yr 3889309 err 6.2e-13 cpu 576.1 peakMB 107.3
+Sun Dec 20 16:43:59 2026 high-10+40C 139 972 C1175_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 764.9 peakMB 107.3
+Sun Dec 20 16:45:04 2026 high-10+40C 140 972 T1239_2 10000000 intact  yr 10000000 err 1.6e-12 cpu 900.5 peakMB 107.3
+Sun Dec 20 16:46:54 2026 high-10+40C 141 972 T2190_1 10000000 broken escape_e yr 2711982 err 3.5e-11 cpu 371.5 peakMB 107.3
+Sun Dec 20 16:47:02 2026 high-10+40C 142 972 C1046_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 767.5 peakMB 107.3
+Sun Dec 20 16:48:00 2026 high-10+40C 143 972 T1261_1 10000000 broken escape_e yr 2193808 err 1.5e-12 cpu 327.0 peakMB 107.3
+Sun Dec 20 16:48:58 2026 high-10+40C 144 972 T2237_1 10000000 broken escape_e yr 1387115 err 6.1e-13 cpu 201.5 peakMB 107.3
+Sun Dec 20 16:51:19 2026 high-10+40C 145 972 T1046_2 10000000 intact  yr 10000000 err 1.4e-12 cpu 921.6 peakMB 107.3
+Sun Dec 20 16:51:52 2026 high-10+40C 146 972 C2227_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 739.6 peakMB 107.3
+Sun Dec 20 16:52:54 2026 high-10+40C 147 972 C2190_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 740.3 peakMB 107.3
+Sun Dec 20 16:53:21 2026 high-10+40C 148 972 T1228_2 10000000 intact  yr 10000000 err 1.1e-12 cpu 840.5 peakMB 107.3
+Sun Dec 20 16:53:29 2026 high-10+40C 149 972 T1263_1 10000000 broken escape_e yr 1055147 err 3.6e-13 cpu 143.2 peakMB 107.3
+Sun Dec 20 16:55:56 2026 high-10+40C 150 972 C1261_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 770.9 peakMB 107.3
+Sun Dec 20 16:56:00 2026 high-10+40C 151 972 T2227_2 10000000 strained rms yr 10000000 err 5.7e-13 cpu 975.7 peakMB 107.3
+Sun Dec 20 16:57:56 2026 high-10+40C 152 972 T1261_2 10000000 broken escape_e yr 4684359 err 5.8e-11 cpu 789.9 peakMB 107.3
+Sun Dec 20 16:58:20 2026 high-10+40C 153 972 C2237_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 738.4 peakMB 107.3
+Sun Dec 20 16:59:55 2026 high-10+40C 154 972 T2237_2 10000000 broken impact_Sf yr 5061835 err 1.2e-11 cpu 777.0 peakMB 107.3
+Sun Dec 20 17:00:14 2026 high-10+40C 155 972 T2190_2 10000000 broken escape_c yr 7680049 err 7.3e-11 cpu 1115.0 peakMB 107.3
+Sun Dec 20 17:00:23 2026 high-10+40C 156 972 T1235_1 10000000 broken escape_d yr 1060127 err 2.9e-12 cpu 148.7 peakMB 107.3
+Sun Dec 20 17:03:09 2026 high-10+40C 157 972 C1063_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 770.0 peakMB 107.3
+Sun Dec 20 17:03:51 2026 high-10+40C 158 972 T1063_2 10000000 intact  yr 10000000 err 1.3e-12 cpu 781.2 peakMB 107.3
+Sun Dec 20 17:04:34 2026 high-10+40C 159 972 C1263_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 763.2 peakMB 107.3
+Sun Dec 20 17:04:56 2026 high-10+40C 160 972 T2168_1 10000000 broken escape_b yr 4735330 err 4.3e-13 cpu 514.1 peakMB 107.3
+Sun Dec 20 17:05:10 2026 high-10+40C 161 972 C1220_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 764.0 peakMB 107.3
+Sun Dec 20 17:06:09 2026 high-10+40C 162 972 T2168_2 10000000 broken impact_Sf yr 3908086 err 4.4e-12 cpu 608.3 peakMB 107.3
+Sun Dec 20 17:06:21 2026 high-10+40C 163 972 T1220_2 10000000 broken impact_Sf yr 5060949 err 2.8e-12 cpu 751.7 peakMB 107.3
+Sun Dec 20 17:07:18 2026 high-10+40C 164 972 C2168_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 736.9 peakMB 107.3
+Sun Dec 20 17:07:43 2026 high-10+40C 165 972 T2216_1 10000000 broken escape_d yr 2585529 err 6.3e-11 cpu 363.3 peakMB 107.3
+Sun Dec 20 17:08:16 2026 high-10+40C 166 972 T1264_1 10000000 broken escape_b yr 1766670 err 5.9e-13 cpu 226.2 peakMB 107.3
+Sun Dec 20 17:12:07 2026 high-10+40C 167 972 C1235_0 10000000 intact  yr 10000000 err 2e-12 cpu 767.0 peakMB 107.3
+Sun Dec 20 17:15:05 2026 high-10+40C 168 972 C2216_0 10000000 intact  yr 10000000 err 1.6e-12 cpu 737.4 peakMB 107.3
+Sun Dec 20 17:16:15 2026 high-10+40C 169 972 T1235_2 10000000 broken impact_Sc yr 8239685 err 5.5e-11 cpu 1004.4 peakMB 107.3
+Sun Dec 20 17:17:21 2026 high-10+40C 170 972 C1081_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 764.5 peakMB 107.3
+Sun Dec 20 17:18:29 2026 high-10+40C 171 972 C1264_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 764.2 peakMB 107.3
+Sun Dec 20 17:18:57 2026 high-10+40C 172 972 T2216_2 10000000 intact  yr 10000000 err 1.3e-12 cpu 888.0 peakMB 107.3
+Sun Dec 20 17:19:11 2026 high-10+40C 173 972 C2232_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 736.8 peakMB 107.3
+Sun Dec 20 17:20:27 2026 high-10+40C 174 972 C1127_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 765.3 peakMB 107.3
+Sun Dec 20 17:20:34 2026 high-10+40C 175 972 T2221_1 10000000 broken escape_b yr 2478484 err 2.8e-13 cpu 311.5 peakMB 107.3
+Sun Dec 20 17:20:34 2026 high-10+40C 176 972 T1081_1 10000000 strained rms yr 10000000 err 3.2e-13 cpu 974.2 peakMB 107.3
+Sun Dec 20 17:21:23 2026 high-10+40C 177 972 C5740_0 10000000 intact  yr 10000000 err 8.5e-13 cpu 417.5 peakMB 107.3
+Sun Dec 20 17:21:46 2026 high-10+40C 178 972 T1127_1 10000000 broken escape_f yr 6052096 err 1.6e-12 cpu 658.7 peakMB 107.3
+Sun Dec 20 17:24:57 2026 high-10+40C 179 972 T2221_2 10000000 broken impact_Sf yr 3581102 err 4.3e-10 cpu 526.2 peakMB 107.3
+Sun Dec 20 17:25:53 2026 high-10+40C 180 972 T2232_2 10000000 strained rms yr 10000000 err 6.6e-13 cpu 1141.9 peakMB 107.5
+Sun Dec 20 17:27:02 2026 high-10+40C 181 972 T1211_1 10000000 broken escape_c yr 4130244 err 7.1e-13 cpu 439.0 peakMB 107.5
+Sun Dec 20 17:27:23 2026 high-10+40C 182 972 C2221_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 739.0 peakMB 107.5
+Sun Dec 20 17:27:51 2026 high-10+40C 183 972 T2897_1 10000000 broken escape_e yr 5132584 err 1.9e-12 cpu 645.9 peakMB 107.5
+Sun Dec 20 17:28:37 2026 high-10+40C 184 972 T2897_2 10000000 broken impact_Sf yr 4615029 err 4.8e-12 cpu 588.0 peakMB 107.5
+Sun Dec 20 17:29:39 2026 high-10+40C 185 972 C2897_0 10000000 intact  yr 10000000 err 1.6e-12 cpu 711.0 peakMB 107.5
+Sun Dec 20 17:32:06 2026 high-10+40C 186 972 C1252_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 766.1 peakMB 107.5
+Sun Dec 20 17:32:50 2026 high-10+40C 187 972 C2149_0 10000000 intact  yr 10000000 err 1.6e-12 cpu 735.9 peakMB 107.5
+Sun Dec 20 17:33:18 2026 high-10+40C 188 972 T2149_1 10000000 broken escape_e yr 4242754 err 2e-11 cpu 640.0 peakMB 107.5
+Sun Dec 20 17:34:02 2026 high-10+40C 189 972 T1216_1 10000000 broken escape_e yr 1486814 err 8.2e-13 cpu 215.6 peakMB 107.5
+Sun Dec 20 17:34:24 2026 high-10+40C 190 972 T1252_2 10000000 intact  yr 10000000 err 1.6e-12 cpu 918.2 peakMB 107.5
+Sun Dec 20 17:35:47 2026 high-10+40C 191 972 T1262_1 10000000 broken escape_f yr 1700721 err 1.7e-11 cpu 252.1 peakMB 107.7
+Sun Dec 20 17:37:50 2026 high-10+40C 192 972 T2149_2 10000000 intact  yr 10000000 err 1.3e-12 cpu 794.0 peakMB 107.7
+Sun Dec 20 17:38:34 2026 high-10+40C 193 972 C1233_0 10000000 intact  yr 10000000 err 2e-12 cpu 766.4 peakMB 107.7
+Sun Dec 20 17:39:22 2026 high-10+40C 194 972 C1186_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 765.6 peakMB 107.7
+Sun Dec 20 17:40:31 2026 high-10+40C 195 972 T1233_2 10000000 intact  yr 10000000 err 1.6e-12 cpu 870.1 peakMB 107.7
+Sun Dec 20 17:41:26 2026 high-10+40C 196 972 T1186_2 10000000 intact  yr 10000000 err 1e-12 cpu 850.0 peakMB 107.7
+Sun Dec 20 17:42:28 2026 high-10+40C 197 972 T1238_2 10000000 intact  yr 10000000 err 8e-13 cpu 849.3 peakMB 107.7
+Sun Dec 20 17:43:20 2026 high-10+40C 198 972 T1219_1 10000000 broken escape_b yr 4793524 err 1e-12 cpu 553.2 peakMB 107.7
+Sun Dec 20 17:43:43 2026 high-10+40C 199 972 C1216_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 768.5 peakMB 107.7
+Sun Dec 20 17:44:51 2026 high-10+40C 200 972 C1262_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 766.9 peakMB 107.7
+Sun Dec 20 17:45:57 2026 high-10+40C 201 972 C1219_0 10000000 intact  yr 10000000 err 1.7e-12 cpu 765.8 peakMB 107.7
+Sun Dec 20 17:47:32 2026 high-10+40C 202 972 T2183_2 10000000 broken escape_c yr 4052824 err 1.7e-11 cpu 643.2 peakMB 107.7
+Sun Dec 20 17:48:59 2026 high-10+40C 203 972 C2183_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 737.5 peakMB 107.7
+Sun Dec 20 17:49:35 2026 high-10+40C 204 972 T1244_1 10000000 broken escape_b yr 5303618 err 4.4e-13 cpu 589.7 peakMB 107.7
+Sun Dec 20 17:49:59 2026 high-10+40C 205 972 T1087_1 10000000 broken impact_Sf yr 2981131 err 3.4e-12 cpu 456.0 peakMB 107.7
+Sun Dec 20 17:50:20 2026 high-10+40C 206 972 T2183_1 10000000 broken escape_e yr 7109009 err 1.8e-11 cpu 807.6 peakMB 107.7
+Sun Dec 20 17:51:10 2026 high-10+40C 207 972 T1191_1 10000000 broken escape_e yr 4847249 err 7.3e-13 cpu 585.9 peakMB 107.7
+Sun Dec 20 17:52:00 2026 high-10+40C 208 972 C1244_0 10000000 intact  yr 10000000 err 8.4e-13 cpu 762.4 peakMB 107.7
+Sun Dec 20 17:53:56 2026 high-10+40C 209 972 C1191_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 763.1 peakMB 107.8
+Sun Dec 20 17:55:05 2026 high-10+40C 210 972 T1243_1 10000000 broken escape_e yr 2952114 err 6.1e-13 cpu 345.8 peakMB 107.8
+Sun Dec 20 17:55:15 2026 high-10+40C 211 972 C1087_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 766.0 peakMB 107.8
+Sun Dec 20 17:56:23 2026 high-10+40C 212 972 T4673_1 10000000 broken escape_e yr 2066681 err 4.7e-12 cpu 124.9 peakMB 107.8
+Sun Dec 20 17:59:03 2026 high-10+40C 213 972 C1202_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 764.5 peakMB 107.9
+Sun Dec 20 18:00:01 2026 high-10+40C 214 972 T1229_1 10000000 broken escape_d yr 1372602 err 6.9e-13 cpu 206.2 peakMB 107.9
+Sun Dec 20 18:00:20 2026 high-10+40C 215 972 T1087_2 10000000 intact  yr 10000000 err 1.3e-12 cpu 955.5 peakMB 108.0
+Sun Dec 20 18:00:38 2026 high-10+40C 216 972 C2186_0 10000000 intact  yr 10000000 err 1.2e-12 cpu 734.1 peakMB 108.0
+Sun Dec 20 18:01:40 2026 high-10+40C 217 972 C4673_0 10000000 intact  yr 10000000 err 7.1e-13 cpu 438.1 peakMB 108.0
+Sun Dec 20 18:01:49 2026 high-10+40C 218 972 C1243_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 762.9 peakMB 108.3
+Sun Dec 20 18:01:57 2026 high-10+40C 219 972 T2186_2 10000000 intact  yr 10000000 err 1.4e-12 cpu 795.7 peakMB 108.3
+Sun Dec 20 18:03:27 2026 high-10+40C 220 972 C1184_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 759.9 peakMB 108.3
+Sun Dec 20 18:03:36 2026 high-10+40C 221 972 T1161_1 10000000 broken escape_f yr 2206284 err 2.2e-12 cpu 323.0 peakMB 108.3
+Sun Dec 20 18:03:55 2026 high-10+40C 222 972 T1202_1 10000000 strained rms yr 10000000 err 1e-12 cpu 988.9 peakMB 108.3
+Sun Dec 20 18:05:10 2026 high-10+40C 223 972 T1184_1 10000000 broken impact_Sf yr 7251110 err 2.5e-11 cpu 777.5 peakMB 108.3
+Sun Dec 20 18:05:56 2026 high-10+40C 224 972 T1206_1 10000000 broken escape_c yr 1751016 err 3.5e-11 cpu 277.5 peakMB 108.3
+Sun Dec 20 18:07:53 2026 high-10+40C 225 972 C1229_0 10000000 intact  yr 10000000 err 1.6e-12 cpu 765.0 peakMB 108.3
+Sun Dec 20 18:11:54 2026 high-10+40C 226 972 C1161_0 10000000 intact  yr 10000000 err 1.6e-12 cpu 764.2 peakMB 108.3
+Sun Dec 20 18:12:20 2026 high-10+40C 227 972 C5671_0 10000000 intact  yr 10000000 err 8.5e-13 cpu 418.6 peakMB 108.4
+Sun Dec 20 18:12:34 2026 high-10+40C 228 972 T1249_1 10000000 broken escape_e yr 1244433 err 5.2e-13 cpu 174.7 peakMB 108.4
+Sun Dec 20 18:13:41 2026 high-10+40C 229 972 C1259_0 10000000 intact  yr 10000000 err 1.4e-12 cpu 763.6 peakMB 108.4
+Sun Dec 20 18:15:37 2026 high-10+40C 230 972 T1161_2 10000000 intact  yr 10000000 err 1.7e-12 cpu 902.2 peakMB 108.4
+Sun Dec 20 18:15:42 2026 high-10+40C 231 972 C1206_0 10000000 intact  yr 10000000 err 1.6e-12 cpu 767.4 peakMB 108.4
+Sun Dec 20 18:17:27 2026 high-10+40C 232 972 T1229_2 10000000 strained rms yr 10000000 err 3.6e-13 cpu 1105.0 peakMB 108.4
+Sun Dec 20 18:18:03 2026 high-10+40C 233 972 T1133_2 10000000 strained rms yr 10000000 err 8.8e-13 cpu 1046.9 peakMB 108.4
+Sun Dec 20 18:18:50 2026 high-10+40C 234 972 T1249_2 10000000 broken escape_e yr 3317106 err 1.5e-11 cpu 513.0 peakMB 108.4
+Sun Dec 20 18:19:15 2026 high-10+40C 235 972 T1259_2 10000000 intact  yr 10000000 err 1.4e-12 cpu 1024.7 peakMB 108.4
+Sun Dec 20 18:19:43 2026 high-10+40C 236 972 T1179_1 10000000 broken escape_c yr 3352748 err 1.7e-12 cpu 504.0 peakMB 108.5
+Sun Dec 20 18:19:52 2026 high-10+40C 237 972 C1249_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 765.8 peakMB 108.5
+Sun Dec 20 18:22:22 2026 high-10+40C 238 972 C4669_0 10000000 intact  yr 10000000 err 1.1e-12 cpu 440.9 peakMB 108.5
+Sun Dec 20 18:23:04 2026 high-10+40C 239 972 T1206_2 10000000 strained rms yr 10000000 err 1.5e-12 cpu 1147.8 peakMB 108.7
+Sun Dec 20 18:24:26 2026 high-10+40C 240 972 C1179_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 766.2 peakMB 108.7
+Sun Dec 20 18:28:39 2026 high-10+40C 241 972 T1179_2 10000000 intact  yr 10000000 err 1.3e-12 cpu 864.6 peakMB 108.7
+Sun Dec 20 18:28:58 2026 high-10+40C 242 972 C1232_0 10000000 intact  yr 10000000 err 1.3e-12 cpu 765.8 peakMB 108.7
+Sun Dec 20 18:30:20 2026 high-10+40C 243 972 C1169_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 763.6 peakMB 108.7
+Sun Dec 20 18:30:32 2026 high-10+40C 244 972 T1232_2 10000000 intact  yr 10000000 err 1.7e-12 cpu 827.4 peakMB 108.7
+Sun Dec 20 18:31:14 2026 high-10+40C 245 972 C1109_0 10000000 intact  yr 10000000 err 1.5e-12 cpu 763.4 peakMB 108.7
+Sun Dec 20 18:31:21 2026 high-10+40C 246 972 T1188_1 10000000 broken escape_e yr 2046245 err 7.7e-13 cpu 311.3 peakMB 108.8
+Sun Dec 20 18:32:16 2026 high-10+40C 247 972 T1169_2 10000000 intact  yr 10000000 err 9.5e-13 cpu 864.9 peakMB 108.8
+Sun Dec 20 18:32:46 2026 high-10+40C 247 972 T1236_1 10000000 partial rms yr 1700000 err 3.3e-13 cpu 210.1 peakMB 108.8
+Sun Dec 20 18:32:46 2026 high-10+40C 247 972 C1236_0 10000000 partial  yr 2200000 err 3e-13 cpu 168.5 peakMB 108.8
+Sun Dec 20 18:32:47 2026 high-10+40C 247 972 C1247_0 10000000 partial  yr 9100000 err 1.1e-12 cpu 698.0 peakMB 108.8
+Sun Dec 20 18:32:49 2026 high-10+40C 247 972 T1109_2 10000000 partial  yr 9300000 err 1e-12 cpu 867.6 peakMB 108.8
+Sun Dec 20 18:32:49 2026 high-10+40C 247 972 T2187_2 10000000 partial  yr 2600000 err 3.8e-13 cpu 224.1 peakMB 108.8
+Sun Dec 20 18:32:49 2026 high-10+40C 247 972 C2187_0 10000000 partial  yr 3000000 err 3.5e-13 cpu 222.7 peakMB 108.8
+Sun Dec 20 18:32:50 2026 high-10+40C 247 972 C1188_0 10000000 partial  yr 7600000 err 1.1e-12 cpu 579.4 peakMB 108.8
+Sun Dec 20 18:32:51 2026 high-10+40C 247 972 T1188_2 10000000 partial  yr 3400000 err 3e-13 cpu 328.0 peakMB 108.8
+Sun Dec 20 18:32:52 2026 high-10+40C 247 972 T1247_2 10000000 partial rms yr 5800000 err 1.1e-12 cpu 685.6 peakMB 108.8
+Sun Dec 20 18:32:59 2026 high-10+40C 247 972 T1236_2 10000000 partial q+rms yr 1300000 err 5e-13 cpu 168.2 peakMB 108.8
+Sun Dec 20 18:32:59 2026 high-10+40C complete 247 of 972
+Sun Dec 20 18:33:00 2026 end, peak memory bytes 108781568
+
+Sun Dec 20 19:03:30 2026 /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-r32c668b4501b4ecf82e6e4658973802c.scope {5, 6, 7, 8, 9, 15, 16, 17, 18, 19} tmp/native/librebound.so Mon Dec 21 03:00:45 2026
+Sun Dec 20 19:03:30 2026 high-1C queued 0
+Sun Dec 20 19:03:30 2026 high-1T queued 0
+Sun Dec 20 19:03:30 2026 high-10C queued 0
+Sun Dec 20 19:03:30 2026 high-10+40C queued 725

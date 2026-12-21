@@ -1,6 +1,6 @@
 # HR 8799: does Gaia DR4 support the fifth companion proposed from DR3?
 
-> **Status (20 December 2026): draft, not peer reviewed, and not checked by any astronomer.** The analysis code and text were produced with AI systems. Please treat the numbers as provisional. Corrections are welcome: open an issue.
+> **Status (21 December 2026): draft, not peer reviewed, and not checked by any astronomer.** The analysis code and text were produced with AI systems. Please treat the numbers as provisional. Corrections are welcome: open an issue.
 
 ## BLUF
 
@@ -32,6 +32,19 @@ The draft note is [note/note.pdf](note/note.pdf).
 | All, noise correlated over 60 days | 29 / 9.3 MJ | 16 / 11.8 MJ |
 | Gaia's original orbit filter | 5 / above 15 MJ | 1 / above 15 MJ |
 
+**Could the tilted orbits be ruled out because they are unstable? Not all of them.** The 484 tilted orbits of 8 MJ or more on our grid that still fit the data (free drift, e <= 0.2) were simulated together with the four known planets. Each was run in both orientations that astrometry cannot tell apart, so there are 968 cases. "Broken" means a planet was lost or the known planets left their published distance ranges.
+
+| Group | Cases | After 1 Myr | After 10 Myr | After 40 Myr |
+|---|---|---|---|---|
+| Tilted 39-141 degrees | 922 | 440 broken, 347 strongly disturbed, 135 intact | 535 broken, 33 survive, 354 not finished | not run |
+| Nearly backwards, more than 141 degrees | 46 | all intact | all intact | all 20 tested intact |
+| Same plane, for comparison | 484 | all intact | all 60 of a random sample intact | all 20 of them intact |
+
+- The rule fixed beforehand for ruling out tilted orbits was not met, so they stay open.
+- Surviving to 40 Myr, about the age of the system, shows that such an orbit is possible, not that it is likely. The surviving backwards orbits are all of 8-10 MJ (only two of 10 MJ) and at 2.00-2.05 au. **They were followed up after the 1 Myr results were seen.**
+- All 15 tilted grid orbits of 11.5 MJ or more broke in both orientations within 10 Myr. In 18 of those 30 cases the known planets were disrupted instead of the companion being lost. A better-tuned starting configuration might avoid that, so this is not an exclusion.
+- Details: [stability/RESULT.md](stability/RESULT.md).
+
 ## What weakens it
 
 - **Tilted orbits are not excluded in general.** With a free drift they fit up to about 12.6 MJ. The table above needs a drift that has been constant for about 25 years. Another body between about 1.3 au and planet e could break that.
@@ -55,8 +68,8 @@ A literature search up to 20 December 2026 found no earlier published test of th
 
 - **Second analyses.** A different AI model (GPT-6.3 Astra) worked on the data three times with its own code. The last time it saw a description of the method and not the code. Its report is [independent-check/REFEREE.md](independent-check/REFEREE.md), verdict "holds with caveats". It found 63.9 where this analysis has 63, and two problems, both now corrected or disclosed.
 - **Comparison stars.** Twenty stars of similar brightness with no known companion gave no false signal. Of 16 known companions, 11 were recovered under the fixed rule ([analysis/CONTROLS.md](analysis/CONTROLS.md)).
+- **Second integrator for the backwards orbits.** All 46 were repeated to 10 Myr with a different method (WHFast instead of IAS15) and a separately written set-up. All 46 survive again; the largest eccentricities agree within 0.0002. Six orbits that broke in the main runs broke again. The 40 Myr runs were not repeated.
 - **Known shortfall.** In 1,000 injection tests the fitted size was within 2 sigma of the truth 892 times, below the target of 950. The formal errors on fitted sizes are too small.
-- **Still running.** N-body simulations of whether the surviving tilted orbits are stable. The rules were fixed beforehand ([BRIEF-stability.md](analysis/strengthen/BRIEF-stability.md)). No result is claimed yet.
 
 ## Guide
 
@@ -65,6 +78,7 @@ A literature search up to 20 December 2026 found no earlier published test of th
 | `note/` | Draft note (text, figure, PDF) |
 | `analysis/` | Main analysis. `dr4_fit.py` reads the epochs and removes the known planets; `engine.py` finds the lowest penalty for a given mass and distance |
 | `analysis/strengthen/` | Plans written before the later tests, their outputs, and a summary in `RESULTS-noise-drift.md` |
+| `stability/` | Simulations of the tilted orbits: rules written beforehand (`BRIEF-stability.md`), result, method, code and logs. `second_integrator.py` is the separate check |
 | `analysis/papers/` | The public Gaia DR4 epoch file for HR 8799 |
 | `independent-check/` | The second analysis: report, code and logs. `bash reproduce.sh --verify` repeats its checks; `data/` holds copies of the two input files it reads |
 

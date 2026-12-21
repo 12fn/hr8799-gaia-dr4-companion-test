@@ -1,0 +1,32 @@
+Sun Dec 20 09:22:39 2026 {5, 6, 7, 8, 9, 15, 16, 17, 18, 19} 0::/user.slice/user-1000.slice/user@1000.service/app.slice/run-r04f549d374ec4648b691f526b744dbed.scope
+
+Sun Dec 20 09:23:28 2026 Btotal_L14 1000000 intact  5.665701589732872e-14 7215032 48.8323876
+Sun Dec 20 09:23:28 2026 B_L14 1000000 intact  2.9678515031855303e-14 7247741 48.99756816
+Sun Dec 20 09:23:32 2026 Btotal_L18 1000000 intact  2.1817976495241995e-14 7746921 52.565403248
+Sun Dec 20 09:23:32 2026 B_L18 1000000 intact  4.3127338899016976e-14 7792051 52.685557264
+Sun Dec 20 09:23:34 2026 Btotal_L10 1000000 intact  4.303548234319755e-15 8071980 54.572573456
+Sun Dec 20 09:23:34 2026 B_L10 1000000 intact  2.5885218938027242e-14 8098129 54.747901328
+Sun Dec 20 09:23:46 2026 Btotal_L11 1000000 intact  6.145426432028746e-14 9743694 65.785731952
+Sun Dec 20 09:23:46 2026 B_L11 1000000 intact  9.259696439256263e-14 9778418 66.04190983999999
+Sun Dec 20 09:24:05 2026 Btotal_L115 1000000 intact  1.3188045197412191e-14 12697946 85.806578208
+Sun Dec 20 09:24:07 2026 B_L115 1000000 intact  4.417910710231361e-14 12745090 86.17663768
+Sun Dec 20 09:32:26 2026 B_L14 10000000 intact  1.0396932017528928e-14 72477381 492.84969911999997
+Sun Dec 20 09:32:30 2026 Btotal_L14 10000000 intact  1.455532091907805e-13 72150282 490.266094672
+Sun Dec 20 09:33:07 2026 B_L18 10000000 intact  1.5375191710231736e-13 77920482 529.130894864
+Sun Dec 20 09:33:11 2026 Btotal_L18 10000000 intact  1.1656179223485449e-14 77469174 526.932111728
+Sun Dec 20 09:33:23 2026 Btotal_L10 10000000 intact  2.7682283236975723e-14 80719758 548.351034384
+Sun Dec 20 09:33:43 2026 B_L10 10000000 intact  2.2221998222243924e-13 80981253 549.690076032
+Sun Dec 20 09:35:27 2026 B_L11 10000000 intact  3.275008424831689e-14 97784142 662.977774976
+Sun Dec 20 09:35:31 2026 Btotal_L11 10000000 intact  1.9437610759451942e-14 97436911 661.2188450399999
+Sun Dec 20 09:38:43 2026 B_L115 10000000 intact  1.446456691794268e-13 127450864 863.551676832
+Sun Dec 20 09:38:54 2026 Btotal_L115 10000000 intact  6.148926073293433e-14 126979430 860.2910997600001
+Traceback (most recent call last):
+  File "experiment.py", line 69, in <module>
+    rows=pool.map(b_runner,b_configs())
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 774, in get
+    raise self._value
+multiprocessing.pool.MaybeEncodingError: Error sending result: '[[{'id': 'B_L14', 'group': 'B', 'row': '', 'node': '', 'mass_mjup': 14.0, 'a_au': 3.3254907, 'e': 0.0011222, 'inc': 26.873, 'Omega': 62.185, 'omega': 242.174076620228, 'M': 186.71300536997975, 'goal_yr': 1000000, 't_yr': 1000000.0, 'outcome': 'intact', 'reason': '', 'share_e_le_02': 1.0, 'tilt_min': 0.0, 'tilt_max': 1.7075472925031877e-06, 'q_min': 3.320763325360022, 'rms_max': 1.3041607867687931e-06, 'first_q_yr': '', 'first_rms_yr': '', 'f_emin': 2.6120916099991373e-07, 'f_emax': 0.0014161765012347162, 'f_efin': 0.00033010569474388403, 'e_emin': 0.12201014785640539, 'e_emax': 0.15308518995290782, 'e_efin': 0.13825498283665688, 'd_emin': 0.07991758511980482, 'd_emax': 0.12183993305040744, 'd_efin': 0.1032615090278418, 'c_emin': 0.014678725876327346, 'c_emax': 0.05073071420673947, 'c_efin': 0.022698102495168914, 'b_emin': 0.0006030508577766646, 'b_emax': 0.01289100863020918, 'b_efin': 0.006949398269060121, 'e_outside_end_yr': 0.0, 'e_outside_max_yr': 0.0, 'e_amin': 16.02391926030871, 'e_amax': 16.31283620187843, 'd_outside_end_yr': 0.0, 'd_outside_max_yr': 0.0, 'd_amin': 25.77145828700749, 'd_amax': 26.34841786277136, 'c_outside_end_yr': 0.0, 'c_outside_max_yr': 0.0, 'c_amin': 42.17736731737459, 'c_amax': 43.03395479951919, 'b_outside_end_yr': 0.0, 'b_outside_max_yr': 0.0, 'b_amin': 71.19036980319653, 'b_amax': 72.02281300545728, 'integrator': 'ias15', 'epsilon': 1e-09, 'energy_rel_end': 2.9678515031855303e-14, 'energy_rel_peak_sampled': 3.93193065390185e-14, 'steps': 7247741, 'cpu_s': 48.99756816, 'model': 'L14', 'star_msun': 1.47, 'loss_i': 0, 'disruption_ii': 0}, {'id': 'B_L14', 'group': 'B', 'row': '', 'node': '', 'mass_mjup': 14.0, 'a_au': 3.3254907, 'e': 0.0011222, 'inc': 26.873, 'Omega': 62.185, 'omega': 242.174076620228, 'M': 186.71300536997975, 'goal_yr': 10000000, 't_yr': 10000000.0, 'outcome': 'intact', 'reason': '', 'share_e_le_02': 1.0, 'tilt_min': 0.0, 'tilt_max': 1.7075472925031877e-06, 'q_min': 3.3207152901019175, 'rms_max': 1.3041607867687934e-06, 'first_q_yr': '', 'first_rms_yr': '', 'f_emin': 2.432423591216047e-07, 'f_emax': 0.0014298961759138462, 'f_efin': 0.0005479239872806246, 'e_emin': 0.12160378134076677, 'e_emax': 0.15343827573731617, 'e_efin': 0.13892683750311222, 'd_emin': 0.07970316799896934, 'd_emax': 0.12189595880151684, 'd_efin': 0.09586676584399903, 'c_emin': 0.014353800320328937, 'c_emax': 0.05156059211536602, 'c_efin': 0.025798801060013563, 'b_emin': 0.000573042145878144, 'b_emax': 0.013003916548273538, 'b_efin': 0.004224887702833566, 'e_outside_end_yr': 0.0, 'e_outside_max_yr': 0.0, 'e_amin': 16.023397911882736, 'e_amax': 16.313932142033025, 'd_outside_end_yr': 0.0, 'd_outside_max_yr': 0.0, 'd_amin': 25.768284517731097, 'd_amax': 26.35209071502485, 'c_outside_end_yr': 0.0, 'c_outside_max_yr': 0.0, 'c_amin': 42.170006027736385, 'c_amax': 43.03599944474111, 'b_outside_end_yr': 0.0, 'b_outside_max_yr': 0.0, 'b_amin': 71.18847832189012, 'b_amax': 72.03056025905124, 'integrator': 'ias15', 'epsilon': 1e-09, 'energy_rel_end': 1.0396932017528928e-14, 'energy_rel_peak_sampled': 8.35535263954143e-14, 'steps': 72477381, 'cpu_s': 492.84969911999997, 'model': 'L14', 'star_msun': 1.47, 'loss_i': 0, 'disruption_ii': 0}]]'. Reason: 'AttributeError("Can't pickle local object 'BinarydataFieldDescriptor.getInstance.<locals>.BinarydataFieldFloat'")'

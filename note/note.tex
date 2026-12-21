@@ -68,6 +68,12 @@ processing, which removes the saturated measurements and this transit, leaves 34
 Hipparcos \citep{vanLeeuwen2007}, the long-baseline proper motion limits it to $0\pm0.003$ mas yr$^{-2}$ per axis after planets b--e are removed. Including this in the fit raises the penalty to 63 (6.6 $M_{\rm Jup}$), or 39 (8.3 $M_{\rm Jup}$) with an
 eccentric inner signal. \textbf{This does not hold in general}: for companion eccentricities up to 0.6 as well the penalty is 20, with the original CCD flags it is 5, and a body between 1.3 au and planet e could cause a drift that is not constant.
 
+\textit{Stability of tilted orbits.} A tilted companion might be ruled out by dynamics instead. I integrated the 484 tilted grid orbits of at least 8 $M_{\rm Jup}$ with $e\leq0.2$ that fit the epochs with a free acceleration, each at both nodes
+(968 cases), together with planets b--e in the resonant configuration of \citet{Lagrange2026}, using the IAS15 integrator of REBOUND \citep{Rein2012,Rein2015}. The rules were fixed beforehand. After 1 Myr 440 cases had broken (a planet lost, or b--e driven out of their published distance ranges), 347 were strained (companion periastron below 0.05 au, or an rms tilt among b--e above $10^\circ$) and 181 were intact, while all 484 coplanar
+comparison cases were intact. In the main runs 535 had broken by 10 Myr and 394 were not run that far. My condition for excluding tilted orbits was \textbf{not met}. All 46 cases within $39^\circ$ of the retrograde plane were intact at 10 Myr, as were all 20 of them continued to 40 Myr. I chose to complete this group
+\textbf{after seeing the 1 Myr results}. These orbits have 8--10 $M_{\rm Jup}$ (two have 10) and lie at 2.00--2.05 au. A second integrator, WHFast \citep{Rein2015b}, again gave 46 survivors at 10 Myr. All 15 grid orbits of 11.5 $M_{\rm Jup}$ or more broke at both nodes within 10 Myr, but in 18 of these 30 cases planets b--e were disrupted, which
+different starting phases might avoid.
+
 \textit{Noise and drift.} Raising the added noise from 0.066 to 0.100 mas lowers the penalty to 62, and to 59 if 0.066 mas of extra noise is correlated over one day. If the drift may also change with
 time (two cubic terms), it is 24, although the data do not require such terms.
 
@@ -88,7 +94,7 @@ Gaia measurements, so it checks the method and not the data.
 
 \section{Conclusion}
 The DR4 epochs disfavor a dark, coplanar companion of 10--15 $M_{\rm Jup}$ at 2--3 au with $e\leq0.2$, the region preferred from DR3. With nominal errors and a 1.47 $M_\odot$ star the limit there is about
-5 $M_{\rm Jup}$. It depends on the noise model, the stellar mass and one transit, but for a 1.47 $M_\odot$ star and nominal errors the region stays disfavored without that transit or the saturated measurements. For tilted orbits the conclusion needs further assumptions and fails for some eccentric ones. This does not show that HR 8799 has no inner companion, and it does not test Gaia's
+5 $M_{\rm Jup}$. It depends on the noise model, the stellar mass and one transit, but for a 1.47 $M_\odot$ star and nominal errors the region stays disfavored without that transit or the saturated measurements. For tilted orbits the conclusion needs further assumptions and fails for some eccentric ones, and some nearly retrograde orbits of 8--10 $M_{\rm Jup}$ survive for 40 Myr in simulations. This does not show that HR 8799 has no inner companion, and it does not test Gaia's
 candidate at 1.3 au.
 
 \begin{figure}
@@ -109,6 +115,9 @@ the draft text were produced with AI systems (Claude, Anthropic; GPT-6.3 Astra, 
 \bibitem[Kervella et al.(2022)]{Kervella2022} Kervella, P., Arenou, F., \& Th\'evenin, F. 2022, A\&A, 657, A7
 \bibitem[Lagrange et al.(2026)]{Lagrange2026} Lagrange, A.-M., Go\'zdziewski, K., Kiefer, F., et al. 2026, arXiv:2609.20996
 \bibitem[Ormel et al.(2026)]{Ormel2026} Ormel, C.~W., Yi, T., \& Huang, S. 2026, arXiv:2611.04332
+\bibitem[Rein \& Liu(2012)]{Rein2012} Rein, H., \& Liu, S.-F. 2012, A\&A, 537, A128
+\bibitem[Rein \& Spiegel(2015)]{Rein2015} Rein, H., \& Spiegel, D.~S. 2015, MNRAS, 446, 1424
+\bibitem[Rein \& Tamayo(2015)]{Rein2015b} Rein, H., \& Tamayo, D. 2015, MNRAS, 452, 376
 \bibitem[van Leeuwen(2007)]{vanLeeuwen2007} van Leeuwen, F. 2007, A\&A, 474, 653
 \bibitem[Zurlo et al.(2022)]{Zurlo2022} Zurlo, A., Go\'zdziewski, K., Lazzoni, C., et al. 2022, A\&A, 666, A133
 \end{thebibliography}

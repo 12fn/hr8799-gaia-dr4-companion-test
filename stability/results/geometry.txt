@@ -1,0 +1,8 @@
+data row 1229 {'mass_mjup': 10.0, 'a_au': 2.0, 'period_yr': 2.32531, 'e': 0.2, 'M0_deg_2017.5': 41.57, 'w_star_deg': 118.56, 'Omega_deg': 82.5, 'inc_deg': 107.458, 'penalty': 20.36, 'inner_signal_period_d': 489.0, 'I1_deg': 82.14, 'I2_deg': 132.22}
+maximum absolute tilt residual (all rows and nodes), deg 0.00531680517404709
+companion i, node, omega and tilt (deg)
+1 107.458 82.5 298.56 82.13941124494713
+2 107.458 262.5 118.56 132.22017154796967
+2017.5 star NEz (au) -0.0013886160530921581 -0.011242649413377047 0.00028847685000569834 NE (mas) -0.034056727965912324 -0.2757334194969837
+max 3D residual allowing z reflection (au) 2.722189631084451e-17
+P for 1.47 total (yr) 2.3328914336068287

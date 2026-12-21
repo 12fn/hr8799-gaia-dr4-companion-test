@@ -1,0 +1,19 @@
+Unchanged original prefix, bytes 233389
+Latest states verified 1449 terminal validations verified 3
+1 Myr C direct records {'intact': 484}
+1 Myr T direct records {'broken': 440, 'intact': 181, 'strained': 347}
+10 Myr C direct records {'intact': 153, 'partial': 4}
+10 Myr T direct records {'broken': 95, 'strained': 12, 'intact': 27, 'partial': 6}
+40 Myr C direct records {'intact': 20}
+40 Myr T direct records {}
+partial T1236_1 1700000 10000000
+partial C1236_0 2200000 10000000
+partial C1247_0 9100000 10000000
+partial T1109_2 9300000 10000000
+partial T2187_2 2600000 10000000
+partial C2187_0 3000000 10000000
+partial C1188_0 7600000 10000000
+partial T1188_2 3400000 10000000
+partial T1247_2 5800000 10000000
+partial T1236_2 1300000 10000000
+All files in results under 5 MB. Verified 1791 unique records.
