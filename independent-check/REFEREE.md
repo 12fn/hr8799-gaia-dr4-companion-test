@@ -33,9 +33,9 @@ The [Hipparcos catalogue epoch](https://hipparcos-tools.cosmos.esa.int/pstex/sec
 
 Let $D[f]=(f(G)-f(H))/B$, $q$ be the star's b–e reflex, $u$ the trial stellar reflex and $s$ the inner signal. In absolute units the row is $\mu_{HG}=v_{\rm abs}-Lg+D[q]+D[u]+D[s]$. I center the Gaia observations by removing $\mu_c t$ and $q(t)-q(G)-(\mathrm{year}-G)\dot q(G)$, using $\mu_c=(108.244,-49.970)$ from `pma.txt` as a numerical origin. Then the two fitted rows are
 
-$$
- v-Lg+D[u]+D[s]=\mu_{HG}-\mu_c+\dot q(G)-D[q]=-\Delta\mu_{\rm rem}.
-$$
+```math
+v-Lg+D[u]+D[s]=\mu_{HG}-\mu_c+\dot q(G)-D[q]=-\Delta\mu_{\rm rem}.
+```
 
 For the DR4 case the right side is **(+0.02395, +0.00418)** mas/yr. Using the supplied residual gives (+0.020,+0.004). The design for $[x_E,x_N,v_E,v_N,\varpi,g_E,g_N]$ is $[0_{2\times2},I_2,0_{2\times1},-L I_2]$ with the orbital secants added to the model. For each Gaia scan $\ell=(\sin\theta,\cos\theta)$, the row is $[\ell,t\ell,f_{\rm AL},t^2\ell/2]$ plus the projected orbits. The velocity is fitted jointly. A five-parameter Gaia slope fitted to curved motion is not generally the instantaneous velocity at T. The epoch rows account for this distinction. I never add that Gaia slope as another independent observation.
 
@@ -66,14 +66,14 @@ I compressed each transit by taking the same inverse-variance mean of the CCD ob
 
 For companion mass $m$ in solar units, I solve $E-e\sin E=M_0+nt$ with $n^2=G_{\rm N}(1.47+m)/a^3$. Rotate $(\cos E-e,\sqrt{1-e^2}\sin E)$ by the **companion's** ω to get $(U,V)$. The **star's** angular displacement in east and north is
 
-$$
- u=-24.455\,a\,\frac{m}{1.47+m}
- \begin{pmatrix}
- \sin\Omega & \cos\Omega\cos i\\
- \cos\Omega & -\sin\Omega\cos i
- \end{pmatrix}
- \binom{U}{V}\ {\rm mas}.
-$$
+```math
+u=-24.455\,a\,\frac{m}{1.47+m}
+\begin{pmatrix}
+\sin\Omega & \cos\Omega\cos i\\
+\cos\Omega & -\sin\Omega\cos i
+\end{pmatrix}
+\binom{U}{V}\ {\rm mas}.
+```
 
 I used a two-body dark-companion reflex superposed on the b–e trajectory, with no dynamical or stability prior on the trial. I fixed the distance scale at the CCD parallax rounded to 24.455 mas and fitted the annual parallax coefficient independently. The star is opposite the relative separation. At i = 0 the position angle increases. I checked the formula against separate 3-D rotations and zero barycentric mass moment at the saved solutions. Adding π to ω flips both the epoch signal and its secant. A consistent sign reversal of just the trial orbit can always be absorbed in ω, so agreement of minima alone would not validate the sign. Reversing the known planets instead would leave about (−0.507, −0.569) mas/yr.
 
@@ -90,10 +90,10 @@ I used scrambled Sobol starts augmented at boundaries, continuous L-BFGS-B refin
 
 The best tied circular trial has period 849.34 d and stellar semimajor axis 0.31556 mas. The free fit uses extra acceleration (+0.14918, −0.05563) mas/yr². Sustaining that acceleration would shift the slope relative to the baseline by (+1.96, −0.73) mas/yr. The tied fit instead uses (−0.00387, −0.00680). Its row prediction in mas/yr is
 
-$$
- (-0.02960,-0.04396)+(0.05083,0.08920)+(-0.01147,-0.01544)+(0.00061,-0.00817)
- \simeq(0.01037,0.02163).
-$$
+```math
+(-0.02960,-0.04396)+(0.05083,0.08920)+(-0.01147,-0.01544)+(0.00061,-0.00817)
+\simeq(0.01037,0.02163).
+```
 
 These terms are $v,-Lg,D[u],D[s]$ in order. The rows cost only 0.32 in the final χ². The large penalty arises because fitting those rows prevents the epoch model from using the large free acceleration.
 
@@ -145,12 +145,16 @@ For the primary DR4 .95 example the inner mean anomaly at 2017.5 is 4.78232 rad 
 
 I used a second route to rule out a sub-threshold orbit for a circular inner term. [cover.py](cover.py) covers continuous parameter cells and relaxes the orientation constraints. It tests a lower bound, independently of the optimizer's choice of basins. This is a double-precision numerical certificate with conservative analytic variation bounds. It does not enclose machine rounding in interval arithmetic.
 
-1. Whiten all rows and orthogonally remove the seven fixed astrometric columns. Let $y$ be the remaining data, $C$ the four inner sine/cosine columns and $O$ the four columns for the trial Kepler coordinates, scaled to the stellar amplitude at 10 MJ. The vectorized sky matrix $x$ has squared norm $1+\cos^2 i\ge1$ because its singular values are 1 and $|\cos i|$. The minus sign can be absorbed in $x$. For masses $m=10$–15 MJ define $a'=a[(M_*+m_{10})/(M_*+m)]^{1/3}$ using consistent units. At this same frequency the actual reflex amplitude is at least the 10 MJ amplitude at $a'$. Thus allowing **any** $\|x\|\ge1$ and expanding $a'$ to [1.997854, 3] au covers the entire mass range.
+1. Whiten all rows and orthogonally remove the seven fixed astrometric columns. Let $y$ be the remaining data, $C$ the four inner sine/cosine columns and $O$ the four columns for the trial Kepler coordinates, scaled to the stellar amplitude at 10 MJ. The vectorized sky matrix $x$ has squared norm $1+\cos^2 i\ge1$ because its singular values are 1 and $|\cos i|$. The minus sign can be absorbed in $x$. For masses $m=10$–15 MJ define $`a'=a[(M_*+m_{10})/(M_*+m)]^{1/3}`$ using consistent units. At this same frequency the actual reflex amplitude is at least the 10 MJ amplitude at $a'$. Thus allowing **any** $`\|x\|\ge1`$ and expanding $a'$ to [1.997854, 3] au covers the entire mass range.
 2. Put $D=[O,1.8y]$ and let $P_C$ project onto the inner columns. Every fit has
-   $$\chi^2\ \ge\ (1+1/1.8^2)\,\sigma_{\min}^2((I-P_C)D),$$
+   ```math
+   \chi^2\ \ge\ (1+1/1.8^2)\,\sigma_{\min}^2((I-P_C)D),
+   ```
    since the last coefficient is $-1/1.8$. This relaxation need not attain a physical orbit.
-3. For cell-center matrices $C,D$, let $\delta_C,\delta_D$ bound their changes in operator norm, and $\epsilon=\delta_C/\sigma_{\min}(C)$. The sine of the largest subspace angle is at most $\epsilon$ since a vector $Cb$ is within $\delta_C\|b\|$ of the new column space. Splitting $D$ into its projected and orthogonal parts gives the cell lower bound on the singular value
-   $$\sqrt{1-\epsilon^2}\,\sigma_{\min}((I-P_C)D)-\epsilon\|P_C D\|_F-\delta_D.$$
+3. For cell-center matrices $C,D$, let $\delta_C,\delta_D$ bound their changes in operator norm, and $\epsilon=\delta_C/\sigma_{\min}(C)$. The sine of the largest subspace angle is at most $\epsilon$ since a vector $Cb$ is within $`\delta_C\|b\|`$ of the new column space. Splitting $D$ into its projected and orthogonal parts gives the cell lower bound on the singular value
+   ```math
+   \sqrt{1-\epsilon^2}\,\sigma_{\min}((I-P_C)D)-\epsilon\|P_C D\|_F-\delta_D.
+   ```
    I tested the equivalent positive-definiteness condition by elimination with a small additional safety margin.
 4. For inner frequency half-width $\Delta n_i$ the unit-vector change is at most $|t|\Delta n_i$. For the test orbit, constants disappear into position and an orthogonal rotation by $-M_0$ preserves singular values. Write $b=\sqrt{1-e^2}$ and use the upper e in the cell. Bounds on the rephased $(\cos E,b\sin E)$ derivatives in $e,M_0,n$ are respectively $1/(1-e)+e/b$, $e/(1-e)+1-b$, and $|t|/(1-e)$, from Kepler's equation. Multiply by half-widths (maximum frequency departure for n), account for the amplitude variation in a, and sum. For a resulting bound $r_j$ at scan j the squared operator change is bounded by the largest eigenvalue of $\sum_j r_j^2\ell_j^T\ell_j/\sigma_j^2$. Include each secant axis using $(r_G+r_H)/B$ before whitening. Orthogonal projection cannot increase these bounds.
 
